@@ -759,8 +759,8 @@ def main():
     with ThreadPoolExecutor(max_workers=8) as pool:
         enriched = list(pool.map(enrich, groups[:limit]))
     # Claude 호출이 대부분 실패했으면 빈 동향으로 덮어쓰지 않고 중단 (기존 게재본 유지)
-    if os.environ.get("ANTHROPIC_API_KEY") and CLAUDE_STATS["calls"] >= 10 \
-            and CLAUDE_STATS["fails"] > CLAUDE_STATS["calls"] * 0.5:
+    if os.environ.get("ANTHROPIC_API_KEY") and (not has_claude() or (
+            CLAUDE_STATS["calls"] >= 10 and CLAUDE_STATS["fails"] > CLAUDE_STATS["calls"] * 0.5)):
         log(f"[중단] Claude 호출 {CLAUDE_STATS['calls']}회 중 {CLAUDE_STATS['fails']}회 실패: "
             f"{CLAUDE_STATS['first_error']}")
         sys.exit("Claude API 오류가 많아 이번 동향 게재를 중단합니다 (기존 게재본은 그대로 둡니다).")
