@@ -58,6 +58,7 @@ def fetch(url, headers=None, timeout=20, data=None):
 
 
 _claude_off = False
+CLAUDE_STATS = {"calls": 0, "fails": 0, "first_error": ""}
 
 
 def has_claude():
@@ -67,14 +68,25 @@ def has_claude():
 def call_claude(prompt, model, max_tokens=1000, timeout=120, thinking=None):
     """thinking: None이면 모델 기본값(생각 켜짐). 짧은 작업은 {"type": "disabled"}"""
     global _claude_off
+    CLAUDE_STATS["calls"] += 1
     try:
         return _call_claude(prompt, model, max_tokens, timeout, thinking)
     except Exception as e:
+        CLAUDE_STATS["fails"] += 1
         code = getattr(e, "code", None)
-        if code in (401, 403) or (code == 400 and "credit" in str(getattr(e, "_body", "")).lower()):
+        body = ""
+        if hasattr(e, "read"):
+            try:
+                body = e.read().decode("utf-8", "replace")[:400]
+            except Exception:
+                pass
+        if not CLAUDE_STATS["first_error"]:
+            CLAUDE_STATS["first_error"] = f"{code} {body}"
+            log(f"[Claude API 오류] {code} {body}")
+        if code in (401, 403) or (code == 400 and ("credit" in body.lower() or "billing" in body.lower())):
             _claude_off = True
-            log(f"Claude API 키 오류({code}): 이번 실행에서는 Claude 정리를 끕니다. "
-                "ANTHROPIC_API_KEY 값과 크레딧을 확인하세요.")
+            log(f"Claude API 키·크레딧 오류({code}): 이번 실행에서는 Claude 정리를 끕니다. "
+                "platform.claude.com에서 API 키와 크레딧(Billing)을 확인하세요.")
         raise
 
 

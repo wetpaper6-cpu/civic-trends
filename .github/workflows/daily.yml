@@ -54,7 +54,8 @@ jobs:
           # 예비 예약 실행: 그날 저녁 동향이 이미 게재됐으면 건너뜀
           if [ "${{ github.event_name }}" = "schedule" ] && [ -f "docs/data/$D.json" ]; then
             G=$(python3 -c "import json;print(json.load(open('docs/data/$D.json'))['generated_at'])")
-            case "$G" in "$D"T1[7-9]*|"$D"T2*) SKIP=true ;; esac
+            # 그날 17시 이후(늦게 시작된 다음 날 새벽 실행 포함)에 이미 만들어졌으면 건너뜀
+            if [[ "$G" > "${D}T17" ]]; then SKIP=true; fi
           fi
           echo "SKIP=$SKIP" >> "$GITHUB_ENV"
           echo "대상 날짜: $D / 건너뛰기: $SKIP"

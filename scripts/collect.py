@@ -15,12 +15,13 @@ import html
 import json
 import os
 import re
+import sys
 from datetime import datetime, time, timedelta
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from urllib.parse import quote, urljoin, urlparse
 
-from common import (as_list, as_text, CONFIG, DATA_DIR, BUILD_DIR, KST, call_claude, fetch, fmt_date,
+from common import (CLAUDE_STATS, as_list, as_text, CONFIG, DATA_DIR, BUILD_DIR, KST, call_claude, fetch, fmt_date,
                     has_claude, load_json, log, now_kst, parse_json, period_label,
                     report_date, save_json, build_index)
 
@@ -757,6 +758,12 @@ def main():
         log(f"[처리 한도 초과] 묶음 {len(groups)}개 중 {limit}개만 처리 (config.json의 max_events로 조정)")
     with ThreadPoolExecutor(max_workers=8) as pool:
         enriched = list(pool.map(enrich, groups[:limit]))
+    # Claude 호출이 대부분 실패했으면 빈 동향으로 덮어쓰지 않고 중단 (기존 게재본 유지)
+    if os.environ.get("ANTHROPIC_API_KEY") and CLAUDE_STATS["calls"] >= 10 \
+            and CLAUDE_STATS["fails"] > CLAUDE_STATS["calls"] * 0.5:
+        log(f"[중단] Claude 호출 {CLAUDE_STATS['calls']}회 중 {CLAUDE_STATS['fails']}회 실패: "
+            f"{CLAUDE_STATS['first_error']}")
+        sys.exit("Claude API 오류가 많아 이번 동향 게재를 중단합니다 (기존 게재본은 그대로 둡니다).")
     events, old_posts = [], []
     for e in enriched:
         if not e:
