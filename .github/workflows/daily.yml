@@ -60,12 +60,12 @@ jobs:
           echo "SKIP=$SKIP" >> "$GITHUB_ENV"
           echo "대상 날짜: $D / 건너뛰기: $SKIP"
 
-      - name: 준비 (Word 라이브러리, 한글 글꼴)
+      - name: 준비 (한글 파일 변환 도구)
         if: env.SKIP != 'true'
         run: |
-          pip install python-docx
+          pip install python-docx pypandoc-hwpx
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-cjk
+          sudo apt-get install -y -qq pandoc
 
       - name: 일일 동향 수집·정리
         if: env.SKIP != 'true'
@@ -81,7 +81,7 @@ jobs:
             echo "목요일이 아니라 주간 동향은 건너뜁니다."
           fi
 
-      - name: Word·PDF 만들기
+      - name: 한글 파일 만들기
         if: env.SKIP != 'true'
         run: python scripts/render.py
 
@@ -112,8 +112,8 @@ jobs:
             fi
           }
           publish "daily-$D" build/daily-title.txt build/daily-notes.md \
-            "docs/files/daily-$D.docx" "docs/files/daily-$D.pdf"
+            "docs/files/daily-$D.hwpx"
           if [ -f build/weekly-notes.md ]; then  # 이번 실행에서 주간 동향을 만든 경우에만
             publish "weekly-$D" build/weekly-title.txt build/weekly-notes.md \
-              "docs/files/weekly-$D.docx" "docs/files/weekly-$D.pdf"
+              "docs/files/weekly-$D.hwpx"
           fi

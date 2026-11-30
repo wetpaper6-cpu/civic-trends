@@ -70,7 +70,9 @@ const LET = "가나다라마바사아";
 let entries = [], entry = null, tab = "daily", daily = null, weekly = null, org = "전체", kw = "전체", notice = "";
 
 function downloads(files) {
-  return `<div class="bar"><a class="dl" href="${esc(files.docx)}" download>⬇ Word</a><a class="dl" href="${esc(files.pdf)}" download>⬇ PDF</a></div>`;
+  const names = { hwpx: "한글", docx: "Word", pdf: "PDF" };
+  return `<div class="bar">` + Object.entries(files || {}).map(([k, v]) =>
+    `<a class="dl" href="${esc(v)}" download>⬇ ${names[k] || k}</a>`).join("") + `</div>`;
 }
 
 function chips(values, current, name) {

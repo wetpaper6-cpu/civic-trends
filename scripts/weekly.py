@@ -103,13 +103,13 @@ def main():
         "period_start": start.isoformat(), "period_end": ds, "period_label": label,
         "generated_at": now_kst().isoformat(timespec="minutes"),
         "count": len(events), **report,
-        "files": {"docx": f"files/weekly-{ds}.docx", "pdf": f"files/weekly-{ds}.pdf"},
+        "files": {"hwpx": f"files/weekly-{ds}.hwpx"},
     }
     save_json(DATA_DIR / f"weekly-{ds}.json", weekly)
     build_index()
 
     md = [f"# 주간 시민사회 동향 · {label}", "",
-          "📄 Word·PDF 파일은 맨 아래 **Assets**에서 내려받을 수 있습니다.", "",
+          "📄 한글(.hwpx) 파일은 맨 아래 **Assets**에서 내려받을 수 있습니다.", "",
           "## 1. 개요", *[f"- {p}" for p in as_list(weekly["overview"])], "", "## 2. 주요 정책/기조 현안"]
     for i, it in enumerate(weekly["main_issues"]):
         md += [f"**{'가나다라마바'[i]}. {it['title']}**", *[f"- {p}" for p in points(it)], ""]

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""일일·주간 동향을 Word(.docx)와 PDF로 만듭니다.
+"""일일·주간 동향을 한글(.hwpx) 파일로 만듭니다.
 
 사용: python scripts/render.py [YYYY-MM-DD]   (기본: 오늘)
-PDF는 Chrome(헤드리스)으로 인쇄용 HTML을 변환합니다.
+Word(.docx)를 중간 파일로 만든 뒤 pypandoc-hwpx(Pandoc)로 HWPX로 변환합니다.
 """
 import html
 import shutil
@@ -17,7 +17,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-from common import DATA_DIR, FILES_DIR, load_json, log, report_date
+from common import BUILD_DIR, DATA_DIR, FILES_DIR, load_json, log, report_date, save_json
 from common import as_list, as_text
 from weekly import points
 
@@ -238,17 +238,34 @@ def to_pdf(html_text, out):
 
 
 # ================================================================ 실행
+def to_hwpx(docx_path, out):
+    exe = shutil.which("pypandoc-hwpx")
+    if not exe:
+        raise RuntimeError("pypandoc-hwpx가 설치되어 있지 않습니다")
+    r = subprocess.run([exe, str(docx_path), "-o", str(out)], capture_output=True, text=True, timeout=300)
+    if r.returncode != 0 or not Path(out).exists():
+        raise RuntimeError(f"HWPX 변환 실패: {r.stderr[-500:]}")
+
+
 def main():
     ds = sys.argv[1] if len(sys.argv) > 1 else report_date().isoformat()
-    jobs = [("daily", daily_docx, daily_html), ("weekly", weekly_docx, weekly_html)]
-    for kind, make_docx, make_html in jobs:
+    jobs = [("daily", daily_docx), ("weekly", weekly_docx)]
+    for kind, make_docx in jobs:
         src = DATA_DIR / (f"{ds}.json" if kind == "daily" else f"weekly-{ds}.json")
         if not src.exists():
             continue
         data = load_json(src)
-        make_docx(data, FILES_DIR / f"{kind}-{ds}.docx")
-        to_pdf(make_html(data), FILES_DIR / f"{kind}-{ds}.pdf")
-        log(f"파일 생성: {kind}-{ds}.docx / .pdf")
+        tmp = BUILD_DIR / f"{kind}-{ds}.docx"
+        make_docx(data, tmp)
+        out = FILES_DIR / f"{kind}-{ds}.hwpx"
+        to_hwpx(tmp, out)
+        # 예전 Word·PDF 파일은 정리하고, 데이터의 내려받기 경로를 한글 파일로
+        for ext in ("docx", "pdf"):
+            (FILES_DIR / f"{kind}-{ds}.{ext}").unlink(missing_ok=True)
+        if data.get("files") != {"hwpx": f"files/{kind}-{ds}.hwpx"}:
+            data["files"] = {"hwpx": f"files/{kind}-{ds}.hwpx"}
+            save_json(src, data)
+        log(f"파일 생성: {kind}-{ds}.hwpx")
 
 
 if __name__ == "__main__":

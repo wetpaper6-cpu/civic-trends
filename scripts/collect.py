@@ -668,7 +668,7 @@ def enrich(ev):
 def release_notes(day):
     lines = [f"# 시민사회 동향 · {day['period_label']}", "",
              f"총 {day['count']}건", "",
-             "📄 Word·PDF 파일은 맨 아래 **Assets**에서 내려받을 수 있습니다.", ""]
+             "📄 한글(.hwpx) 파일은 맨 아래 **Assets**에서 내려받을 수 있습니다.", ""]
     for ev in day["events"]:
         when = ev["datetime"] + (f" / {ev['place']}" if ev["place"] else "")
         label = "일시 / 장소" if ev["place"] else "일시"
@@ -827,7 +827,7 @@ def main():
         "generated_at": now.isoformat(timespec="minutes"),
         "count": len(events), "keywords": keywords,
         "orgs": [o["name"] for o in CONFIG["orgs"]] + [OTHER], "events": events,
-        "files": {"docx": f"files/daily-{ds}.docx", "pdf": f"files/daily-{ds}.pdf"},
+        "files": {"hwpx": f"files/daily-{ds}.hwpx"},
     }
     save_json(DATA_DIR / f"{ds}.json", day)
     build_index()
