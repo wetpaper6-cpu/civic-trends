@@ -1,0 +1,670 @@
+{
+ "kind": "daily",
+ "date": "2026-11-30",
+ "period_start": "2026-11-30",
+ "period_end": "2026-11-30",
+ "period_label": "2026.11.30(월)",
+ "generated_at": "2026-11-30T19:28+09:00",
+ "count": 21,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "정년 65세 연장 입법 촉구",
+   "datetime": "2026.11.30(월) 오후",
+   "place": "국회 소통관",
+   "hosts": "한국노총",
+   "summary": "노사 합의와 무관하게 올해 안에 정년연장 입법을 완성할 것 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-11-30T10:10+09:00",
+   "url": "http://www.kbiznews.co.kr/news/articleView.html?idxno=115259",
+   "sources": [
+    {
+     "title": "10개월 만에 재개한 '정년 65세' 특위, 노사합의 불발",
+     "url": "http://www.kbiznews.co.kr/news/articleView.html?idxno=115259",
+     "press": "kbiznews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "세계 사형반대의 날 기념 빔프로젝션 행사",
+   "datetime": "2026.11.30(월) 오후 5시 30분",
+   "place": "서대문형무소역사관 정문",
+   "hosts": "사형제도폐지를 위한 종교·인권·시민단체 연석회의, 국제앰네스티한국지부, 민주사회를위한변호사모임, 민주주의법학연구회, 불교인권위원회, 사형제폐지불교운동본부, 원불교사회개벽교무단, 원불교인권위원회, 참여연대, 천주교인권위원회, 평등과연대로, 인권운동더하기, 한국교회인권센터, 한국기독교사형폐지운동연합회, 한국천주교주교회의정의평화위원회사형제도폐지소위원회, 한국사형폐지운동협의회",
+   "summary": "사형제도 폐지를 촉구하는 세계 사형반대의 날 기념 빔프로젝션 행사 개최 알림",
+   "org": "민변",
+   "source": "homepage",
+   "keywords": [
+    "인권"
+   ],
+   "published": "2026-11-30T19:28+09:00",
+   "url": "https://www.minbyun.or.kr/70655/",
+   "sources": [
+    {
+     "title": "[사형제도폐지 종교·인권·시민단체 연석회의][취재요청] 24주년 세계 사형반대의 날 기념행사 2026 CITIES FOR LIFE 2026 SEOUL KOREA 세계사형반대의날_CitiesForLife 24주년 기념 빔버타이징",
+     "url": "https://www.minbyun.or.kr/70655/",
+     "press": "민변 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "구 국군방첩사령부 기록 이관 중단 및 검증 요구",
+   "datetime": "2026.11.30(월) 오전",
+   "place": "서울 용산구 국방부 앞",
+   "hosts": "민족민주열사·희생자추모(기념)단체연대회의, 전국민족민주유가족협의회, 열린군대를위한시민연대, 투명사회를위한정보공개센터",
+   "summary": "구 국군방첩사령부의 사찰·정치개입 기록에 대한 훼손·폐기·선별 방지를 위한 즉각적 검증 요구 및 '방첩사 기록관리법' 제정 전까지 국방부의 기록 이관 중단 촉구",
+   "org": "연대회의",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-11-30T13:01+09:00",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289805&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "sources": [
+    {
+     "title": "[오마이포토] 구)국군방첩사령부 '깜깜이' 기록 이관 중단, 검증 요구",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289805&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "press": "ohmynews.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "가사소송법 전부개정안 본회의 조속 통과 촉구",
+   "datetime": "2026.11.30(월) 기사 기준 발표 (오늘 기자회견)",
+   "place": "국회 소통관",
+   "hosts": "한국여성변호사회",
+   "summary": "국회 법사위를 통과한 가사소송법 전부개정안의 12월 3일 본회의 처리 촉구 및 정부·사법부의 시행령·대법원규칙 정비와 가정법원 인력·예산 확충 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-11-30T11:20+09:00",
+   "url": "https://news.ifm.kr/news/articleView.html?idxno=485884",
+   "sources": [
+    {
+     "title": "여성변호사회 \"가사소송법 전부개정안, 12월 3일 본회의서 반드시 통과...",
+     "url": "https://news.ifm.kr/news/articleView.html?idxno=485884",
+     "press": "news.ifm.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "전작권 환수 1만 시민 서명 전달",
+   "datetime": "2026.11.30(월) 오전 11시",
+   "place": "서울 청와대 분수대 앞",
+   "hosts": "평화주권행동 평화너머",
+   "summary": "조건부 전작권 전환 정책 폐기와 대통령의 헌법상 작전통제권 행사, 주한미군 역외 활동 방지를 위한 법·제도적 장치 마련 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-11-30T11:53+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261130106200013?input=1196m",
+   "sources": [
+    {
+     "title": "전작권 환수 서명 전달 기자회견 , 발언하는 평화너머 이사장",
+     "url": "https://www.yna.co.kr/view/PYH20261130106200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "전작권 환수 서명 전달 기자회견 , 발언하는 평화너머 이사장",
+     "url": "https://www.yna.co.kr/view/PYH20261130106300013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "전작권 환수 서명 전달 기자회견 , 발언하는 평화너머 이사장",
+     "url": "https://www.yna.co.kr/view/PYH20261130106400013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "평화너머, 전작권 환수 서명 전달 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261130106700013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "평화너머, 전작권 환수 서명 전달 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261130107000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "평화너머, 전작권 환수 서명 전달 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261130106600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "평화너머, 전작권 환수 서명 전달 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261130106500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "평화너머, 전작권 환수 서명 전달 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261130107500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "평화너머, 전작권 환수 서명 전달 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261130108200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "전작권 환수 외치는 평화너머 관계자들",
+     "url": "https://www.yna.co.kr/view/PYH20261130108600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "전작권 환수 외치는 평화너머 관계자들",
+     "url": "https://www.yna.co.kr/view/PYH20261130108900013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "전작권 환수 외치는 평화너머 관계자들",
+     "url": "https://www.yna.co.kr/view/PYH20261130109100013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "1950년대 머물어 있는 전작권 환수",
+     "url": "https://www.yna.co.kr/view/PYH20261130107400013?input=1196m",
+     "press": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "낙동강 재자연화 국정과제 이행 촉구",
+   "datetime": "2026.11.30(월) 오전 11시",
+   "place": "낙동강유역환경청 앞",
+   "hosts": "낙동강네트워크",
+   "summary": "정부의 낙동강 재자연화 국정과제 이행계획 후퇴 비판, 취·양수 시설 조기 개선 및 보 수문 개방 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-11-30T11:57+09:00",
+   "url": "https://www.news1.kr/local/busan-gyeongnam/6370389",
+   "sources": [
+    {
+     "title": "환경단체, 낙동강 재자연화 국정과제 이행 촉구…\"보 개방하라\"",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6370389",
+     "press": "news1.kr"
+    },
+    {
+     "title": "환경단체 “낙동강 재자연화 국정과제 즉각 이행하라”",
+     "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556244",
+     "press": "knnews.co.kr"
+    },
+    {
+     "title": "낙동강 재자연화 요구 환경단체 '공동투쟁' 선포",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430342",
+     "press": "daily.hankooki.com"
+    },
+    {
+     "title": "환경단체 \"낙동강 취·양수시설 개선 사업 내년까지 조기 완공하라\"",
+     "url": "https://www.idomin.com/news/articleView.html?idxno=2020897",
+     "press": "idomin.com"
+    },
+    {
+     "title": "늦춰진 이재명 정부 낙동강 보 처리 방안…환경단체 전면 투쟁 선포",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026113014490716050",
+     "press": "busan.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "캐피탈사 렌탈 취급한도 확대 방안 철회 촉구",
+   "datetime": "2026.11.30(월) 오후",
+   "place": "서울 청와대 사랑채 앞 분수대 광장",
+   "hosts": "한국렌터카사업조합연합회, 한국중소렌터카협동조합, 전국중소렌터카협의회",
+   "summary": "금융위원회 여신전문금융업감독규정 개정안의 캐피탈사 렌탈 취급한도 확대 방안 철회 및 의견제출 기한 연장 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-11-30T15:11+09:00",
+   "url": "https://www.mt.co.kr/industry/2026/11/30/2026113014441184998",
+   "sources": [
+    {
+     "title": "이것이 공정한 경쟁?…靑으로 간 렌터카업계, 캐피탈사 한도 확대 반발",
+     "url": "https://www.mt.co.kr/industry/2026/11/30/2026113014441184998",
+     "press": "mt.co.kr"
+    },
+    {
+     "title": "[AT현장]\"캐피탈사 렌탈 한도 확대 철회하라\"…렌트카의 외침",
+     "url": "https://www.asiatime.co.kr/article/20261130500367",
+     "press": "asiatime.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "친밀관계폭력 법제화 촉구",
+   "datetime": "2026.11.30(월) 오전 11시",
+   "place": "국회 소통관",
+   "hosts": "(가칭) 친밀관계폭력 대응 경기공동행동",
+   "summary": "교제폭력을 포괄하는 친밀관계폭력 법제화 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-11-30T15:41+09:00",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289824&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "sources": [
+    {
+     "title": "\"피해자가 살아 있을 때 폭력을 멈춰야 합니다\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289824&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "press": "ohmynews.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "한신대 우즈베키스탄 유학생 강제출국 사건 특정감사 촉구",
+   "datetime": "2026.11.30(월)",
+   "place": "서울 여의도 국회 소통관",
+   "hosts": "한신대학교 총학생회 비상대책위원회, 진보당 손솔 의원실",
+   "summary": "한신대 우즈베키스탄 유학생 강제출국 사건의 진상 규명을 위해 교육부의 특정감사 실시 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-11-30T17:58+09:00",
+   "url": "https://www.hani.co.kr/arti/area/capital/1289804.html",
+   "sources": [
+    {
+     "title": "한신대 총학생회, 교육부에 ‘우즈벡 학생 집단 강제출국’ 특정감사 촉...",
+     "url": "https://www.hani.co.kr/arti/area/capital/1289804.html",
+     "press": "hani.co.kr"
+    },
+    {
+     "title": "한신대 유학생 강제출국 사건 3년…총학생회 “교육부 특정감사 착수해...",
+     "url": "https://www.kyeonggi.com/article/20261130580712",
+     "press": "kyeonggi.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "전시작전통제권 즉각 환수 및 조건부 전환 정책 재검토 촉구",
+   "datetime": "2026.11.30(월) 오전",
+   "place": "청와대 분수대광장 앞",
+   "hosts": "평화주권행동 평화너머",
+   "summary": "'조건에 기초한 전작권 전환' 정책 전면 재검토 및 전작권 즉각 환수, 미래연합사 구상 철회, 주한미군 역외 활동 및 기지의 대중국 전쟁기지화 금지 법·제도 마련 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대",
+    "기자회견"
+   ],
+   "published": "2026-11-30T19:02+09:00",
+   "url": "http://www.tongilnews.com/news/articleView.html?idxno=218403",
+   "sources": [
+    {
+     "title": "\"조건 기초한 전환 아니라 주권 되찾는 환수 시급하다\"",
+     "url": "http://www.tongilnews.com/news/articleView.html?idxno=218403",
+     "press": "tongilnews.com"
+    }
+   ]
+  },
+  {
+   "type": "토론회",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "계절 이주노동자 노동인권보호 및 제도개선 과제",
+   "datetime": "2026.11.30(월)",
+   "place": "국회",
+   "hosts": "국회노동포럼, 이학영·박해철·이용우·신장식·윤종오·손솔·정혜경 의원",
+   "summary": "계절근로자 제도의 브로커 의존 및 인권침해 문제에 대한 정부의 적극적 제도개선 촉구",
+   "org": "민변",
+   "source": "naver",
+   "keywords": [
+    "토론회",
+    "인권"
+   ],
+   "published": "2026-11-30T18:28+09:00",
+   "url": "http://www.ikpnews.net/news/articleView.html?idxno=72144",
+   "sources": [
+    {
+     "title": "\"계절근로자 인신매매까지 낳는 브로커 개입, 언제 근절하나\"",
+     "url": "http://www.ikpnews.net/news/articleView.html?idxno=72144",
+     "press": "ikpnews.net"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "쿠팡 개인정보 유출 관련 미국 정부 비판 반발",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "미국 정부의 쿠팡 제재 비판에 대해 자국 기업 쿠팡의 불법행위 비호와 국내 규제 무력화 시도 즉각 중단 촉구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-11-30T00:00+09:00",
+   "url": "https://news.tf.co.kr/read/economy/2394075.htm",
+   "sources": [
+    {
+     "title": "[쿠팡 유출 1년上] 고객은 돌아왔지만…1.8조 적자에 소송·통상 등 과제...",
+     "url": "https://news.tf.co.kr/read/economy/2394075.htm",
+     "press": "news.tf.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "신임 법무부장관 취임에 따른 형사사법체계 개편 과제 촉구",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "신임 법무부장관의 탈검찰화 실현, 검사 정원 조정, 수사·기소 분리 원칙 준수 및 인권 보호 제도 개선 촉구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "인권",
+    "논평"
+   ],
+   "published": "2026-11-30T18:00+09:00",
+   "url": "https://www.lawleader.co.kr/news/articleView.html?idxno=20533",
+   "sources": [
+    {
+     "title": "참여연대 \"검찰 간판만 바꿔선 안 돼\"…이용철 법무장관에 개혁 촉구",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=244564",
+     "press": "ngonews.kr"
+    },
+    {
+     "title": "참여연대 \"이용철 법무부장관, 형사사법체계 안착 전력 다해야\"",
+     "url": "https://www.lawleader.co.kr/news/articleView.html?idxno=20533",
+     "press": "lawleader.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "대한소방공제회 제2차 공공기관 지방 이전 계획 전면 백지화 촉구",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "한국노총 공무원연맹, 전국소방안전공무원노동조합, 대한소방공제회 노동조합",
+   "summary": "대한소방공제회를 제2차 공공기관 지방 이전 대상에서 제외하고 이전 계획 전면 백지화 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-11-30T12:48+09:00",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=660350",
+   "sources": [
+    {
+     "title": "정부 공공기관 지방 이전에 공제회 반발 확산...소방노조 \"전면 백지화...",
+     "url": "https://www.kmaeil.com/news/articleView.html?idxno=660350",
+     "press": "kmaeil.com"
+    },
+    {
+     "title": "\"지방 옮기면 10년간 8.6조 손실\"…소방공제회 이전 계획 '철회' 촉구",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03368566645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "press": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "디지털헬스케어법 졸속 처리 중단 및 의료정보 보호 장치 마련",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "한국노총",
+   "summary": "정신질환·유전질환 등 민감 의료정보의 본인 동의 없는 활용 우려 제기 및 디지털헬스케어법 연내 처리 중단, 입법공청회 개최, 정보주체 동의권·거부권 보장 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "성명",
+    "토론회"
+   ],
+   "published": "2026-11-30T15:44+09:00",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084809",
+   "sources": [
+    {
+     "title": "양대 노총 \"디지털헬스케어법 처리 중단하라\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084809",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "디지털헬스케어법 연내 처리 속도… 민주노총 “동의 없는 민감정보 활용...",
+     "url": "https://www.hinews.co.kr/view.php?ud=202611301550368538cd8b879b3c_48",
+     "press": "hinews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "발전공기업 통합 법안 보완 촉구 (재생에너지 중심 설계, 노동자 고용보호, 통합추진위 구성)",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "공공재생에너지연대",
+   "summary": "발전공기업 통합 법안에 재생에너지 확대·공공성 강화 목표 명시, 정부 출자 근거 마련, 발전5사·자회사·협력업체 노동자 고용보호 명문화, 통합추진위원회에 노동자·시민사회 대표 참여 확대 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-11-30T11:04+09:00",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=244588",
+   "sources": [
+    {
+     "title": "공공재생에너지연대, 발전공기업 통합 법안 보완 촉구…정부 출자·고용...",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=244588",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "내년 교육재정 부족 및 지방교육재정교부금법 개편안 재검토 촉구",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "대한민국교육감협의회",
+   "summary": "내년도 교부금 규모 9조 5000억원 부족 지적하며 교부금 규모 재검토 및 올해 정산분 지급 보장, '교육재정 상생안' 본회의 부의 및 비교·검토, 미래대응기금에 초·중등교육 지원 명시 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-11-30T14:38+09:00",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3453349",
+   "sources": [
+    {
+     "title": "교육감협의회 \"내년 교육재정 9조 5000억 부족… 교부금 규모 재검토해...",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3453349",
+     "press": "newscj.com"
+    },
+    {
+     "title": "교부금법 자동부의 하루 앞 …교육감협 \"교육재정 상생안도 본회의 올려...",
+     "url": "https://www.jbnews.com/news/articleView.html?idxno=1517262",
+     "press": "jbnews.com"
+    },
+    {
+     "title": "교부금법 자동부의 하루 앞… 교육계 420여개 단체 , 민주당에 철회 요구",
+     "url": "https://www.fnnews.com/news/202611301259195462",
+     "press": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "폐기물 사용 시멘트 6가크롬 검출 논란 관련 3자 공개토론 및 자료 공개 요구",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "시멘트환경문제해결범국민대책위원회",
+   "summary": "폐기물 사용 시멘트의 6가크롬 불검출 주장에 대한 공개 검증 촉구 및 3자 공개토론 제안",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-11-30T14:48+09:00",
+   "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108380",
+   "sources": [
+    {
+     "title": "폐기물 사용 시멘트 안전성 '진실공방' 어느쪽 말이 맞나?",
+     "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108380",
+     "press": "womentimes.co.kr"
+    },
+    {
+     "title": "폐기물 사용 시멘트가 안전하다? 논란 '재점화'…범대위 \"6가크롬 불검출...",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304098",
+     "press": "financialpost.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "헌법재판관 미임명 한덕수 직무유기 유죄 선고 관련",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "한덕수 전 국무총리의 헌법재판관 미임명 직무유기 1심 유죄 선고를 환영하며, 최상목 재판의 재개를 위해 대법원의 재판부 기피신청 재항고 즉각 기각 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-11-30T19:28+09:00",
+   "url": "https://peoplepower21.org/government/2057164",
+   "sources": [
+    {
+     "title": "[논평] 헌재재판관 미임명 한덕수 직무유기 유죄, 당연하다",
+     "url": "https://peoplepower21.org/government/2057164",
+     "press": "참여연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "케이프타운 평화의 소녀상 설치 방해 및 외교부 대응 비판",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "정의기억연대",
+   "summary": "일본 정부의 압박으로 케이프타운 평화의 소녀상 설치가 무산된 데 대해 외교부의 소극적 대응을 비판하며, 정부의 적극적 외교 대응 촉구",
+   "org": "정의기억연대",
+   "source": "naver",
+   "keywords": [
+    "인권"
+   ],
+   "published": "2026-11-30T17:16+09:00",
+   "url": "http://www.ddanzi.com/900674246",
+   "sources": [
+    {
+     "title": "외교부는 부재중 : 케이프타운에 피어날 나비 같은 소녀상",
+     "url": "http://www.ddanzi.com/900674246",
+     "press": "ddanzi.com"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-11-30",
+   "scope": "전국",
+   "title": "용인·평택 반도체 클러스터 사업 재검토 및 초광역특구법 절차 완화 중단 촉구",
+   "datetime": "2026.11.30(월)",
+   "place": "",
+   "hosts": "전국환경비상시국회의",
+   "summary": "용인·평택 반도체 사업의 전력·용수 확보 불투명성을 지적하며 사업 일정 재검토와 초광역특구법을 통한 인허가 절차 완화 중단 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-11-30T10:40+09:00",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=244575",
+   "sources": [
+    {
+     "title": "전국환경비상시국회의 \"전력도 물도 부족한데 용인 반도체 왜 서두르나...",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=244575",
+     "press": "ngonews.kr"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-11-30.hwpx"
+ }
+}
