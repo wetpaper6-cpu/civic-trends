@@ -5,7 +5,7 @@
  "period_end": "2026-11-29",
  "period_label": "2026.11.27(금) ~ 2026.11.29(일)",
  "generated_at": "2026-11-30T11:21+09:00",
- "count": 18,
+ "count": 14,
  "keywords": [
   "청와대",
   "분수대",
@@ -204,26 +204,7 @@
      "title": "정년연장 불발…한 노총 “연내 입법” vs 경총 “시한 얽매이지 말아야...",
      "url": "https://www.segye.com/newsView/20261127511561?OutUrl=naver",
      "press": "segye.com"
-    }
-   ]
-  },
-  {
-   "type": "기자회견",
-   "date": "2026-11-29",
-   "scope": "전국",
-   "title": "법정 정년 65세 연장 연내 입법 촉구",
-   "datetime": "2026.11.29(일)",
-   "place": "확인 필요",
-   "hosts": "한국노총",
-   "summary": "노사 합의 불발을 이유로 입법을 미루지 말고 65세 법정 정년연장 입법에 즉각 돌입할 것 촉구",
-   "org": "한국노총",
-   "source": "naver",
-   "keywords": [
-    "기자회견"
-   ],
-   "published": "2026-11-29T20:56+09:00",
-   "url": "https://www.khan.co.kr/article/202611292056005",
-   "sources": [
+    },
     {
      "title": "‘2037년 65세 정년연장’ 연내 입법, 정부·여당 의지에 달렸다",
      "url": "https://www.khan.co.kr/article/202611292056005",
@@ -302,30 +283,6 @@
      "title": "기후변화에 세계 수자원 줄어, AI 데이터센터 확산으로 용수 관리 대책...",
      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453110",
      "press": "businesspost.co.kr"
-    }
-   ]
-  },
-  {
-   "type": "성명",
-   "date": "2026-11-28",
-   "scope": "전국",
-   "title": "대통령비서실 이해충돌 관련 정보공개 거부 처분 및 이해충돌 관리 책임 문제",
-   "datetime": "2026.11.28(토)",
-   "place": "",
-   "hosts": "참여연대",
-   "summary": "대통령비서실의 부실한 정보공개 거부 처분 책임 지적 및 고위공직자 이해충돌 방지제도 점검과 사적 이해관계자 신고 내역 공개 촉구",
-   "org": "참여연대",
-   "source": "naver",
-   "keywords": [
-    "청와대"
-   ],
-   "published": "2026-11-28T17:14+09:00",
-   "url": "https://www.ngonews.kr/news/articleView.html?idxno=244398",
-   "sources": [
-    {
-     "title": "참여연대 \" 청와대 이해충돌 관리 구멍\"…정보도 확인 않고 '비공개 처분...",
-     "url": "https://www.ngonews.kr/news/articleView.html?idxno=244398",
-     "press": "ngonews.kr"
     }
    ]
   },
@@ -471,35 +428,6 @@
   },
   {
    "type": "논평",
-   "date": "2026-11-29",
-   "scope": "전국",
-   "title": "5G 단독모드 도입과 ‘반쪽 5G’ 요금 논란",
-   "datetime": "2026.11.29(일)",
-   "place": "",
-   "hosts": "참여연대 민생희망본부",
-   "summary": "LTE 망 혼용 ‘반쪽 5G’ 요금을 받아온 것에 대해 부당이득 환수 및 5G 요금 획기적 인하 촉구",
-   "org": "참여연대",
-   "source": "naver",
-   "keywords": [
-    "논평"
-   ],
-   "published": "2026-11-29T16:36+09:00",
-   "url": "https://www.khan.co.kr/article/202611291636001",
-   "sources": [
-    {
-     "title": "LG유플러스·SKT도 ‘진짜 5G’ 개시…“이제라도 요금 낮춰라” 비판도",
-     "url": "https://www.khan.co.kr/article/202611291636001",
-     "press": "khan.co.kr"
-    },
-    {
-     "title": "드디어 통신 3사 모두 ‘진짜 5G’…“이제라도 요금 낮춰야”",
-     "url": "https://www.khan.co.kr/article/202611292024015",
-     "press": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "type": "논평",
    "date": "2026-11-27",
    "scope": "전국",
    "title": "대통령비서실 이해충돌 정보 비공개 처분 및 정보공개소송 취하",
@@ -519,6 +447,11 @@
      "title": "[보도자료] 청와대, ‘정보 부존재’ 임에도 ‘비공개 처분’해",
      "url": "https://peoplepower21.org/government/2057062",
      "press": "참여연대 홈페이지"
+    },
+    {
+     "title": "참여연대 \" 청와대 이해충돌 관리 구멍\"…정보도 확인 않고 '비공개 처분...",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=244398",
+     "press": "ngonews.kr"
     }
    ]
   },
@@ -548,6 +481,16 @@
      "title": "참여연대 \"7년 늦은 5G 단독모드\"… 통신사 사과하고 요금 낮춰라",
      "url": "https://www.ngonews.kr/news/articleView.html?idxno=244461",
      "press": "ngonews.kr"
+    },
+    {
+     "title": "LG유플러스·SKT도 ‘진짜 5G’ 개시…“이제라도 요금 낮춰라” 비판도",
+     "url": "https://www.khan.co.kr/article/202611291636001",
+     "press": "khan.co.kr"
+    },
+    {
+     "title": "드디어 통신 3사 모두 ‘진짜 5G’…“이제라도 요금 낮춰야”",
+     "url": "https://www.khan.co.kr/article/202611292024015",
+     "press": "khan.co.kr"
     }
    ]
   },
@@ -555,24 +498,23 @@
    "type": "집회",
    "date": "2026-11-27",
    "scope": "전국",
-   "title": "공제회·한국투자공사 금융기관 지방이전 저지 총력 결의대회",
+   "title": "청해부대 파견 연장 반대 대학생 단식 농성",
    "datetime": "2026.11.27(금)",
-   "place": "서울 종로구 청와대 앞",
-   "hosts": "공제회노동조합협의회, 한국투자공사 노동조합, 전국사무금융서비스노동조합 공공금융업종본부",
-   "summary": "공제회·한국투자공사 금융기관의 일방적 지방이전 즉각 철회 요구",
-   "org": "민주노총",
+   "place": "국회의사당역 5번 출구 앞",
+   "hosts": "우회파병 결사반대 대학생 단식 농성단",
+   "summary": "청해부대 파견 연장 수정동의안 부결 촉구 및 우회파병 반대 요구",
+   "org": "기타 단체",
    "source": "naver",
    "keywords": [
-    "청와대",
-    "집회"
+    "기자회견"
    ],
-   "published": "2026-11-27T15:22+09:00",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888053",
+   "published": "2026-11-28T17:31+09:00",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289279&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
    "sources": [
     {
-     "title": "공제회·KIC 노조 1000명 청와대 결집…\"일방적 지방 이전 철회하라\"",
-     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888053",
-     "press": "hansbiz.co.kr"
+     "title": "\"전범국 돌격대 될 수 없다\"... 대학생들 거리로",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289279&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "press": "ohmynews.com"
     }
    ]
   },
@@ -660,30 +602,6 @@
      "title": "“성적 동의 없으면 강간”… ‘세계 여성 폭력 추방 주간’ 맞아 집회",
      "url": "https://www.chosun.com/national/national_general/2026/11/28/XJ6BXMTAXJB35GBKETSQZ2DXJY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "press": "chosun.com"
-    }
-   ]
-  },
-  {
-   "type": "집회",
-   "date": "2026-11-27",
-   "scope": "전국",
-   "title": "청해부대 파견 연장 반대 대학생 단식 농성",
-   "datetime": "2026.11.27(금)",
-   "place": "국회의사당역 5번 출구 앞",
-   "hosts": "우회파병 결사반대 대학생 단식 농성단",
-   "summary": "청해부대 파견 연장 수정동의안 부결 촉구 및 우회파병 반대 요구",
-   "org": "기타 단체",
-   "source": "naver",
-   "keywords": [
-    "기자회견"
-   ],
-   "published": "2026-11-28T17:31+09:00",
-   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289279&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-   "sources": [
-    {
-     "title": "\"전범국 돌격대 될 수 없다\"... 대학생들 거리로",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289279&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "press": "ohmynews.com"
     }
    ]
   }

@@ -431,7 +431,7 @@ def is_workplace_union(h):
     """특정 기업·기관의 노조 (산별·총연맹 등 전국 단위 노조는 제외)"""
     h = re.sub(r"\(.*?\)", "", h).strip()
     last = h.split()[-1] if h.split() else ""
-    if re.search(r"(공단|공사|은행|병원|의료원|대학교|재단|진흥원|공무원연금|보험공단)\s?(노동조합|노조)", h):
+    if re.search(r"(공단|공사|공제회|은행|병원|의료원|대학교|재단|진흥원|공무원연금|보험공단)\s?(노동조합|노조)", h):
         return True  # 근로복지공단 노동조합 등 특정 기관 노조
     if last != h and UNION_END.search(last) and not UNION_WIDE.search(last):
         return True  # 민주노총 공공운수노조 한국지역난방노동조합 등
@@ -576,6 +576,14 @@ def merge_similar(events):
         for o in out:
             same_hosts = same_host_set(e["hosts"], o["hosts"])
             overlap = len(topic_grams(e["title"]) & topic_grams(o["title"]))
+            # 금~일처럼 여러 날 묶음에서는 같은 발표가 날짜만 달리 잡히기도 함: 같은 주체·같은 유형·주제 강하게 겹치면 합침
+            if e["date"] != o["date"] and same_hosts and overlap >= 4:
+                keep, drop = (o, e) if o["date"] <= e["date"] else (e, o)
+                urls = {x["url"] for x in keep["sources"]}
+                keep["sources"] += [x for x in drop["sources"] if x["url"] not in urls]
+                if keep is e:
+                    out[out.index(o)] = e
+                break
             if e["date"] == o["date"] and (
                     (e["type"] == o["type"] and ((same_hosts and overlap >= 2) or overlap >= 5))
                     or (same_hosts and overlap >= 4)):  # 같은 단체가 같은 날 같은 주제로 낸 기자회견·성명
