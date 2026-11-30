@@ -161,7 +161,7 @@ def build_index():
     notice = ""
     if first:
         d = date.fromisoformat(first)
-        notice = f"첫 주간 동향은 {d.month}월 {d.day}일({WEEKDAYS[d.weekday()]}) 저녁 7시에 올라옵니다."
+        notice = f"첫 주간 동향은 {d.month}월 {d.day}일({WEEKDAYS[d.weekday()]}) 오후 5시 30분에 올라옵니다."
     save_json(DATA_DIR / "index.json",
               {"updated": now_kst().isoformat(timespec="minutes"), "entries": entries,
                "weekly_notice": notice})
