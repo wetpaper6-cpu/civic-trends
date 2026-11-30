@@ -143,7 +143,7 @@ async function load(date) {
     const idx = await get("data/index.json");
     entries = idx.entries;
     notice = idx.weekly_notice || "";
-    $("#sub").textContent = `일~목 오후 5시 30분 게재 · 목요일 주간 동향 · 마지막 업데이트 ${idx.updated.replace("T", " ").slice(0, 16)}`;
+    $("#sub").textContent = `일~목 오후 4시 30분 게재 · 목요일 주간 동향 · 마지막 업데이트 ${idx.updated.replace("T", " ").slice(0, 16)}`;
     $("#date").innerHTML = entries.map(e => `<option value="${e.date}">${e.label}${e.weekly ? " · 주간 포함" : ""} (${e.count}건)</option>`).join("");
     $("#date").onchange = e => load(e.target.value);
     if (entries.length) await load(entries[0].date);
