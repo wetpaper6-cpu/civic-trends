@@ -72,7 +72,7 @@ def shade(cell, color):
 
 def daily_docx(d, out):
     doc = new_doc()
-    doc.add_heading("시민사회 동향", 0)
+    doc.add_heading("시민사회 동향", 1)
     p = doc.add_paragraph()
     r = p.add_run(f"{d['period_label']}  ·  총 {d['count']}건")
     r.font.color.rgb = GREY
@@ -108,25 +108,25 @@ def bullets(doc, items):
 
 def weekly_docx(w, out):
     doc = new_doc()
-    doc.add_heading("주간 시민사회 동향", 0)
+    doc.add_heading("주간 시민사회 동향", 1)
     p = doc.add_paragraph()
     r = p.add_run(f"{w['period_label']}  ·  기자회견·토론회·성명·논평 등 {w['count']}건")
     r.font.color.rgb = GREY
 
-    doc.add_heading("1. 개요", 1)
+    doc.add_heading("1. 개요", 2)
     bullets(doc, as_list(w["overview"]))
-    doc.add_heading("2. 주요 정책/기조 현안", 1)
+    doc.add_heading("2. 주요 정책/기조 현안", 2)
     for i, it in enumerate(w["main_issues"]):
         doc.add_heading(f"{LETTERS[i]}. {it['title']}", 3)
         bullets(doc, points(it))
-    doc.add_heading("3. 그 외 주요 쟁점", 1)
+    doc.add_heading("3. 그 외 주요 쟁점", 2)
     for i, it in enumerate(w["other_issues"]):
         doc.add_heading(f"{LETTERS[i]}. {it['title']}", 3)
         bullets(doc, points(it))
     if not w["other_issues"]:
         doc.add_paragraph("-")
 
-    doc.add_heading("4. 참고자료", 1)
+    doc.add_heading("4. 참고자료", 2)
     table = doc.add_table(rows=1, cols=3)
     table.style = "Table Grid"
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
