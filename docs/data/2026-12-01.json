@@ -1,0 +1,605 @@
+{
+ "kind": "daily",
+ "date": "2026-12-01",
+ "period_start": "2026-12-01",
+ "period_end": "2026-12-01",
+ "period_label": "2026.12.01(화)",
+ "generated_at": "2026-12-01T16:31+09:00",
+ "count": 15,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "정책협약 불이행 규탄 및 정년 65세 연내 입법 촉구",
+   "datetime": "2026.12.01(화) 오후 2시",
+   "place": "더불어민주당 중앙당사 앞",
+   "hosts": "한국노총",
+   "summary": "정부·여당의 정책협약 불이행 규탄 및 65세 법정 정년연장 연내 입법 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-12-01T16:12+09:00",
+   "url": "http://news.inochong.org/detail.php?number=6712&thread=22r19",
+   "sources": [
+    {
+     "title": "한국노총 , “정년연장 연내 입법 외면하면 반드시 책임 물을 것”",
+     "url": "http://news.inochong.org/detail.php?number=6712&thread=22r19",
+     "press": "news.inochong.org"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "1회용컵 보증금제 시행 무산 관련 환경부장관 고발",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "환경운동연합",
+   "summary": "1회용컵 보증금제 시행을 무산시킨 정부 책임을 묻는 환경부장관 고발 및 제도 이행 촉구",
+   "org": "환경운동연합",
+   "source": "homepage",
+   "keywords": [
+    "논평",
+    "성명"
+   ],
+   "published": "2026-12-01T11:09+09:00",
+   "url": "https://www.jibs.co.kr/news/articles/articlesDetail/68107?feed=na",
+   "sources": [
+    {
+     "title": "[논평] 전국 확대 시행 고시 기한 1년째 외면한 기후에너지환경부장관을 고발한다 0 0 4시간전 조회 138",
+     "url": "https://kfem.or.kr/recycle/?idx=176127638&bmode=view",
+     "press": "환경운동연합 홈페이지"
+    },
+    {
+     "title": "1회용컵 보증금제 내팽개친 정부.. 환경 단체 \"기후부장관 고발\"",
+     "url": "https://www.jibs.co.kr/news/articles/articlesDetail/68107?feed=na",
+     "press": "jibs.co.kr"
+    },
+    {
+     "title": "환경 단체 \"김성환 장관 직무유기 혐의 고발\"…컵 보증금제 파행",
+     "url": "https://www.news1.kr/local/jeju/6371726",
+     "press": "news1.kr"
+    },
+    {
+     "title": "\"1회용컵 보증금 전국 확대 외면 기후부 장관 고발\"",
+     "url": "http://www.samdailbo.com/news/articleView.html?idxno=273382",
+     "press": "samdailbo.com"
+    },
+    {
+     "title": "\"1회용컵 보증금제 정상화해야\"",
+     "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402950",
+     "press": "jejudomin.co.kr"
+    },
+    {
+     "title": "1회용컵 보증금제 1년째 외면… 환경 단체 \"김성환 장관 고발\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084994",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "회용컵 보증금제 제주·세종에만 4년째…전국 확대 미룬 장관 고발 예고",
+     "url": "https://www.newsjeju.net/news/articleView.html?idxno=429184",
+     "press": "newsjeju.net"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "중등 내신 부정행위 관리 지침 재수립",
+   "datetime": "2026.12.01(화) 오전",
+   "place": "서울 종로구 청와대 사랑채 앞",
+   "hosts": "전국교직원노동조합",
+   "summary": "교육부 중등 내신 부정행위 관리 지침 유예 및 재수립 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-12-01T10:25+09:00",
+   "url": "https://www.newsis.com/view/NISI20261201_0021550875",
+   "sources": [
+    {
+     "title": "전교조, 중등 내신 부정행위 관리 지침 재수립 촉구",
+     "url": "https://www.newsis.com/view/NISI20261201_0021550875",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"중등 내신 부정행위 관리 지침 유예하라\"",
+     "url": "https://www.newsis.com/view/NISI20261201_0021550874",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"교육부는 중등 내신 부정행위 관리 지침 유예하고 재수립하라\"",
+     "url": "https://www.newsis.com/view/NISI20261201_0021550893",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전국교직원노동조합, 내신 부정행위 관리 지침 재수립 촉구",
+     "url": "https://www.newsis.com/view/NISI20261201_0021550892",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전국교직원노동조합, 중등 내신 부정행위 관리 지침 재수립 촉구",
+     "url": "https://www.newsis.com/view/NISI20261201_0021550894",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"교육부는 중등 내신 부정행위 관리 지침 유예하고 재수립하라\"",
+     "url": "https://www.newsis.com/view/NISI20261201_0021550873",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전교조, 중등 내신 부정행위 관리 지침 재수립 촉구",
+     "url": "https://www.newsis.com/view/NISI20261201_0021550895",
+     "press": "newsis.com"
+    },
+    {
+     "title": "교사노조 \"내신 부정행위 관리 지침, 기말고사 적용 중단해야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261201084000004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "교사노조 \"내신 부정행위 관리 지침, 기말고사 적용 중단해야\"",
+     "url": "https://biz.sbs.co.kr/article_hub/20000349983?division=NAVER",
+     "press": "biz.sbs.co.kr"
+    },
+    {
+     "title": "교사노조 \"내신 부정행위 관리 지침, 기말고사 적용 중단해야\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871744&plink=ORI&cooper=NAVER",
+     "press": "news.sbs.co.kr"
+    },
+    {
+     "title": "전교조 “내신 부정행위 관리 지침, 기말고사 적용 중단해야”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727027&ref=A",
+     "press": "news.kbs.co.kr"
+    },
+    {
+     "title": "전교조 \"내신 부정행위 관리 지침, '졸속 행정'‥당장 중단해야\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870008_36918.html",
+     "press": "imnews.imbc.com"
+    },
+    {
+     "title": "\"대책 아닌 책임 전가\"...교사노조, 내신 부정행위 지침 변경 촉구",
+     "url": "https://news.ifm.kr/news/articleView.html?idxno=486030",
+     "press": "news.ifm.kr"
+    },
+    {
+     "title": "전교조 \"내신 부정행위 대응 방안, 대책 아닌 책임 전가\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233920",
+     "press": "mbn.mk.co.kr"
+    },
+    {
+     "title": "\"교사가 보안 검색 직원이냐\"…전교조, 내신 부정행위 지침 재검토 촉구",
+     "url": "https://www.newsis.com/view/NISX20261201_0003890030",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"학교시험 관리지침 전면 재수립하라\"",
+     "url": "https://www.newsis.com/view/NISI20261201_0021550890",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전교조 \"수능 대책 내신에 복붙… 기말고사 일괄 적용 중단\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084992",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "국군사관학교 신설 및 육·해·공군사관학교 통폐합 반대 여론조사 결과 발표",
+   "datetime": "2026.12.01(화)",
+   "place": "국회",
+   "hosts": "사관학교 폐교 저지 국민연대",
+   "summary": "정부·여당의 국군사관학교 신설 및 사관학교 통폐합 추진 철회 촉구 및 기존 사관학교 유지·개선과 비용·효과 분석 공개 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "성명"
+   ],
+   "published": "2026-12-01T10:32+09:00",
+   "url": "https://monthly.chosun.com/news/articleView.html?idxno=72178",
+   "sources": [
+    {
+     "title": "국민 3명 중 2명, 전문성 훼손 '국군사관학교' 반대",
+     "url": "https://monthly.chosun.com/news/articleView.html?idxno=72178",
+     "press": "monthly.chosun.com"
+    },
+    {
+     "title": "국민 3분의 2 \"사관학교 유지·개선\"…통폐합 반발 여전",
+     "url": "https://www.sidae.com/article/2026120110015489304",
+     "press": "sidae.com"
+    },
+    {
+     "title": "국힘 \"국민 10명 중 6명 이상, 국군사관학교 신설 반대\"",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2025533",
+     "press": "m-i.kr"
+    },
+    {
+     "title": "사관학교 통폐합 논란…국민 3명 중 2명 \"사관학교 지켜야\"",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768474",
+     "press": "gukjenews.com"
+    },
+    {
+     "title": "임종득·국민연대 “국민 66.6%, 사관학교 통폐합 반대…졸속 추진 멈춰...",
+     "url": "http://www.breaknews.com/1255542",
+     "press": "breaknews.com"
+    },
+    {
+     "title": "국민 66.6% \"기존 육·해·공군사관학교 유지해야\"",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150230.html",
+     "press": "newdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "종교법인 해산 추진 정책 반대",
+   "datetime": "2026.12.01(화) 오전",
+   "place": "국회 소통관",
+   "hosts": "종교법인해산법 반대대책위원회 외 5개 단체",
+   "summary": "종교법인 해산 추진 정책 및 최혁진 의원 대표발의 민법 일부개정법률안 철회 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "성명"
+   ],
+   "published": "2026-12-01T12:14+09:00",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=329258",
+   "sources": [
+    {
+     "title": "대통령, 종교법인 해산 추진 검토 지시?...정교분리 위반(?)에 뿔난 종교...",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=329258",
+     "press": "thepublic.kr"
+    },
+    {
+     "title": "종교법인 해산 정책 반대 대책위 “검토 지시 철회하라”",
+     "url": "https://www.christiantoday.co.kr/news/378989",
+     "press": "christiantoday.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "국가보안법 폐지 촉구",
+   "datetime": "2026.12.01(화) 오전",
+   "place": "인천시청",
+   "hosts": "인천시민사회단체연대, 인천자주통일평화연대",
+   "summary": "국가보안법은 통일운동을 가로막고 민주주의를 억압하는 악법이므로 폐지 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "인권"
+   ],
+   "published": "2026-12-01T12:32+09:00",
+   "url": "https://www.incheontoday.com/news/articleView.html?idxno=327139",
+   "sources": [
+    {
+     "title": "인천 시민 사회 단체 \"통일운동 가로막는 '악법', 국가보안법 폐지해야\"",
+     "url": "https://www.incheontoday.com/news/articleView.html?idxno=327139",
+     "press": "incheontoday.com"
+    },
+    {
+     "title": "인천 시민단체, 국가보안법 폐지 촉구…“반인권·반통일 악법 더는 안...",
+     "url": "https://www.kyeonggi.com/article/20261201580328",
+     "press": "kyeonggi.com"
+    },
+    {
+     "title": "[오마이포토] \"국가보안법, 이젠 낡은 칼집에 넣어야\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290142&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "press": "ohmynews.com"
+    },
+    {
+     "title": "‘창원간첩단 사건’ 겪는 경남 시민사회단체 “국가보안법 폐지” 주장",
+     "url": "https://www.hani.co.kr/arti/area/yeongnam/1289947.html",
+     "press": "hani.co.kr"
+    },
+    {
+     "title": "\"시대를 거스르는 국가보안법 폐지하라\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290159&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "press": "ohmynews.com"
+    },
+    {
+     "title": "제정 78년, 국가보안법폐지 기자회견",
+     "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510413",
+     "press": "worknworld.kctu.org"
+    },
+    {
+     "title": "\"국가보안법 78년의 종지부를 찍자!\"… 대구 비롯 전국에서 '전면 폐지'...",
+     "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510414",
+     "press": "worknworld.kctu.org"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "국가보안법 철폐 및 하연호 대표 석방 촉구",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "전북평화연대",
+   "summary": "국가보안법 철폐와 남북 화해·협력 기반 마련 촉구, 하연호 대표 석방 요구",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "성명",
+    "인권",
+    "기자회견"
+   ],
+   "published": "2026-12-01T15:22+09:00",
+   "url": "https://www.segye.com/newsView/20261201513489?OutUrl=naver",
+   "sources": [
+    {
+     "title": "전북평화연대 “국가보안법 철폐해야”… 제정 78주년 맞아 성명",
+     "url": "https://www.segye.com/newsView/20261201513489?OutUrl=naver",
+     "press": "segye.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "세종시 학교 스토킹 살인 사건 관련 젠더폭력 보호조치 미작동 규탄",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "민주노총",
+   "summary": "일터 내 젠더폭력 피해자 보호체계의 실패를 지적하며, 친밀관계폭력처벌법 제정 및 ILO 제190호 협약 즉각 비준 촉구",
+   "org": "민주노총",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-01T16:31+09:00",
+   "url": "https://nodong.org/statement/7954139#0",
+   "sources": [
+    {
+     "title": "[성명] 2026년에도 안전하지 않은 일터, 여전히 젠더폭력 피해자에 대한 보호 조...",
+     "url": "https://nodong.org/statement/7954139#0",
+     "press": "민주노총 홈페이지"
+    },
+    {
+     "title": "민주노총 , 세종 스토킹 살인에 \"젠더폭력 예방, 국가가 나서야\"",
+     "url": "https://www.newsis.com/view/NISX20261201_0003890447",
+     "press": "newsis.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "요양돌봄노동자 처우개선을 위한 장기요양보험법 개정안 인건비·관리운영비 분리 지급 반영 촉구",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "민주노총",
+   "summary": "보건복지부의 인건비·관리운영비 분리 지급 반대 철회 및 국회 보건복지위원회의 개정안 반영 촉구",
+   "org": "민주노총",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-01T16:31+09:00",
+   "url": "https://nodong.org/statement/7954117#0",
+   "sources": [
+    {
+     "title": "[성명] 요양돌봄노동자 처우개선 발목 잡는 복지부를 규탄한다! 국회는 인건비 분...",
+     "url": "https://nodong.org/statement/7954117#0",
+     "press": "민주노총 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "국가인권위원회의 평등법 제정 책무 이행 촉구",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "국가인권위바로잡기공동행동, 소수자인권위, 민변",
+   "summary": "국가인권위원회의 평등법 심의 관련 성명을 비판하며 평등법 제정에 대한 책무 이행과 국회 조속 논의 촉구",
+   "org": "민변",
+   "source": "homepage",
+   "keywords": [
+    "성명",
+    "인권"
+   ],
+   "published": "2026-12-01T16:31+09:00",
+   "url": "https://www.minbyun.or.kr/70663/",
+   "sources": [
+    {
+     "title": "[국가인권위바로잡기공동행동][소수자인권위][성명] 국가인권위원회는 ‘사회적 합의’ 뒤에 숨지 말고 평등법 제정에 대한 책무를 다하라",
+     "url": "https://www.minbyun.or.kr/70663/",
+     "press": "민변 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "개혁신당 호남 반도체 클러스터 원점 재검토 발언 철회 및 사과 촉구",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "재벌 특혜 민주당 초광역특구법 저지·지역상생 반도체 특구 추진 시민행동",
+   "summary": "개혁신당의 호남 반도체 클러스터 원점 재검토 및 예산 삭감 시도 즉각 철회와 사죄 요구, 지역 차별 조장 비판",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-01T14:32+09:00",
+   "url": "https://www.newsis.com/view/NISX20261201_0003890756",
+   "sources": [
+    {
+     "title": "전남광주 시민 사회·정당, 개혁신당 '호남 반도체 재검토' 발언 반발(종...",
+     "url": "https://www.newsis.com/view/NISX20261201_0003890756",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전남광주 시민단체 , 개혁신당 '호남 반도체 재검토' 발언 규탄",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6372040",
+     "press": "news1.kr"
+    },
+    {
+     "title": "전남광주 시민 사회, 개혁신당 호남 반도체 재검토 주장 철회촉구",
+     "url": "https://www.sidae.com/article/2026120114574233155",
+     "press": "sidae.com"
+    },
+    {
+     "title": "전남광주 시민 들, 이기인 개혁신당 비대위원장 '호남 반도체 재검토' 발...",
+     "url": "https://news.tf.co.kr/read/national/2395618.htm",
+     "press": "news.tf.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "미국 FCC의 스페이스X 스타마인드 위성 100만 기 배치 허가 철회 촉구",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "우주군사화와로켓발사를반대하는사람들",
+   "summary": "미국 FCC의 스페이스X 스타마인드 위성 100만 기 배치 허가가 우주의 공공성과 평화를 침해한다고 비판하며, 한국 정부의 허가 철회 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-01T15:51+09:00",
+   "url": "https://www.pressian.com/pages/articles/2026120115231424993?utm_source=naver&utm_medium=search",
+   "sources": [
+    {
+     "title": "\"우주는 기업의 데이터센터도, 군대의 전장도 아니다\"",
+     "url": "https://www.pressian.com/pages/articles/2026120115231424993?utm_source=naver&utm_medium=search",
+     "press": "pressian.com"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "5G 단독모드 지연·음영지역 문제에 따른 통신요금 인하 촉구",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "이통 3사의 5G 단독모드(SA) 지연과 음영지역 문제를 지적하며, 부당이익 환원 및 5G 요금의 획기적 인하 촉구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-01T12:00+09:00",
+   "url": "http://www.nongaek.com/news/articleView.html?idxno=97682",
+   "sources": [
+    {
+     "title": "[ 논평 ] 5G 서비스 7년 간 '반쪽'이었으니 , 이제 획기적 요금 인하를",
+     "url": "http://www.nongaek.com/news/articleView.html?idxno=97682",
+     "press": "nongaek.com"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "주가순자산비율(PBR) 0.8배 미만 상장기업 상속·증여세 평가방식 개선 법안 상임위 통과 환영 및 후속 입법 촉구",
+   "datetime": "2026.12.01(화)",
+   "place": "",
+   "hosts": "경제정의실천시민연합(경실련)",
+   "summary": "상임위 통과 법안의 본회의 통과 촉구, 한시적 공매도 금지 검토, 불법공매도 엄정 처벌, 상장기업 전자투표제 의무화 및 전자주주총회 의무개최 대상 확대 요구",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-01T15:58+09:00",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085004",
+   "sources": [
+    {
+     "title": "경실련 \"주가누르기방지법 상임위 통과 환영\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085004",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "집회",
+   "date": "2026-12-01",
+   "scope": "전국",
+   "title": "지방교육재정교부금 개편안 철회 촉구 삼보일배",
+   "datetime": "2026.12.01(화) 오전",
+   "place": "청와대 사랑채 앞, 국회 앞",
+   "hosts": "전국교직원노동조합(전교조)",
+   "summary": "지방교육재정교부금 개편안의 즉각 철회 요구 및 교육재정은 아이들의 권리라는 주장 제기",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회",
+    "청와대"
+   ],
+   "published": "2026-12-01T14:58+09:00",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084989",
+   "sources": [
+    {
+     "title": "[포착] \"지방교육재정 사수\" 삼보일배",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084989",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "[포토] 전교조, '아이들 교육비 손대지 마라' 국회까지 삼보일배",
+     "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41942",
+     "press": "laborplus.co.kr"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-01.hwpx"
+ }
+}
