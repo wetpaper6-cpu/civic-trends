@@ -4,7 +4,7 @@
  "period_start": "2026-12-02",
  "period_end": "2026-12-02",
  "period_label": "2026.12.02(수)",
- "generated_at": "2026-12-02T12:41+09:00",
+ "generated_at": "2026-12-02T13:17+09:00",
  "count": 7,
  "keywords": [
   "청와대",
@@ -42,8 +42,8 @@
    "title": "일터 내 젠더 기반 폭력 근절을 위한 ILO 제190호 협약 비준 촉구",
    "datetime": "2026.12.02(수) 오전 10시40분",
    "place": "서울 영등포구 국회의사당 국회소통관",
-   "hosts": "민주노총, 한국노총 (양대노총 여성위원회 공동주관)",
-   "summary": "일터 내 젠더 기반 폭력과 괴롭힘 근절을 위해 ILO 제190호 협약의 조속한 비준 촉구",
+   "hosts": "민주노총, 한국노총 여성위원회 (공동주최)",
+   "summary": "일터 내 젠더 기반 폭력 근절을 위해 ILO 제190호 협약의 조속한 비준 요구 및 차별금지법 제정 촉구",
    "org": "한국노총",
    "source": "naver",
    "keywords": [
@@ -53,6 +53,11 @@
    "published": "2026-12-02T12:16+09:00",
    "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510421",
    "sources": [
+    {
+     "title": "세종 스토킹 흉기난동…양대 노총 \"ILO 협약 비준해 젠더 폭력 근절해야...",
+     "url": "https://www.news1.kr/society/incident-accident/6373198",
+     "press": "news1.kr"
+    },
     {
      "title": "일터 내 폭력과 괴롭힘 근절, ILO 제190호 협약 비준부터",
      "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510421",
@@ -64,22 +69,53 @@
    "type": "기자회견",
    "date": "2026-12-02",
    "scope": "전국",
-   "title": "트랜스젠더 성별정정 사건 대법원 재항고 제기 및 신체침해 강요 없는 성별정정 촉구",
-   "datetime": "2026.12.02(수) 오전",
-   "place": "서울 종로구 변호사회관",
-   "hosts": "민변",
-   "summary": "신체침해를 강요하지 않는 성별정정 제도 마련 촉구 및 트랜스젠더 성별정정 사건 대법원 재항고 제기",
-   "org": "민변",
+   "title": "무늬만 프리랜서 근로자성 인정 및 근로감독 행정 개선 촉구",
+   "datetime": "2026.12.02(수) 오전 (2일)",
+   "place": "서울 중구 서울고용노동청 앞",
+   "hosts": "노동인권실현을 위한 노무사모임 노동자성연구분과, 플랫폼노동희망찾기, 민주노총 산하 노조",
+   "summary": "무늬만 프리랜서 노동자의 근로자성을 형식이 아닌 실질로 인정할 것을 촉구하며, 고용노동부에 피해 사례 전수조사와 재발 방지 대책 마련 요구",
+   "org": "민주노총",
    "source": "naver",
    "keywords": [
-    "기자회견"
+    "기자회견",
+    "인권"
    ],
-   "published": "2026-12-02T11:00+09:00",
-   "url": "https://www.newsis.com/view/NISI20261202_0021552666",
+   "published": "2026-12-02T13:02+09:00",
+   "url": "https://www.naeil.com/news/read/610818?ref=naver",
    "sources": [
     {
-     "title": "'신체침해 강요없는 성별정정' 촉구하는 참석자들",
-     "url": "https://www.newsis.com/view/NISI20261202_0021552666",
+     "title": "“무늬만 프리랜서 근로자성 인정을”",
+     "url": "https://www.naeil.com/news/read/610818?ref=naver",
+     "press": "naeil.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-02",
+   "scope": "전국",
+   "title": "트랜스젠더 성별정정 시 성별확정수술 강제 철폐 대법원 재항고 제기",
+   "datetime": "2026.12.02(수) 10:00",
+   "place": "광화문 변호사회관 10층 조영래홀",
+   "hosts": "민주사회를 위한 변호사모임 공익인권변론센터, 한국성소수자인권단체연합 무지개행동",
+   "summary": "성별정정 시 성별확정수술을 요구하는 대법원 판례와 예규의 신체침해적 강제 철폐 촉구",
+   "org": "민변",
+   "source": "homepage",
+   "keywords": [
+    "기자회견",
+    "인권"
+   ],
+   "published": "2026-12-02T13:17+09:00",
+   "url": "https://www.minbyun.or.kr/70696/",
+   "sources": [
+    {
+     "title": "[공익인권변론센터][공동 보도자료] 트랜스젠더 성별정정 사건 대법원 재항고 제기 기자회견 “신체침해 강요없는 성별정정”",
+     "url": "https://www.minbyun.or.kr/70696/",
+     "press": "민변 홈페이지"
+    },
+    {
+     "title": "트랜스젠더 성별정정 사건 대법원 재항고 제기 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261202_0021552660",
      "press": "newsis.com"
     },
     {
@@ -88,33 +124,33 @@
      "press": "newsis.com"
     },
     {
-     "title": "트랜스젠더 성별정정 사건 대법원 재항고 제기 기자회견",
-     "url": "https://www.newsis.com/view/NISI20261202_0021552660",
+     "title": "'신체침해 강요없는 성별정정' 촉구하는 참석자들",
+     "url": "https://www.newsis.com/view/NISI20261202_0021552666",
      "press": "newsis.com"
     }
    ]
   },
   {
-   "type": "성명",
+   "type": "기자회견",
    "date": "2026-12-02",
    "scope": "전국",
-   "title": "세종 스토킹 흉기난동 계기 젠더 폭력 근절을 위한 ILO 제190호 협약 비준 촉구",
-   "datetime": "2026.12.02(수) 오전 11시 10분",
-   "place": "",
-   "hosts": "양대노총 여성위원회",
-   "summary": "일터 내 젠더 폭력과 괴롭힘 근절을 위해 ILO 제190호 협약 비준 촉구 및 정부·국회의 법·제도 정비와 피해자 보호 요구",
-   "org": "한국노총",
+   "title": "가덕도신공항 특별법 개정안 공사비 증액 입법 규탄",
+   "datetime": "2026.12.02(수) 오전",
+   "place": "서울 여의도 국회 앞",
+   "hosts": "전국환경비상시국회의",
+   "summary": "가덕도신공항 특별법 개정안의 공사비 증액 보장 입법 즉각 중단 촉구",
+   "org": "기타 단체",
    "source": "naver",
    "keywords": [
     "기자회견"
    ],
-   "published": "2026-12-02T11:10+09:00",
-   "url": "https://www.news1.kr/society/incident-accident/6373198",
+   "published": "2026-12-02T12:58+09:00",
+   "url": "https://www.kpinews.kr/newsView/1065584144122810",
    "sources": [
     {
-     "title": "세종 스토킹 흉기난동…양대 노총 \"ILO 협약 비준해 젠더 폭력 근절해야...",
-     "url": "https://www.news1.kr/society/incident-accident/6373198",
-     "press": "news1.kr"
+     "title": "환경 단체 \"가덕도신공항 공사비 증액 보장 입법 즉각 중단해야\"",
+     "url": "https://www.kpinews.kr/newsView/1065584144122810",
+     "press": "kpinews.kr"
     }
    ]
   },
@@ -122,11 +158,11 @@
    "type": "성명",
    "date": "2026-12-02",
    "scope": "전국",
-   "title": "1회용 컵 보증금제 전국 확대 시행 촉구 및 장관 고발 계획",
+   "title": "1회용 컵 보증금제 전국 확대 시행 촉구 및 김성환 기후에너지환경부 장관 직무유기 고발 예고",
    "datetime": "2026.12.02(수)",
    "place": "",
    "hosts": "서울환경연합, 세종환경운동연합, 제주환경운동연합, 환경운동연합",
-   "summary": "1회용 컵 보증금제 전국 확대 시행일을 정하지 않은 김성환 기후에너지환경부 장관의 직무유기 비판 및 고발 계획, 전국 시행 촉구",
+   "summary": "1회용 컵 보증금제의 전국 확대 시행일 미결정에 따른 김성환 기후에너지환경부 장관의 직무유기 고발 예고 및 전국 시행일 확정과 지자체 자율 시행 법 개정 시도 중단 촉구",
    "org": "환경운동연합",
    "source": "naver",
    "keywords": [
@@ -146,70 +182,11 @@
    "type": "성명",
    "date": "2026-12-02",
    "scope": "전국",
-   "title": "조희대 대법원장 탄핵 추진 철회 촉구",
-   "datetime": "2026.12.02(수)",
-   "place": "",
-   "hosts": "변협·여변 전직 회장 15명",
-   "summary": "국회의 대법원장 탄핵소추 추진이 사법권 침해이자 헌법 위반이라며 더불어민주당의 탄핵 당론 철회 및 탄핵소추추진단 해산 촉구",
-   "org": "민변",
-   "source": "naver",
-   "keywords": [
-    "성명"
-   ],
-   "published": "2026-12-02T09:24+09:00",
-   "url": "https://www.yna.co.kr/view/AKR20261202045400004?input=1195m",
-   "sources": [
-    {
-     "title": "변협·여변 前회장 성명 \"조희대 탄핵, 국회가 상급심되겠다는 것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261202045400004?input=1195m",
-     "press": "yna.co.kr"
-    },
-    {
-     "title": "변협·여협 전 회장 성명 \"조희대 탄핵, 국회가 상급심 되겠다는 것\"",
-     "url": "https://www.ikbc.co.kr/article/view/kbc202612020019",
-     "press": "ikbc.co.kr"
-    },
-    {
-     "title": "변협·여변 前 회장단 “조희대 탄핵 당론, 국회가 상급심 되겠다는 것...",
-     "url": "https://biz.chosun.com/topics/law_firm/2026/12/02/5KRSR37FYVAWLIWIA2YSXEDXNA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "press": "biz.chosun.com"
-    },
-    {
-     "title": "변협·여변 전 회장들 “조희대 탄핵, 국회가 대법원 위 상급심되려는 ...",
-     "url": "https://www.dt.co.kr/article/12098437?ref=naver",
-     "press": "dt.co.kr"
-    },
-    {
-     "title": "前변협·여변 회장들 성명 “與조희대 탄핵, 국회가 상급심되겠다는 것...",
-     "url": "https://www.joongang.co.kr/article/25483852",
-     "press": "joongang.co.kr"
-    },
-    {
-     "title": "‘진보 성향’ 민변 까지 조희대 탄핵 추진 반대…“신중에 신중 기해야...",
-     "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562541",
-     "press": "ichannela.com"
-    },
-    {
-     "title": "민변 \"조희대 대법원장, 스스로 물러나야.. 탄핵 추진도 중단해야\"",
-     "url": "https://www.jibs.co.kr/news/articles/articlesDetail/68141?feed=na",
-     "press": "jibs.co.kr"
-    },
-    {
-     "title": "변협·여변 前 회장단도 '조희대 탄핵' 반대 … \"국회가 대법원 위에 있...",
-     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250106.html",
-     "press": "newdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "type": "성명",
-   "date": "2026-12-02",
-   "scope": "전국",
-   "title": "남아공 평화의 소녀상 설치 무산 관련 일본 정부 외교적 압박 의혹",
+   "title": "아프리카 첫 평화의 소녀상 설치 무산 관련 일본 정부 외교적 압박 의혹",
    "datetime": "2026.12.02(수)",
    "place": "",
    "hosts": "정의기억연대",
-   "summary": "일본 정부의 외교적 압박으로 남아공 평화의 소녀상 설치가 무산된 것에 대한 항의 및 책임 규명 촉구",
+   "summary": "남아공 케이프타운 평화의 소녀상 설치 무산에 일본 정부의 외교적 압박이 있었다고 주장하며 이에 대한 항의와 진상 규명 요구",
    "org": "정의기억연대",
    "source": "naver",
    "keywords": [
@@ -230,11 +207,11 @@
    "type": "성명",
    "date": "2026-12-02",
    "scope": "전국",
-   "title": "위고비·마운자로 오남용우려의약품 지정 및 관리 강화 촉구",
+   "title": "위고비·마운자로 오남용우려의약품 지정 및 관리 강화",
    "datetime": "2026.12.02(수)",
    "place": "",
    "hosts": "소비자주권시민회의",
-   "summary": "비만치료제 오남용과 온라인 불법 유통 우려에 따라 위고비·마운자로를 오남용우려의약품으로 신속히 지정하고 정부의 관리·감독 강화 촉구",
+   "summary": "비만치료제의 온라인 불법 유통과 미용 목적 오남용 우려 지적하며, 위고비·마운자로의 오남용우려의약품 신속 지정과 정부 관리·감독 강화 촉구",
    "org": "기타 단체",
    "source": "naver",
    "keywords": [
