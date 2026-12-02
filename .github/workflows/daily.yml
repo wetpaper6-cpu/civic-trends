@@ -1,12 +1,7 @@
 name: 시민사회 동향
 
 on:
-  schedule:
-    # 일~목 오후 3시 52분(KST) 시작 → 4시 30분 전 게재. GitHub 예약 실행은 늦어지거나 빠지는 일이 있어
-    # 4시 7분, 4시 22분에도 예비로 시작하고, 이미 게재됐으면 건너뜀 (cron은 UTC 기준)
-    - cron: "52 6 * * 0-4"
-    - cron: "7 7 * * 0-4"
-    - cron: "22 7 * * 0-4"
+  # 자동 예약 실행은 GitHub 쪽 지연이 커서 사용하지 않음. Actions 탭에서 직접 실행
   workflow_dispatch:          # Actions 탭에서 수동 실행
     inputs:
       weekly:
