@@ -1,0 +1,354 @@
+{
+ "kind": "daily",
+ "date": "2026-12-03",
+ "period_start": "2026-12-03",
+ "period_end": "2026-12-03",
+ "period_label": "2026.12.03(목)",
+ "generated_at": "2026-12-03T14:55+09:00",
+ "count": 8,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-03",
+   "scope": "전국",
+   "title": "한국영화산업의 위기와 대책 2차 정책 제안",
+   "datetime": "2026.12.03(목) 오전 11시",
+   "place": "참여연대 (서울 종로구)",
+   "hosts": "참여연대",
+   "summary": "한국영화산업의 위기 극복을 위한 2차 정책 제안 발표",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "청와대",
+    "성명"
+   ],
+   "published": "2026-12-03T11:15+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261203065900013?input=1196m",
+   "sources": [
+    {
+     "title": "한국영화산업의 위기와 대책 2차 정책 제안 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261203065900013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "한국영화산업의 위기와 대책 2차 정책 제안 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261203065500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "한국영화산업의 위기와 대책 2차 정책 제안 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261203065600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "한국영화산업의 위기와 대책 2차 정책 제안 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261203065700013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "한국영화산업의 위기와 대책 2차 정책 제안 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261203065800013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "한국영화산업의 위기와 대책 2차 정책 제안 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261203066100013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "한국영화산업의 위기와 대책 2차 정책 제안 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261203066000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "한국영화산업의 위기와 대책 2차 정책 제안 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261203066600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "임권택·장항준 등 507명 \"韓영화 생태계 위기…공정환경 필요\"",
+     "url": "https://www.yna.co.kr/view/AKR20261203118400005?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "임권택·장항준 등 507명 \"한국 영화 생태계 위기...공정환경 필요\"",
+     "url": "https://www.ytn.co.kr/_ln/0106_202612031453335524",
+     "press": "ytn.co.kr"
+    },
+    {
+     "title": "[투코현장] 영화인 \"생태계 붕괴 위기\"···독립영화관 확대·스크린 쏠...",
+     "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409643",
+     "press": "todaykorea.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-03",
+   "scope": "전국",
+   "title": "계엄법 개정을 위한 시민사회 네트워크 발족 및 계엄법 개정안 초안 공개",
+   "datetime": "2026.12.03(목) 오전 11시",
+   "place": "서울 종로구 향린교회 1층 향우실",
+   "hosts": "군대를위한시민연대, 여수·순천10.19사건여수유족회, 제주4·3범국민위원회, 5·18기념재단, 부마민주항쟁기념재단, 민족문제연구소, 법인권사회연구소, 전쟁없는세상, 젊은여군포럼, 평화를만드는여성회 등",
+   "summary": "계엄 선포에 국회 동의를 의무화하고 계엄권력을 시민이 통제하도록 하는 계엄법 개정안 초안 공개 및 개정 운동 착수 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "집회",
+    "토론회"
+   ],
+   "published": "2026-12-03T08:24+09:00",
+   "url": "https://www.ajunews.com/view/20261203081941169",
+   "sources": [
+    {
+     "title": "시민 사회, 계엄법 개정 네트워크 발족…국회 동의 의무화 초안 공개",
+     "url": "https://www.ajunews.com/view/20261203081941169",
+     "press": "ajunews.com"
+    },
+    {
+     "title": "12·3 비상계엄 2년… 시민 사회 \"계엄 권력 통제 위해 법 개정 추진해야...",
+     "url": "https://www.news1.kr/society/general-society/6374959",
+     "press": "news1.kr"
+    },
+    {
+     "title": "5·18기념재단 등 시민 사회, 계엄법 개정 추진…\" 시민 이 통제하는 법으...",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089572",
+     "press": "jnilbo.com"
+    },
+    {
+     "title": "“계엄법, 시민 의 자리 여전히 없어”…국가폭력 피해자 단체 추가 개정...",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290363.html",
+     "press": "hani.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-03",
+   "scope": "전국",
+   "title": "12.3 계엄 2년 청년 요구 기자회견",
+   "datetime": "2026.12.03(목) 오전",
+   "place": "서울 광화문 이순신동상 앞",
+   "hosts": "전국대학생연대, 청년진보당",
+   "summary": "12.3 계엄 2년을 맞아 청년들의 요구를 담은 광장의 약속 이행 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-03T12:55+09:00",
+   "url": "https://www.newsis.com/view/NISI20261203_0021554425",
+   "sources": [
+    {
+     "title": "대학생단체, 12.3 계엄 2년, 청년들이 요구한다 광장의 약속, 청년의 삶...",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554425",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대학생단체, 12.3 계엄 2년, 청년들이 요구한다 광장의 약속, 청년의 삶...",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554445",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대학생단체, 12.3 계엄 2년, 청년들이 요구한다 광장의 약속, 청년의 삶...",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554434",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대학생단체, 12.3 계엄 2년, 청년들이 요구한다 광장의 약속, 청년의 삶...",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554430",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대학생단체, 12.3 계엄 2년, 청년들이 요구한다 광장의 약속, 청년의 삶...",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554427",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대학생단체, 12.3 계엄 2년, 청년들이 요구한다 광장의 약속, 청년의 삶...",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554433",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대학생단체, 12.3 계엄 2년, 청년들이 요구한다 광장의 약속, 청년의 삶...",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554424",
+     "press": "newsis.com"
+    },
+    {
+     "title": "청년의 삶 책임져라!",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554443",
+     "press": "newsis.com"
+    },
+    {
+     "title": "사법부는 책임지고 내란 종식!",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554429",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대학생단체, 광장의 연대를 일상으로!",
+     "url": "https://www.newsis.com/view/NISI20261203_0021554441",
+     "press": "newsis.com"
+    },
+    {
+     "title": "[오마이포토] 내란 막은 청년들의 요구, \"빛의 혁명 완수하라\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290884&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "press": "ohmynews.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-03",
+   "scope": "전국",
+   "title": "발달장애인 돌봄 국가책임제 구축 및 지역사회 자립 지원 확대 촉구",
+   "datetime": "2026.12.03(목) 낮 12시",
+   "place": "서울 영등포구 국회의사당역 4번 출구 앞",
+   "hosts": "전국장애인부모연대",
+   "summary": "발달장애인 돌봄 국가책임제 구축과 지역사회 자립 지원 확대 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회"
+   ],
+   "published": "2026-12-03T14:00+09:00",
+   "url": "https://www.news1.kr/society/general-society/6374955",
+   "sources": [
+    {
+     "title": "세계 장애인의 날…발달장애인 부모들 \"돌봄 국가책임 강화하라\"",
+     "url": "https://www.news1.kr/society/general-society/6374955",
+     "press": "news1.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-03",
+   "scope": "전국",
+   "title": "디지털헬스케어법 입법 중단 및 의료정보 활용 거부권 명시 촉구",
+   "datetime": "2026.12.03(목)",
+   "place": "",
+   "hosts": "민주노총",
+   "summary": "디지털헬스케어법 입법 중단 촉구, 국민의 의료정보 진료 외 활용 거부권을 법률에 명시할 것 요구",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "성명",
+    "토론회"
+   ],
+   "published": "2026-12-03T10:58+09:00",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453535",
+   "sources": [
+    {
+     "title": "정부·국회 '의료 AI 기업 데이터 활용' 문턱 낮춘다, 환자 의료정보 활...",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453535",
+     "press": "businesspost.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-03",
+   "scope": "전국",
+   "title": "CRPD 20주년 맞아 장애인권리보장법 시행 및 유엔 최종견해 이행 촉구",
+   "datetime": "2026.12.03(목)",
+   "place": "",
+   "hosts": "한국장애인단체총연합회",
+   "summary": "장애인권리보장법 시행 과정에서 당사자 참여 보장과 유엔장애인권리위원회 최종견해 권고 이행 계획 수립·정기 점검·공개 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-03T10:50+09:00",
+   "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235083",
+   "sources": [
+    {
+     "title": "CRPD 20주년, 성과를 넘어 '책임 있는 이행'으로 미래를 열자",
+     "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235083",
+     "press": "ablenews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-03",
+   "scope": "전국",
+   "title": "지방교육재정교부금 내국세 연동제 폐지 법률개정안 관련 교원단체 반발",
+   "datetime": "2026.12.03(목)",
+   "place": "",
+   "hosts": "한국교원단체총연합회",
+   "summary": "지방교육재정교부금 내국세 연동제 폐지 법률개정안 통과에 대한 교육재정 기반 붕괴 비판 및 연동제 복원 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-03T14:33+09:00",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876152&plink=ORI&cooper=NAVER",
+   "sources": [
+    {
+     "title": "교원단체 \"교육재정 기반 붕괴…공교육 미래 저버려\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876152&plink=ORI&cooper=NAVER",
+     "press": "news.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "집회",
+   "date": "2026-12-03",
+   "scope": "전국",
+   "title": "전시작전통제권 즉각 환수 및 파병 반대 평화행동",
+   "datetime": "2026.12.03(목) 오전",
+   "place": "서울 광화문광장 주한 미국대사관 앞",
+   "hosts": "자주통일평화연대, 전국민중행동 전시작전권 환수 운동본부",
+   "summary": "전시작전통제권의 즉각적 환수와 미국의 파병 압박 중단 촉구",
+   "org": "민중행동",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-03T13:29+09:00",
+   "url": "https://www.kpinews.kr/newsView/1065586999341813",
+   "sources": [
+    {
+     "title": "시민단체들, 미 대사관 앞에서 전작권 환수·호르무즈 파병 반대 촉구",
+     "url": "https://www.kpinews.kr/newsView/1065586999341813",
+     "press": "kpinews.kr"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-03.hwpx"
+ }
+}
