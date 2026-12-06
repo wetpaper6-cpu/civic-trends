@@ -1,0 +1,449 @@
+{
+ "kind": "daily",
+ "date": "2026-12-06",
+ "period_start": "2026-12-04",
+ "period_end": "2026-12-06",
+ "period_label": "2026.12.04(금) ~ 2026.12.06(일)",
+ "generated_at": "2026-12-06T16:10+09:00",
+ "count": 14,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "내란·외환 피고인 일반이적죄 항소심 중형 선고 촉구",
+   "datetime": "2026.12.04(금) 오전",
+   "place": "서울 종로구 광화문 월대 앞",
+   "hosts": "민주노총, 자주통일평화연대",
+   "summary": "전쟁을 계엄 명분으로 삼은 윤석열 등 내란·외환 피고인들에 대한 일반이적죄 항소심에서 중형 선고 촉구",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-04T12:34+09:00",
+   "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510433",
+   "sources": [
+    {
+     "title": "\"전쟁을 계엄 도구로 삼은 자들을 엄벌하라\" 노동시민사회, 일반이적죄...",
+     "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510433",
+     "press": "worknworld.kctu.org"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵 촉구",
+   "datetime": "2026.12.04(금) 오후 1시",
+   "place": "서울 서초구 대법원 앞",
+   "hosts": "촛불행동",
+   "summary": "조희대 대법원장의 내란범 비호와 사법권 사유화를 비판하며 조희대 대법원장 탄핵 및 불량판사 퇴출 촉구",
+   "org": "촛불행동",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-04T14:32+09:00",
+   "url": "https://www.newsis.com/view/NISX20261204_0003896182",
+   "sources": [
+    {
+     "title": "촛불행동 \"조희대, 내란범 비호위해 사법부 권한 행사…탄핵해야\"",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896182",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전국법원장회의 날 촛불행동 \"조희대 즉각 탄핵\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085570",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-05",
+   "scope": "전국",
+   "title": "전시작전권 즉각 환수 촉구",
+   "datetime": "2026.12.05(토) 오후 2시",
+   "place": "종로 르메이에르 빌딩 앞",
+   "hosts": "전국민중행동",
+   "summary": "미국의 중국 봉쇄 전략에 한반도가 동원되는 것 결사 반대 및 이재명 대통령의 조건 없는 전시작전권 즉시 환수 선언 촉구",
+   "org": "민중행동",
+   "source": "naver",
+   "keywords": [
+    "집회",
+    "청와대"
+   ],
+   "published": "2026-12-05T16:26+09:00",
+   "url": "https://biz.heraldcorp.com/article/10960110?ref=naver",
+   "sources": [
+    {
+     "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+     "url": "https://www.yna.co.kr/view/AKR20261205039600004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "빗속에도 도심 곳곳 집회 …'전작권 환수'·'대통령 퇴진' 목소리",
+     "url": "https://www.g-enews.com/view.php?ud=202612051634502807139bf6e4b2_1",
+     "press": "g-enews.com"
+    },
+    {
+     "title": "폭우 뚫고 서울 도심서 국민대회 “조건 없는 전작권 반환 촉구”",
+     "url": "https://vop.co.kr/A00001697910.html",
+     "press": "vop.co.kr"
+    },
+    {
+     "title": "빗줄기에도 도심 곳곳 집회 …‘전작권 즉각 환수’ 촉구 등",
+     "url": "https://biz.heraldcorp.com/article/10960110?ref=naver",
+     "press": "biz.heraldcorp.com"
+    },
+    {
+     "title": "휴일, 폭우 속 서울 도심 진보·보수 집회 잇따라",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122965",
+     "press": "news.bbsi.co.kr"
+    },
+    {
+     "title": "\"전작권 환수로 군사 주권의 불을 지피자\"",
+     "url": "http://www.tongilnews.com/news/articleView.html?idxno=218466",
+     "press": "tongilnews.com"
+    },
+    {
+     "title": "빗속에 모인 3천 시민, \"전작권 즉각 환수하라\"",
+     "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510437",
+     "press": "worknworld.kctu.org"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "특별지원교육이 필요한 아동·청소년 지원 촉구 청와대 앞 릴레이 1인 시위 종료",
+   "datetime": "2026.12.04(금) 오전 11시",
+   "place": "청와대 분수대 앞",
+   "hosts": "장애인교육 아올다, 장애학생신변처리지원법개정공동행동, 건강장애와중증식품알레르기교육권연대, 한국뚜렛병협회 외 5개 단체",
+   "summary": "특별지원교육이 필요한 아동·청소년의 교육권과 복지 지원 보장 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-12-04T14:22+09:00",
+   "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235113",
+   "sources": [
+    {
+     "title": "\"특별지원교육 필요한 아동·청소년 지원\" 촉구 청와대 앞 릴레이 1인 시...",
+     "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235113",
+     "press": "ablenews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "낙동강 재자연화 지연 비판 및 공동투쟁 선포",
+   "datetime": "2026.12.04(금)",
+   "place": "대구지방환경청 앞",
+   "hosts": "낙동강네트워크",
+   "summary": "낙동강 재자연화 국정과제 이행 지연 비판 및 공동투쟁 선포",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-12-04T16:00+09:00",
+   "url": "https://www.newsmin.co.kr/news/139605/",
+   "sources": [
+    {
+     "title": "낙동강네트워크, ‘낙동강 재자연화 지연’ 비판···공동투쟁 선포",
+     "url": "https://www.newsmin.co.kr/news/139605/",
+     "press": "newsmin.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "영화산업 생태계 위기 구조적 해법 마련",
+   "datetime": "2026.12.04(금)",
+   "place": "",
+   "hosts": "영화인 507명",
+   "summary": "한국 영화산업 위기 극복을 위한 구조적 해법 마련 정부 촉구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-04T09:52+09:00",
+   "url": "https://www.mediapen.com/news/view/1142362",
+   "sources": [
+    {
+     "title": "영화인 507명, 영화산업 생태계 위기 구조적 해법 촉구",
+     "url": "https://www.mediapen.com/news/view/1142362",
+     "press": "mediapen.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "공공매입임대 정책 철회 촉구",
+   "datetime": "2026.12.04(금)",
+   "place": "",
+   "hosts": "경실련",
+   "summary": "정부의 공공매입임대 정책이 부동산 거품을 유지하고 투기를 부추긴다며 정책 철회 촉구",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-04T14:32+09:00",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085562",
+   "sources": [
+    {
+     "title": "경실련 \"집값 안정 역행하는 공공매입임대 철회\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085562",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "AI 국가시험 부정행위 대응 및 교육평가 체계 전환 촉구",
+   "datetime": "2026.12.04(금)",
+   "place": "",
+   "hosts": "경실련 AI시민감시단",
+   "summary": "AI 부정행위 취득 자격·범죄수익 몰수·추징 등 법률 정비 촉구, 시험장 감시장비 도입 시 인권 보호 장치 마련 요구, 구술·토론 중심 교육평가 확대 제안",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "인권"
+   ],
+   "published": "2026-12-05T10:04+09:00",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=245196",
+   "sources": [
+    {
+     "title": "'AI 부정행위, 자격 박탈 넘어 범죄수익 환수까지'… 경실련 \"교육평가 체...",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=245196",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵 추진 중단 촉구",
+   "datetime": "2026.12.04(금)",
+   "place": "",
+   "hosts": "사법연수원 17기 법조인 71명(이석연 등)",
+   "summary": "더불어민주당의 대법원장 탄핵 추진을 헌법 위반으로 규정하며 즉각 중단 촉구",
+   "org": "민변",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-04T09:37+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261204044900004?input=1195m",
+   "sources": [
+    {
+     "title": "이석연 등 연수원 17기 71명 \"대법원장 탄핵 추진은 헌법 위반\"",
+     "url": "https://www.yna.co.kr/view/AKR20261204044900004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "이석연 전 통합위원장 등 연수원 17기 71명 \"曺 탄핵 추진은 명백한 헌법...",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=732309",
+     "press": "hidomin.com"
+    },
+    {
+     "title": "연수원 17기 법조인 71명 \"대법원장 탄핵은 헌법 위반\"…즉각 중단 촉구",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=888100",
+     "press": "gokorea.kr"
+    },
+    {
+     "title": "이석연 등 연수원 17기 71명 \"대법원장 탄핵 추진은 헌법 위반\"",
+     "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889554",
+     "press": "getnews.co.kr"
+    },
+    {
+     "title": "사법연수원 17기 법조인 71명 성명 …“대법원장 탄핵 추진 즉각 중단해...",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730109&ref=A",
+     "press": "news.kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "12·3 비상계엄 2주년 사법 정의 실현 및 내란 진상규명 촉구",
+   "datetime": "2026.12.04(금)",
+   "place": "",
+   "hosts": "(사)여수시민협, 여수촛불행동",
+   "summary": "12·3 내란 관련 재판의 감형·무죄 판결 문제 지적 및 사법 정의 실현, 책임자 처벌, 계엄 재발 방지 대책 마련 촉구",
+   "org": "촛불행동",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-04T18:01+09:00",
+   "url": "https://www.pressian.com/pages/articles/2026120417413683861?utm_source=naver&utm_medium=search",
+   "sources": [
+    {
+     "title": "여수·순천 시민사회 \"12·3계엄 2주년…사법 정의 실현·완전한 내란 종...",
+     "url": "https://www.pressian.com/pages/articles/2026120417413683861?utm_source=naver&utm_medium=search",
+     "press": "pressian.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "내년 통합돌봄 예산 확대에 따른 지속 가능한 재원 확보 및 전담인력 확충 촉구",
+   "datetime": "2026.12.04(금)",
+   "place": "",
+   "hosts": "돌봄재정 획기적 확대 공동행동",
+   "summary": "통합돌봄 예산 확대는 환영하나 국고보조율 개선, 전담인력 인건비 지원 확대, 지속 가능한 재원 확보 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-04T13:16+09:00",
+   "url": "https://bravo.etoday.co.kr/view/atc_view/20677",
+   "sources": [
+    {
+     "title": "내년 통합돌봄 예산 71.2% 증가에 시민 사회 ‘환영’",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20677",
+     "press": "bravo.etoday.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-05",
+   "scope": "전국",
+   "title": "윤석열 평양 무인기 작전 항소심 판결 관련 평가",
+   "datetime": "2026.12.05(토)",
+   "place": "",
+   "hosts": "참여연대 평화군축센터",
+   "summary": "평양 무인기 작전이 비상계엄 명분을 위한 전쟁 유도였다는 항소심 판단을 평가하며, 전 과정 규명과 계엄·군 명령 거부 관련 제도 보완, 책임자 엄정 처벌 및 재발 방지책 마련 촉구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-05T11:00+09:00",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=245198",
+   "sources": [
+    {
+     "title": "참여연대 , 윤석열 평양 무인기 작전 비판…\"내란 위한 전쟁 유도 확인\"",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=245198",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "역대 최대 공공임대주택 예산의 배분 우선순위 문제",
+   "datetime": "2026.12.04(금)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "공공임대주택 예산 30조 원 중 보편형 임대주택에 6.2조 원이 배정된 것의 근거 부족을 지적하며, 저소득층 중심의 예산 재배분과 정부·국회의 책임 있는 이행 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-06T16:10+09:00",
+   "url": "https://peoplepower21.org/stablelife/2057496",
+   "sources": [
+    {
+     "title": "[논평] 역대 최대 공공임대주택 예산 30조 원,배분 우선 순위는 뒷전",
+     "url": "https://peoplepower21.org/stablelife/2057496",
+     "press": "참여연대 홈페이지"
+    },
+    {
+     "title": "보편형임대에 6.2조원… 참여연대 \"납득 어렵다\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085580",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "공공임대 예산 30조 시대, 증가분 70%는 보편형에 : 참여연대 \"취약계층...",
+     "url": "https://www.huffingtonpost.kr/article/262695",
+     "press": "huffingtonpost.kr"
+    },
+    {
+     "title": "참여연대 \"공공임대주택 예산 30조 원, 저소득층 주거 지원은 뒷전\"",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=245200",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "집회",
+   "date": "2026-12-04",
+   "scope": "전국",
+   "title": "교통약자이동권보장법 조속 통과 촉구 다이인 행동",
+   "datetime": "2026.12.04(금) 오전 8시",
+   "place": "국회의사당역 승강장",
+   "hosts": "전국장애인차별철폐연대",
+   "summary": "「교통약자의 이동편의 증진법」 전부개정법률안(교통약자이동권보장법)의 조속한 통과 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-04T16:22+09:00",
+   "url": "https://www.beminor.com/news/articleView.html?idxno=30826",
+   "sources": [
+    {
+     "title": "[현장] 장애인들, 국회 의사당역서 다이인…교통약자이동권보장법 촉구",
+     "url": "https://www.beminor.com/news/articleView.html?idxno=30826",
+     "press": "beminor.com"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-06.hwpx"
+ }
+}
