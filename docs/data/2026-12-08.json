@@ -1,0 +1,399 @@
+{
+ "kind": "daily",
+ "date": "2026-12-08",
+ "period_start": "2026-12-08",
+ "period_end": "2026-12-08",
+ "period_label": "2026.12.08(화)",
+ "generated_at": "2026-12-08T13:46+09:00",
+ "count": 10,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "무기박람회 K-DEX 2026 중단 촉구",
+   "datetime": "2026.12.08(화) 오전 9시 30분",
+   "place": "일산 킨텍스 제2전시장 정문 앞",
+   "hosts": "무기박람회저항행동, 비인도적 대량살상무기 생산업체 논산입주 반대 시민대책위원회(확산탄반대논산시민대책위)",
+   "summary": "비인도무기 생산업체와 군사 AI·드론 무기 확산을 부추기는 무기박람회 K-DEX 2026의 중단 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-08T13:46+09:00",
+   "url": "https://peoplepower21.org/peace/2057532",
+   "sources": [
+    {
+     "title": "[공지] 무기박람회 K-DEX 반대 기자회견 (12/8)",
+     "url": "https://peoplepower21.org/peace/2057532",
+     "press": "참여연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "서울시 정비사업지 세입자 전월세 불안 실태",
+   "datetime": "2026.12.08(화) (기자회견 일시 미상)",
+   "place": "확인 필요",
+   "hosts": "경실련",
+   "summary": "서울 정비사업지 세입자 비율 68.3%와 낮은 임대주택 공급 비율로 인한 전월세 불안 실태 지적, 분양가상한제 적용지역 확대 및 초과이익환수제 확대 적용 촉구",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-08T10:32+09:00",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448502",
+   "sources": [
+    {
+     "title": "경실련 \"서울시 정비사업지 68.3%가 세입자…전월세난 가중 우려\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448502",
+     "press": "news.einfomax.co.kr"
+    },
+    {
+     "title": "경실련 , \"서울시 정비사업이 전월세난 가중\"",
+     "url": "https://www.news1.kr/photos/8252525",
+     "press": "news1.kr"
+    },
+    {
+     "title": "경실련 \"서울시 정비사업이 전월세난 가중\"",
+     "url": "https://www.news1.kr/photos/8252522",
+     "press": "news1.kr"
+    },
+    {
+     "title": "서울 정비사업장 63곳 68%가 세입자… 경실련 \"전월세난 우려\"",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900152",
+     "press": "newsis.com"
+    },
+    {
+     "title": "구호 외치는 경실련",
+     "url": "https://www.news1.kr/photos/8252534",
+     "press": "news1.kr"
+    },
+    {
+     "title": "구호 외치는 경실련",
+     "url": "https://www.news1.kr/photos/8252527",
+     "press": "news1.kr"
+    },
+    {
+     "title": "정비사업 세입자 실태분석 발표",
+     "url": "https://www.yna.co.kr/view/PYH20261208068200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "정비사업 세입자 실태분석 발표",
+     "url": "https://www.yna.co.kr/view/PYH20261208068000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "서울시 정비사업 세입자 전월세불안 실태분석 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261208_0021560102",
+     "press": "newsis.com"
+    },
+    {
+     "title": "기자회견 발언하는 김성달 경실련 사무총장",
+     "url": "https://www.news1.kr/photos/8252528",
+     "press": "news1.kr"
+    },
+    {
+     "title": "경실련 \"서울시 정비사업 원점 재겸토하라\"",
+     "url": "https://www.news1.kr/photos/8252523",
+     "press": "news1.kr"
+    },
+    {
+     "title": "경실련 \"서울시 정비사업, 세입자 주거불안 야기\"",
+     "url": "https://www.news1.kr/photos/8252542",
+     "press": "news1.kr"
+    },
+    {
+     "title": "서울정비구역 63곳 세입자비율 68%… 경실련 \"전셋값에 재정착 난항\"",
+     "url": "https://www.yna.co.kr/view/AKR20261208098300004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "정비구역 10가구 중 7가구는 세입자…정비사업 뒤 임대는 14%뿐",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02915926645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "press": "edaily.co.kr"
+    },
+    {
+     "title": "서울 재개발·재건축 구역 거주민 68%가 세입자…\"동시 이주 시 전월세...",
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=305941",
+     "press": "widedaily.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "이주노동자 대량 해고 HD현대중공업 규탄 및 재계약 보장 촉구",
+   "datetime": "2026.12.08(화) 오전 11시 20분",
+   "place": "청와대 인근",
+   "hosts": "전국이주노동인권단체",
+   "summary": "HD현대중공업의 이주노동자 조합원 대량 해고 규탄 및 재계약 보장 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "청와대"
+   ],
+   "published": "2026-12-08T11:20+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261208070900013?input=1196m",
+   "sources": [
+    {
+     "title": "이주 노동 자 해고 HD현대중공업 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261208070900013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "이주 노동 자 해고 HD현대중공업 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261208071400013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "이주 노동 자 해고 HD현대중공업 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261208071200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "이주 노동 자 해고 HD현대중공업 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261208071000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "이주 노동 자 해고 HD현대중공업 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261208071300013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "이주 노동 자 해고 HD현대중공업 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261208071100013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "이주민 인권 단체 \"HD현대중공업, 이주노동자 표적해고 중단해야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261208091200004?input=1195m",
+     "press": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "노동감독관 직무집행법 시행 반대 및 처벌 위주 노동감독 강화 반대",
+   "datetime": "2026.12.08(화) 오전",
+   "place": "서울지방고용노동청 앞",
+   "hosts": "소상공인연합회",
+   "summary": "지자체의 30인 미만 사업장 노동감독 참여에 따른 과잉 단속·중복 감독 우려를 지적하며, 처벌 위주 노동감독 강화에 반대하고 처벌보다 계도·예방을 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-08T11:28+09:00",
+   "url": "https://www.news1.kr/industry/sb-founded/6379404",
+   "sources": [
+    {
+     "title": "노동감독관법 시행 첫날 거리로 나선 소상공인…\"처벌보다 계도를\"",
+     "url": "https://www.news1.kr/industry/sb-founded/6379404",
+     "press": "news1.kr"
+    },
+    {
+     "title": "경영난 속 노동감독 강화…소상공인, 규제 파급효과 우려",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2028388",
+     "press": "m-i.kr"
+    },
+    {
+     "title": "소공연, 노동감독관 직무집행법 규탄…\"예방 중심 전환 촉구\"",
+     "url": "https://view.asiae.co.kr/article/2026120810183295287",
+     "press": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "공단 특사경 도입 촉구 및 의협 규탄",
+   "datetime": "2026.12.08(화) 오전 11시",
+   "place": "국회 정문 앞",
+   "hosts": "공공운수노조, 국민건강보험노동조합",
+   "summary": "불법 사무장병원 근절을 위해 국회 법사위에 계류된 공단 특사경 법안의 즉각 의결 촉구 및 특사경 도입 반대 의협의 집회 중단 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "집회"
+   ],
+   "published": "2026-12-08T12:30+09:00",
+   "url": "https://www.lawissue.co.kr/view.php?ud=2026120812253237829a8c8bf58f_12",
+   "sources": [
+    {
+     "title": "공공운수노조-국민건강보험노조, '공단 특사경' 도입 국회 의 조속한 입...",
+     "url": "https://www.lawissue.co.kr/view.php?ud=2026120812253237829a8c8bf58f_12",
+     "press": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "법관회의의 사법 불신 자성 외면 및 내란 재판 책임 회피 비판",
+   "datetime": "2026.12.08(화)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "법관회의가 내란 재판 불신과 법원의 침묵·무능에 대한 자성 없이 탄핵 반대와 사법 독립만 강조한 것 비판하며 법원의 성찰과 책임 있는 내란 재판 진행 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-08T13:46+09:00",
+   "url": "https://peoplepower21.org/judiciary/2057570",
+   "sources": [
+    {
+     "title": "[성명] ‘국민 불신’은 끝내 외면하는 법관들, 개탄한다",
+     "url": "https://peoplepower21.org/judiciary/2057570",
+     "press": "참여연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "비정규직 노동자 배제 없고 재생에너지 사업 역량 갖춘 발전공기업 통합 법안 마련 촉구",
+   "datetime": "2026.12.08(화)",
+   "place": "",
+   "hosts": "참여연대, 공공재생에너지연대",
+   "summary": "발전공기업 통합 법안의 비정규직 배제, 재생에너지 직접사업 자본금 부족, 통합추진위 시민사회·노동계 참여 배제, SMR 사업 포함 문제를 지적하며 법안 전면 보완 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-08T13:46+09:00",
+   "url": "https://peoplepower21.org/solidarity/2057559",
+   "sources": [
+    {
+     "title": "[성명] 비정규직 노동자 배제 없고, 재생에너지 사업 역량 갖춘 발전공기업 통합 법안을 마련하라",
+     "url": "https://peoplepower21.org/solidarity/2057559",
+     "press": "참여연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "12·3 내란 2주년 노동 성명: 내란 청산 및 노동 개혁 촉구",
+   "datetime": "2026.12.08(화)",
+   "place": "",
+   "hosts": "한국노총",
+   "summary": "내란 청산 지연과 노동자를 위한 개혁 실종을 지적하며 초광역특구 노동특례 추진 중단과 65세 정년연장 등 정책협약 이행 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-08T06:34+09:00",
+   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238135",
+   "sources": [
+    {
+     "title": "12·3 내란 2주년에 노동의 외침은",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238135",
+     "press": "labortoday.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "용인 반도체 국가산단 사업 원점 재검토 요구",
+   "datetime": "2026.12.08(화)",
+   "place": "",
+   "hosts": "환경운동연합",
+   "summary": "용인 반도체 국가산단의 전력·용수 확보 및 송전선로, 산림 훼손 등 환경·사회적 영향 검증 미비를 지적하며 사업 원점 재검토와 공사·송전탑 건설 중단 촉구",
+   "org": "환경운동연합",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-08T09:56+09:00",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248317",
+   "sources": [
+    {
+     "title": "환경운동연합 \"용인 반도체 산단 원점 재검토해야\"",
+     "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248317",
+     "press": "safetimes.co.kr"
+    },
+    {
+     "title": "\"반도체 공장만으론 부족… 시민 과 함께 미래도시 설계해야\"",
+     "url": "http://www.gjdream.com/news/articleView.html?idxno=674980",
+     "press": "gjdream.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-08",
+   "scope": "전국",
+   "title": "정부 미래기금 한전 출자 및 화석연료 의존 우려",
+   "datetime": "2026.12.08(화)",
+   "place": "",
+   "hosts": "경제정의실천시민연합, 국민주권사회대개혁 전국시국회의",
+   "summary": "정부 미래기금의 한국전력 5천억 원 출자가 화석연료 의존을 고착화할 수 있다며 재고 촉구",
+   "org": "전국시국회의",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-08T13:26+09:00",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453951",
+   "sources": [
+    {
+     "title": "'한전에 5천억 출자' 정부 미래기금에 기후단체 반발, \"화석연료 의존 ...",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453951",
+     "press": "businesspost.co.kr"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-08.hwpx"
+ }
+}
