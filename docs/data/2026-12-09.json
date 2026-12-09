@@ -1,0 +1,275 @@
+{
+ "kind": "daily",
+ "date": "2026-12-09",
+ "period_start": "2026-12-09",
+ "period_end": "2026-12-09",
+ "period_label": "2026.12.09(수)",
+ "generated_at": "2026-12-09T14:59+09:00",
+ "count": 8,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-09",
+   "scope": "전국",
+   "title": "AI 데이터센터 특례 시행령안에 대한 엄격한 기준·사후관리·정보공개 요구",
+   "datetime": "2026.12.09(수) 오후 1시",
+   "place": "확인 필요",
+   "hosts": "참여연대, 환경정의, 그린피스 등 19개 시민사회단체",
+   "summary": "AI 데이터센터 특별법 시행령·시행규칙 제정안의 특례 기준을 엄격히 하고, 운영 단계 사후관리와 에너지·용수 등 환경정보 공개 및 주민 의견수렴 절차 마련 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-09T14:59+09:00",
+   "url": "https://peoplepower21.org/solidarity/2057627",
+   "sources": [
+    {
+     "title": "[기자회견] AI 데이터센터 특례, 엄격한 기준과 사후관리·투명한 정보공개 필요",
+     "url": "https://peoplepower21.org/solidarity/2057627",
+     "press": "참여연대 홈페이지"
+    },
+    {
+     "title": "[포착] 데이터센터 50MW 면제 근거 밝혀라",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086176",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-09",
+   "scope": "전국",
+   "title": "청해부대 우회 파병안 부결 촉구",
+   "datetime": "2026.12.09(수) 오후 1시 30분",
+   "place": "국회 본청 앞 계단",
+   "hosts": "참여연대, 국회, 시민사회",
+   "summary": "정부의 청해부대 우회 파병안이 사실상 신규 파병이라며 국회 본회의에서 부결할 것 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-09T14:59+09:00",
+   "url": "https://peoplepower21.org/peace/2057574",
+   "sources": [
+    {
+     "title": "[공지] 청해부대 파병 연장동의안 국회 본회의 상정 대응 국회-시민사회 공동 기자회견(12/9)",
+     "url": "https://peoplepower21.org/peace/2057574",
+     "press": "참여연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-09",
+   "scope": "전국",
+   "title": "정년연장 법안 반대",
+   "datetime": "2026.12.09(수)",
+   "place": "국회 소통관",
+   "hosts": "연금연구회, 미래세대네트워크, 대한은퇴자협회",
+   "summary": "사회적 합의 없는 정년연장 법안 강행 중단 촉구 및 임금체계 개편과 퇴직 후 재고용 대책 선행 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-09T10:45+09:00",
+   "url": "https://biz.chosun.com/policy/politics/2026/12/09/Y4666XJJ5ZFKDGYUCDDLNZ5BGM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "sources": [
+    {
+     "title": "박수영 “사회적 합의 없는 정년연장 반대…청년·은퇴자 일자리 지켜야...",
+     "url": "https://biz.chosun.com/policy/politics/2026/12/09/Y4666XJJ5ZFKDGYUCDDLNZ5BGM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "press": "biz.chosun.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-09",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵 반대 법조인 48명 고발",
+   "datetime": "2026.12.09(수) 오후",
+   "place": "서울 중대범죄수사청 앞",
+   "hosts": "투기자본감시센터",
+   "summary": "조희대 대법원장 탄핵에 반대한 법조인 48명 고발 및 관련 책임 추궁",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-09T14:50+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261209149900013?input=1196m",
+   "sources": [
+    {
+     "title": "시민단체 , 조희대 대법원장 탄핵반대 인사 고발 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261209149900013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "시민단체 , 조희대 대법원장 탄핵반대 인사 고발 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261209149500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "시민단체 , 조희대 대법원장 탄핵반대 인사 고발 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261209150700013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 탄핵 발의 버튼 누른 날, 대법원 앞은 뜨거웠다",
+     "url": "https://www.wikitree.co.kr/articles/1181743",
+     "press": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-09",
+   "scope": "전국",
+   "title": "가석방 없는 무기형 도입 및 사형제도 존치 반대",
+   "datetime": "2026.12.09(수)",
+   "place": "",
+   "hosts": "민주사회를위한변호사모임, 참여연대, 천주교인권위원회, 사형제도폐지와인권적형벌도입네트워크",
+   "summary": "정부의 가석방 없는 무기형 도입 추진 반대 및 사형제도 폐지 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "성명",
+    "인권"
+   ],
+   "published": "2026-12-09T14:59+09:00",
+   "url": "https://peoplepower21.org/judiciary/2057622",
+   "sources": [
+    {
+     "title": "[공동성명] 가석방 없는 무기형 도입에 반대한다 사형제도 폐지하라!",
+     "url": "https://peoplepower21.org/judiciary/2057622",
+     "press": "참여연대 홈페이지"
+    },
+    {
+     "title": "사형제 폐지는 외면하고 종신형 신설?…인권단체들 \"절대 반대\"",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=245551",
+     "press": "ngonews.kr"
+    },
+    {
+     "title": "사형 폐지 없이 무기형만? 시민단체 \"모순\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086171",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "참여연대 ·민변 등, 가석방 없는 무기형 반대 \"인간존엄성 부정\"",
+     "url": "https://www.yna.co.kr/view/AKR20261209111600004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "‘가석방 없는 무기형’ 도입 속도낸다",
+     "url": "https://www.naeil.com/news/read/611767?ref=naver",
+     "press": "naeil.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-09",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 전 자진 사퇴 촉구",
+   "datetime": "2026.12.09(수)",
+   "place": "",
+   "hosts": "전국공무원노동조합 법원본부",
+   "summary": "조희대 대법원장의 탄핵소추 이전 자진 사퇴 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-09T14:40+09:00",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750353",
+   "sources": [
+    {
+     "title": "[이슈] 범여권 5당, 조희대 탄핵소추안 발의…\"정치적 중립 훼손\" \"자진...",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750353",
+     "press": "polinews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-09",
+   "scope": "전국",
+   "title": "임신중지약 품목 허가에 대한 환영과 접근성 확대 요구",
+   "datetime": "2026.12.09(수)",
+   "place": "",
+   "hosts": "한국여성정치네트워크",
+   "summary": "임신중지약 도입의 성과를 환영하며, 사용 기준을 12주로 확대하고 지역 간 의료 격차 해소, 건강보험 급여 적용 등 접근성 보장 요구",
+   "org": "한국여성단체연합",
+   "source": "naver",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-09T14:17+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261209111400004?input=1195m",
+   "sources": [
+    {
+     "title": "여성 계, 임신중지약 첫 품목 허가 '환영'…\"비용·접근성 과제\"",
+     "url": "https://www.yna.co.kr/view/AKR20261209111400004?input=1195m",
+     "press": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "집회",
+   "date": "2026-12-09",
+   "scope": "전국",
+   "title": "육·해·공군사관학교 통합 반대 범국민 규탄대회",
+   "datetime": "2026.12.09(수) 오전",
+   "place": "국회",
+   "hosts": "육·해·공군사관학교 총동창회, 시민단체",
+   "summary": "육·해·공군사관학교 통합(폐교) 추진 저지 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회"
+   ],
+   "published": "2026-12-09T08:53+09:00",
+   "url": "https://www.newspim.com/news/view/20261209000185",
+   "sources": [
+    {
+     "title": "사관학교 통합 반대 집회 두고도 張·韓 갈등…한동훈 \"장동혁이 참석 ...",
+     "url": "https://www.newspim.com/news/view/20261209000185",
+     "press": "newspim.com"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-09.hwpx"
+ }
+}
