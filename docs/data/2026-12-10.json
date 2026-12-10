@@ -1,0 +1,244 @@
+{
+ "kind": "daily",
+ "date": "2026-12-10",
+ "period_start": "2026-12-10",
+ "period_end": "2026-12-10",
+ "period_label": "2026.12.10(목)",
+ "generated_at": "2026-12-10T14:28+09:00",
+ "count": 8,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-10",
+   "scope": "전국",
+   "title": "학교급식 조리종사자 적정인력 기준 마련 및 2만 명 이상 충원 촉구",
+   "datetime": "2026.12.10(목)",
+   "place": "서울 양재동 aT센터 앞",
+   "hosts": "전국학교비정규직연대회의(전국교육공무직본부·전국여성노동조합·전국학교비정규직노동조합)",
+   "summary": "교육부 학교급식 적정인력 연구에 노동자 건강·안전이 반영되지 않았다며 배치기준 개선과 최소 2만 명 이상 인력 충원 촉구",
+   "org": "연대회의",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-10T13:34+09:00",
+   "url": "https://www.siminsori.com/news/articleView.html?idxno=402770",
+   "sources": [
+    {
+     "title": "급식노동자 97.3% 근골격계 통증·치료 경험…\"2만 명 이상 충원하라\"",
+     "url": "https://www.siminsori.com/news/articleView.html?idxno=402770",
+     "press": "siminsori.com"
+    },
+    {
+     "title": "학교급식노동자 2만 명 충원 요구 “산재·고온 부담 반영해야”",
+     "url": "https://vop.co.kr/A00001697975.html",
+     "press": "vop.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-10",
+   "scope": "전국",
+   "title": "반도체 특구 민·관·정 거버넌스 구축 및 초광역특구법 폐기 촉구",
+   "datetime": "2026.12.10(목) 오전 9시",
+   "place": "전남광주시청 광주청사 앞",
+   "hosts": "재벌특혜 민주당 초광역특구법 저지·지역상생 반도체특구 조성 시민행동",
+   "summary": "초광역특구법의 재벌 특혜와 재정·일자리 부풀리기 문제 지적 및 초광역특구법 폐기와 민·관·정 거버넌스 구축 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-10T09:51+09:00",
+   "url": "https://www.news1.kr/local/gwangju-jeonnam/6382184",
+   "sources": [
+    {
+     "title": "전남광주 시민 사회 \"반도체 특구, 민·관·정 거버넌스 구축하라\"",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6382184",
+     "press": "news1.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-10",
+   "scope": "전국",
+   "title": "대구시립희망원 미신청 장애인 피해생존자 집단진정 및 시설 단위 직권조사 촉구",
+   "datetime": "2026.12.10(목) 오전 11시",
+   "place": "서울 중구 진실·화해를위한과거사정리위원회",
+   "hosts": "대구장애인차별철폐연대, 대구시립희망원연구팀 등 9개 단체",
+   "summary": "대구시립희망원 미신청 장애인 피해생존자 18명의 집단진정 및 신속한 진실규명 요구, 시설 단위 직권조사 실시 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-10T13:04+09:00",
+   "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235229",
+   "sources": [
+    {
+     "title": "대구시립희망원 장애인 피해생존자 집단진정‥시설 단위 직권조사 촉구",
+     "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235229",
+     "press": "ablenews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-10",
+   "scope": "전국",
+   "title": "국가인권위원장 사퇴 촉구 기자회견",
+   "datetime": "2026.12.10(목) 오전 10시",
+   "place": "서울 중구 한국프레스센터 앞 (기념식장 입구)",
+   "hosts": "인권위바로잡기공동행동",
+   "summary": "윤석열 전 대통령 방어권 보장 권고 관련 대국민 사과 불참과 차별금지법 제정에 소극적인 태도를 비판하며 안창호 국가인권위원장의 사퇴 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-10T13:38+09:00",
+   "url": "https://www.newsis.com/view/NISX20261210_0003903619",
+   "sources": [
+    {
+     "title": "아수라장 된 인권의 날 기념식… 무슨 이유? [뉴시스Pic]",
+     "url": "https://www.newsis.com/view/NISX20261210_0003903619",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"내란 비호 안창호는 사과하라\"…인권의 날 기념식서 사퇴 요구 쏟아져",
+     "url": "https://www.ajunews.com/view/20261210140128132",
+     "press": "ajunews.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-10",
+   "scope": "전국",
+   "title": "이상민 내란죄 유죄 확정 및 상응한 처벌 촉구",
+   "datetime": "2026.12.10(목)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "대법원의 이상민 상고심 선고 지연과 봐주기 판결 우려를 비판하며, 이상민의 내란죄 유죄 확정과 엄중한 처벌 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-10T14:28+09:00",
+   "url": "https://peoplepower21.org/government/2057776",
+   "sources": [
+    {
+     "title": "[성명] 대법원은 이상민의 내란죄 유죄를 확정하라",
+     "url": "https://peoplepower21.org/government/2057776",
+     "press": "참여연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-10",
+   "scope": "전국",
+   "title": "향로봉 폭설 속 멸종위기 산양 구조·응급치료 체계 즉시 가동 및 설악산 울타리 철거·부분 개방",
+   "datetime": "2026.12.10(목)",
+   "place": "",
+   "hosts": "국립공원을지키는시민의모임",
+   "summary": "폭설로 설악산·향로봉 일대 멸종위기 산양이 위협받는 상황에서 구조 순찰과 응급 집중치료시설 즉시 가동 촉구 및 설악산 주변 울타리 철거·부분 개방 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-10T09:20+09:00",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612100033",
+   "sources": [
+    {
+     "title": "향로봉에 눈 75.5㎝… 시민단체 “산양 구조 순찰·응급치료 즉시 가동해...",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612100033",
+     "press": "sentv.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-10",
+   "scope": "전국",
+   "title": "간토대지진 조선인 학살 특별법 전면 개정",
+   "datetime": "2026.12.10(목)",
+   "place": "",
+   "hosts": "민족문제연구소, 시민사회단체 10곳, 함세웅, 이해학, 이석태 등 개인 18명",
+   "summary": "간토 사건 특별법의 '희생' 용어 삭제와 '학살' 명시, 상임위원·독립 사무국 설치 등 조사 권한과 조직 보강을 위한 전면 개정 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-10T13:50+09:00",
+   "url": "https://www.ajunews.com/view/20261210134707028",
+   "sources": [
+    {
+     "title": "시민 사회 단체 , '간토 특별법' 전면 개정 촉구…\"'희생' 대신 '학살' 명시...",
+     "url": "https://www.ajunews.com/view/20261210134707028",
+     "press": "ajunews.com"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-10",
+   "scope": "전국",
+   "title": "반복되는 동해 산불 대응을 위한 선제적 예방·대응체계 구축 촉구",
+   "datetime": "2026.12.10(목)",
+   "place": "",
+   "hosts": "환경운동연합",
+   "summary": "기후위기로 인한 산불 대형화에 대비해 산불조심기간 연장, 영농부산물 집중 수거, 취약계층 대피 인프라 점검 등 선제적·구조적 산불 대응책 마련 촉구",
+   "org": "환경운동연합",
+   "source": "naver",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-10T07:48+09:00",
+   "url": "http://www.nongaek.com/news/articleView.html?idxno=97793",
+   "sources": [
+    {
+     "title": "[ 논평 ] \"반복되는 동해 산불…선제적 예방·대응체계 구축해야\"",
+     "url": "http://www.nongaek.com/news/articleView.html?idxno=97793",
+     "press": "nongaek.com"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-10.hwpx"
+ }
+}
