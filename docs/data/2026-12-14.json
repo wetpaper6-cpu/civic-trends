@@ -1,0 +1,298 @@
+{
+ "kind": "daily",
+ "date": "2026-12-14",
+ "period_start": "2026-12-14",
+ "period_end": "2026-12-14",
+ "period_label": "2026.12.14(월)",
+ "generated_at": "2026-12-14T16:51+09:00",
+ "count": 8,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-14",
+   "scope": "전국",
+   "title": "약손명가 가맹점주 불공정 거래 실태 규명을 위한 국회 청문회 개최 및 관련 법 개정 요구",
+   "datetime": "2026.12.14(월) 오전 10시 40분",
+   "place": "국회 소통관",
+   "hosts": "약손명가 가맹점사업자 협의회, 차규근 조국혁신당 의원",
+   "summary": "가맹본부의 과도한 수수료 징수와 부당한 영업 간섭, 필수품목 중간 마진 문제 지적 및 국회 청문회 개최와 관련 법률 개정 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-14T12:38+09:00",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=331332",
+   "sources": [
+    {
+     "title": "약손명가, 국감 이후에도 갑질 논란…점주들, 국회 청문회 요구",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=331332",
+     "press": "thepublic.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-14",
+   "scope": "전국",
+   "title": "대규모 개발사업 통합 재검증 및 대통령 직접 답변 요구",
+   "datetime": "2026.12.14(월) 오전 10시",
+   "place": "서울 종로구 국립고궁박물관 앞",
+   "hosts": "전국환경비상시국회의",
+   "summary": "기후·생태위기를 심화시키는 대규모 개발사업에 대한 범정부 차원의 통합 재검증 착수와 대통령의 직접 답변 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대",
+    "기자회견"
+   ],
+   "published": "2026-12-14T13:19+09:00",
+   "url": "https://www.kpinews.kr/newsView/1065586276320411",
+   "sources": [
+    {
+     "title": "환경단체 \"대규모 개발사업 통합 재검증하라\"…대통령 직접 답변 요구",
+     "url": "https://www.kpinews.kr/newsView/1065586276320411",
+     "press": "kpinews.kr"
+    },
+    {
+     "title": "“대통령이 ‘개발 중단’ 답하라”… 환경 ·시민단체들, 청와대 앞 농...",
+     "url": "https://www.hani.co.kr/arti/society/environment/1291899.html",
+     "press": "hani.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-14",
+   "scope": "전국",
+   "title": "공무원 정년 연장 4법 공동 발의",
+   "datetime": "2026.12.14(월) 기자회견",
+   "place": "국회 소통관",
+   "hosts": "대한민국공무원노동조합총연맹, 조국혁신당 정춘생 의원",
+   "summary": "공무원 정년을 2036년까지 65세로 단계적 연장하는 ‘공무원 정년 연장 4법’ 입법 추진 및 조속한 국회 통과 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-14T13:30+09:00",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=150352",
+   "sources": [
+    {
+     "title": "공노총·조국혁신당 정춘생 의원, '공무원 정년 연장 4법' 공동 발의... ...",
+     "url": "https://www.tournews21.com/news/articleView.html?idxno=150352",
+     "press": "tournews21.com"
+    },
+    {
+     "title": "공노총, 조국혁신당 정춘생 의원과 공무원정년 연장4법 공동 발의 기자 ...",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612141501179059a8c8bf58f_12",
+     "press": "lawissue.co.kr"
+    },
+    {
+     "title": "공노총 \"정년 연장은 특혜 아냐\" 정년 연장 4법 발의",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086853",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "공무원 정년 65세로 단계 연장… 4대 법안 발의됐다",
+     "url": "https://www.public25.com/news/articleView.html?idxno=60242",
+     "press": "public25.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-14",
+   "scope": "전국",
+   "title": "한준호 행정안전부 장관 후보자 자진 사퇴 촉구",
+   "datetime": "2026.12.14(월)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "한준호 행정안전부 장관 후보자의 경력·학력 논란과 자질 문제를 지적하며 자진 사퇴 촉구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "청와대",
+    "성명",
+    "논평"
+   ],
+   "published": "2026-12-14T10:13+09:00",
+   "url": "https://www.khan.co.kr/article/202612141013001",
+   "sources": [
+    {
+     "title": "[속보] 국회 행안위, 한준호 인사청문보고서 여당 주도로 채택",
+     "url": "https://www.khan.co.kr/article/202612141013001",
+     "press": "khan.co.kr"
+    },
+    {
+     "title": "한준호 행안장관 청문보고서 여당 주도로 '채택'…'적격·부적격' 의견 ...",
+     "url": "https://www.newspim.com/news/view/20261214000359",
+     "press": "newspim.com"
+    },
+    {
+     "title": "이상민 징역 9년 확정… 참여연대 \"너무 늦은 판결\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086856",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "참여연대 \"이상민 내란죄 확정 의미 있지만 재판 지연·형량 문제\"",
+     "url": "https://www.news1.kr/society/general-society/6386215",
+     "press": "news1.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-14",
+   "scope": "전국",
+   "title": "65세 법정 정년연장 연내 입법 촉구",
+   "datetime": "2026.12.14(월) 발표",
+   "place": "",
+   "hosts": "한국노동조합총연맹",
+   "summary": "65세 법정 정년연장 연내 입법 촉구 및 여야·정부의 신속한 입법 협력 요구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-14T11:01+09:00",
+   "url": "https://www.newsis.com/view/NISX20261214_0003907561",
+   "sources": [
+    {
+     "title": "한국노총 \"국민 70% '65세 정년연장' 찬성…연내 입법해야\"",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907561",
+     "press": "newsis.com"
+    },
+    {
+     "title": "한국노총 \"정년연장, 경제적 합리성·국민적 공감대 확인…연내 입법해...",
+     "url": "https://www.fnnews.com/news/202612141118313193",
+     "press": "fnnews.com"
+    },
+    {
+     "title": "한국노총 \"소득 공백 없는 65세 정년연장, 연내 입법 마무리해야\"",
+     "url": "https://www.news1.kr/economy/employment-labor/6386270",
+     "press": "news1.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-14",
+   "scope": "",
+   "title": "BNK 부산·경남은행 통합 검토에 대한 한국노총 경남지역본부 흡수 합병 중단 요구",
+   "datetime": "2026.12.14(월)",
+   "place": "",
+   "hosts": "한국노총",
+   "summary": "[게시일 2026-12-14] [녹색경제신문 = 최정윤 기자]부산은행과 경남은행을 합치는 방안을 BNK금융지주가 검토하기로 한 뒤 경남에서는 도의회·시의회와 지방자치단체, 노동계, 여야 4개 정당이 모두 반대 입장을 냈다. 경남도의회 본회의는 15일 합병 중단 건의안 의결을 앞두고 있고, 경남은행 노조는 이사회가 합병을 추진하면 배임 고발을 비롯한 법적 대응에 들어가겠다는 입장이다.14일 취재를 종합하면, 발단은 이달 2일 BNK금융지주 이사회다.",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "성명",
+    "논평"
+   ],
+   "published": "2026-12-14T16:46+09:00",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=357433",
+   "sources": [
+    {
+     "title": "'12년 전 약속' 꺼내든 경남…BNK 부산·경남은행 통합 검토에 의회·노...",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=357433",
+     "press": "greened.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-14",
+   "scope": "전국",
+   "title": "일하는 사람 기본법 실효성 비판 및 근로자 추정제 도입 촉구",
+   "datetime": "2026.12.14(월) 발표",
+   "place": "",
+   "hosts": "직장갑질119, 노동인권실현을 위한 노무사 모임, 민주사회를 위한 변호사모임 노동위원회, 전국불안정노동철폐연대 등 40개 단체",
+   "summary": "일하는 사람 기본법의 실효성 부족을 지적하며 연내 통과 반대와 근로기준법 개정을 통한 근로자 추정제 도입 촉구",
+   "org": "민변",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-14T12:15+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261214086300004?input=1195m",
+   "sources": [
+    {
+     "title": "\"일하는 사람 기본법 실효성 없어…근로자추정제 도입해야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261214086300004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"일하는 사람 기본법 실효성 없어…근로자추정제 도입해야\"",
+     "url": "https://biz.sbs.co.kr/article_hub/20000352587?division=NAVER",
+     "press": "biz.sbs.co.kr"
+    },
+    {
+     "title": "40개 노동 단체 \"일하는 사람 기본법, 권리 보호 빠졌다\"",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=245978",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-14",
+   "scope": "전국",
+   "title": "지속가능한 연근해어업 발전법 하위법령 제정안에 대한 의견",
+   "datetime": "2026.12.14(월)",
+   "place": "",
+   "hosts": "환경운동연합, 플랜오션",
+   "summary": "연근해어업 어획정보의 과학적 자원평가 활용 절차와 정보 공개 규정 보완 요구",
+   "org": "환경운동연합",
+   "source": "homepage",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-14T16:51+09:00",
+   "url": "https://kfem.or.kr/ocean/?idx=176997021&bmode=view",
+   "sources": [
+    {
+     "title": "[논평] 지속가능한 연근해어업, 어획정보 수집을 넘어 과학적 자원관리로 이어져야 0 0 1시간전 조회 92",
+     "url": "https://kfem.or.kr/ocean/?idx=176997021&bmode=view",
+     "press": "환경운동연합 홈페이지"
+    },
+    {
+     "title": "환경 단체 \"어획정보 수집 넘어 과학적 자원관리로 이어져야\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086866",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-14.hwpx"
+ }
+}
