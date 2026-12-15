@@ -1,0 +1,479 @@
+{
+ "kind": "daily",
+ "date": "2026-12-15",
+ "period_start": "2026-12-15",
+ "period_end": "2026-12-15",
+ "period_label": "2026.12.15(화)",
+ "generated_at": "2026-12-15T15:00+09:00",
+ "count": 14,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "전작권 환수 촉구 및 한미 예속관계 청산 요구",
+   "datetime": "2026.12.15(화) 오후",
+   "place": "서울 종로구 주한미국대사관 앞",
+   "hosts": "전국민주노동조합총연맹(민주노총)",
+   "summary": "미국 국방수권법상 전작권 전환 통제 조항의 군사주권 침해 지적 및 전작권 즉각 환수 촉구",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-15T13:53+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261215106500004?input=1195m",
+   "sources": [
+    {
+     "title": "민주노총 \"전작권 환수는 노동자 생존권 직결…즉각 환수해야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215106500004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "민주노총 이 전작권 환수 외친 이유…\"美무기 비용, 노동자 임금·복지에...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590149.html",
+     "press": "news.tvchosun.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "조건 없는 전시작전통제권 즉각 환수 촉구",
+   "datetime": "2026.12.15(화)",
+   "place": "확인 필요",
+   "hosts": "충남 자주통일평화연대",
+   "summary": "미국의 전작권 전환 조건 강화 움직임 비판 및 조건 없는 전시작전통제권 즉각 환수와 군사주권 회복 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-15T12:08+09:00",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198904",
+   "sources": [
+    {
+     "title": "충남 자주통일평화연대 \"조건 없는 전시작전통제권 즉각 환수하라\"",
+     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198904",
+     "press": "weekly.hankooki.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "정부 원전공론화 발표 규탄",
+   "datetime": "2026.12.15(화) 오전",
+   "place": "서울 종로구 광화문광장",
+   "hosts": "신규핵발전소 저지와 핵 없는 사회를 위한 전국행동, 전국환경비상시국회의",
+   "summary": "정부 원전공론화 과정의 문제점 지적 및 핵발전 확대 근거로 공론화를 활용하는 것 규탄",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "토론회"
+   ],
+   "published": "2026-12-15T12:23+09:00",
+   "url": "https://www.newsis.com/view/NISI20261215_0021568854",
+   "sources": [
+    {
+     "title": "정부 원전공론화 발표에 즈음한 시민사회 규탄 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261215_0021568854",
+     "press": "newsis.com"
+    },
+    {
+     "title": "정부 원전공론화 발표에 즈음한 시민사회 규탄 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261215_0021568855",
+     "press": "newsis.com"
+    },
+    {
+     "title": "정부 원전공론화 발표에 즈음한 시민사회 규탄 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261215_0021568852",
+     "press": "newsis.com"
+    },
+    {
+     "title": "정부 원전 공론화 결과 발표에 즈음한 시민사회 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261215116600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "정부 원전 공론화 결과 발표에 즈음한 시민사회 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261215116800013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "정부 원전 공론화 결과 발표에 즈음한 시민사회 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261215116400013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "정부 원전 공론화 결과 발표에 즈음한 시민사회 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261215116500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "정부 원전 공론화 결과 발표에 즈음한 시민사회 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261215116200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"핵발전 비중 논의, 확대 명분으로 삼지 말라\"",
+     "url": "https://www.newsis.com/view/NISI20261215_0021568857",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"파행의 공론화 결과, 핵발전 확대 명분으로 삼지 말라\"",
+     "url": "https://www.newsis.com/view/NISI20261215_0021568858",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"부실과 파행의 원전 공론화 권고안을 폐기하라\"",
+     "url": "https://www.newsis.com/view/NISI20261215_0021568851",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"시민 기만하는 원전공론화 규탄한다\"",
+     "url": "https://www.newsis.com/view/NISI20261215_0021568850",
+     "press": "newsis.com"
+    },
+    {
+     "title": "\"부풀린 전력수요로 핵발전 확대말라\"",
+     "url": "https://www.newsis.com/view/NISI20261215_0021568856",
+     "press": "newsis.com"
+    },
+    {
+     "title": "시민 사회 \"검증 없는 원전 공론화 결과, 신규 원전 건설 명분 안 돼\"",
+     "url": "https://www.kpinews.kr/newsView/1065589322165122",
+     "press": "kpinews.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "2027학년도 수능 수학·영어 문항 분석 결과 및 출제 개선 촉구",
+   "datetime": "2026.12.15(화)",
+   "place": "확인 필요",
+   "hosts": "사교육걱정없는세상",
+   "summary": "수능 수학 7문항의 교육과정 이탈 지적, '킬러문항 방지법' 제정 및 서·논술형 수능·절대평가 단계적 도입 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-15T12:40+09:00",
+   "url": "https://www.newspim.com/news/view/20261215000664",
+   "sources": [
+    {
+     "title": "교육 단체 \"수능 수학 7문항 교육과정 벗어나…서·논술형 전환해야\"",
+     "url": "https://www.newspim.com/news/view/20261215000664",
+     "press": "newspim.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "농축협 예치금 추가이자 과세 방침 철회 요구",
+   "datetime": "2026.12.15(화)",
+   "place": "국회 소통관",
+   "hosts": "한국후계농업경영인중앙연합회",
+   "summary": "국세청의 농축협 예치금 추가이자 배당 과세 방침 즉각 철회 및 농협상호금융 건전 발전을 위한 제도적 지원 강화 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-15T13:24+09:00",
+   "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409743",
+   "sources": [
+    {
+     "title": "한농연 \"농축협 예치금 추가이자 과세 철회하라\"",
+     "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409743",
+     "press": "agrinet.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "국악계 권력형 성범죄 규탄 및 제도 개선 촉구",
+   "datetime": "2026.12.15(화)",
+   "place": "서울 모두예술극장 모두스튜디오",
+   "hosts": "전통공연예술인 반(反)성폭력 연대(전반연)",
+   "summary": "국악계 권력형 성범죄 엄정 수사와 가해자 전수조사, 원스트라이크 아웃 제도 도입, 일대일 레슨 환경 안전 기준 의무화 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-15T13:40+09:00",
+   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94392",
+   "sources": [
+    {
+     "title": "\"국악계 권력형 성범죄, 가해자가 돌아올 무대는 없다\"",
+     "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94392",
+     "press": "thereport.co.kr"
+    },
+    {
+     "title": "레슨실 가려놓고…대통령상 수상자 등 국악계 성폭력 충격",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909555",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전반연 \"前 서울대 교수·대통령상 수상자 등 국악인 3명 성범죄 피소\"",
+     "url": "https://www.ajunews.com/view/20261215134228953",
+     "press": "ajunews.com"
+    },
+    {
+     "title": "서울대 교수 출신 거문고 명인 등 성범죄 가해자 3인 이력 공개",
+     "url": "https://www.kmib.co.kr/article/20261215500688",
+     "press": "kmib.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "중소기업중앙회장 선거 공정성 촉구",
+   "datetime": "2026.12.15(화) 오전",
+   "place": "서울 여의도 중기중앙회",
+   "hosts": "심승일, 이민형, 이재광, 최은수",
+   "summary": "김기문 회장의 선거 불개입 및 엄정 중립 선언, 선관위·선거감시단 독립적 재구성, 투명성 보장 등 공정선거 5가지 요구 및 불이행 시 공동 대응 방침 천명",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-15T13:50+09:00",
+   "url": "https://www.etoday.co.kr/news/view/2661045",
+   "sources": [
+    {
+     "title": "중기중앙회장 후보군 “공정성 훼손 시 공동 대응”…김기문 회장엔 중...",
+     "url": "https://www.etoday.co.kr/news/view/2661045",
+     "press": "etoday.co.kr"
+    },
+    {
+     "title": "'중통령 선거' 출발부터 '삐걱'…유력 후보들 공정성 문제 제기",
+     "url": "https://news.tf.co.kr/read/economy/2401254.htm",
+     "press": "news.tf.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "공공기관 자회사 수의계약 낙찰률 전면 폐지 및 공공부문 도급노동자 처우개선 촉구",
+   "datetime": "2026.12.15(화) 오전",
+   "place": "서울 청와대 분수대 앞",
+   "hosts": "공공운수노조, 민주일반연맹",
+   "summary": "공공기관 자회사 수의계약 낙찰률의 2027년 전면 폐지, 명절상여금·식대·복지포인트 등 복지 3종 이행, 정부의 실태 점검 및 도급노동자 보호지침 이행 조사 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대"
+   ],
+   "published": "2026-12-15T14:20+09:00",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087044",
+   "sources": [
+    {
+     "title": "공공운수노조·민주일반연맹 \"공공기관 자회사 낙찰률 전면 폐지\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087044",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "한준호·강유정 장관 임명 비판 및 공직 인사 기준 촉구",
+   "datetime": "2026.12.15(화)",
+   "place": "국회 소통관",
+   "hosts": "전국학부모단체연합",
+   "summary": "두 장관의 정직성·준법 문제를 들어 임명 기준과 근거 공개 및 사퇴 요구 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-15T14:24+09:00",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906775",
+   "sources": [
+    {
+     "title": "한준호·강유정 임명 후폭풍…학부모단체 \"정직·준법 기준 무너져\"",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906775",
+     "press": "newsworks.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "한준호 행정안전부 장관 임명 우려",
+   "datetime": "2026.12.15(화) 13:50",
+   "place": "",
+   "hosts": "한국노총 공무원노동조합연맹",
+   "summary": "한준호 행정안전부 장관 임명이 공직사회와 정부에 대한 신뢰를 떨어뜨릴 수 있다며 우려 표명, 고위공직자에 대한 도덕성 기준 적용 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-15T13:50+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261215106600530?input=1195m",
+   "sources": [
+    {
+     "title": "공무원연맹, 한준호 장관 임명에 우려…\"신뢰회복에 무거운 책임\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215106600530?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "공무원연맹, 논란 속 취임한 한준호 장관에…“신뢰회복에 무거운 책임...",
+     "url": "https://www.joongang.co.kr/article/25487698",
+     "press": "joongang.co.kr"
+    },
+    {
+     "title": "한준호 임명에 공무원연맹 \"깊은 유감·심각한 우려\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087046",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵 촉구 및 사법부 견제 정당성 주장",
+   "datetime": "2026.12.15(화)",
+   "place": "",
+   "hosts": "촛불행동",
+   "summary": "조희대 대법원장에 대한 국회의 탄핵소추를 정당한 삼권분립 견제로 주장하며 조희대 파면 촉구",
+   "org": "촛불행동",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-15T14:11+09:00",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294553&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "sources": [
+    {
+     "title": "\"총학생회 시국선언, 우리 목소리 아니다... 조희대를 파면하라\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294553&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "press": "ohmynews.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "행정수도특별법 처리 촉구 및 국민의힘 국회 보이콧 철회 요구",
+   "datetime": "2026.12.15(화)",
+   "place": "",
+   "hosts": "지방분권세종회의",
+   "summary": "국민의힘의 국회 의사일정 보이콧 철회 및 22일 국토위 소위 행정수도특별법 의결 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-15T10:31+09:00",
+   "url": "https://www.news1.kr/local/sejong-chungbuk/6387108",
+   "sources": [
+    {
+     "title": "지방분권 세종회의 \"국힘 보이콧 철회하고 행수법 처리하라\"",
+     "url": "https://www.news1.kr/local/sejong-chungbuk/6387108",
+     "press": "news1.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "대미 전략투자 1호 텍사스 발전소 추가 송금 결정에 대한 우려",
+   "datetime": "2026.12.15(화)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "미국의 76억 달러 추가 송금 요구 거부 및 집행 내역·사업성 검증 공개 촉구, 한미전략투자특별법 국회 보고 의무 강화 요구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-15T07:32+09:00",
+   "url": "http://www.nongaek.com/news/articleView.html?idxno=97852",
+   "sources": [
+    {
+     "title": "[ 논평 ] \"대미 전략투자 1호 텍사스 발전소...묻지마 송금 안된다\"",
+     "url": "http://www.nongaek.com/news/articleView.html?idxno=97852",
+     "press": "nongaek.com"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-15",
+   "scope": "전국",
+   "title": "한국폴리텍대학 수장 자격 논란에 대한 학벌주의·반노동적 이중잣대 규탄",
+   "datetime": "2026.12.15(화)",
+   "place": "",
+   "hosts": "민주노총",
+   "summary": "국민의힘과 보수언론이 노동계 출신 한국폴리텍대학 수장을 문제 삼는 것은 학벌주의이자 반노동적 이중잣대라며 규탄, 직업교육 수장의 자격 기준이 학력·노조 경력을 걸러내는 장치가 되어서는 안 된다고 지적",
+   "org": "민주노총",
+   "source": "homepage",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-15T15:00+09:00",
+   "url": "https://nodong.org/statement/7955526#0",
+   "sources": [
+    {
+     "title": "[논평] 국민의힘과 보수언론의 학벌주의·반노동적 이중잣대를 규탄한다",
+     "url": "https://nodong.org/statement/7955526#0",
+     "press": "민주노총 홈페이지"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-15.hwpx"
+ }
+}
