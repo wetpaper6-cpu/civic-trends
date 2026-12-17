@@ -1,0 +1,620 @@
+{
+ "kind": "daily",
+ "date": "2026-12-17",
+ "period_start": "2026-12-17",
+ "period_end": "2026-12-17",
+ "period_label": "2026.12.17(목)",
+ "generated_at": "2026-12-17T13:57+09:00",
+ "count": 14,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "고양창릉 공공분양 분양가 분석 결과 발표",
+   "datetime": "2026.12.17(목) 오전 10시 53분",
+   "place": "서울 종로구 경실련 사무실",
+   "hosts": "경실련",
+   "summary": "고양창릉 공공분양 분양가 산정의 문제점을 분석 결과로 제시하며 분양가 적정성 검증 및 공공분양 가격 공개 요구",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-17T10:53+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261217086100013?input=1196m",
+   "sources": [
+    {
+     "title": "경실련 , 고양창릉 공공분양 분양가 분석결과 발표",
+     "url": "https://www.yna.co.kr/view/PYH20261217086100013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "경실련 , 고양창릉 공공분양 분양가 분석결과 발표",
+     "url": "https://www.yna.co.kr/view/PYH20261217086300013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "경실련 , 고양창릉 공공분양 분양가 분석결과 발표",
+     "url": "https://www.yna.co.kr/view/PYH20261217086200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "경실련 , 고양창릉 공공분양 분양가 분석결과 발표",
+     "url": "https://www.yna.co.kr/view/PYH20261217087000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "경실련 , 고양창릉 공공분양 분양가 분석결과 발표",
+     "url": "https://www.yna.co.kr/view/PYH20261217086600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "'정부는 토지임대형 주택 공급하라'",
+     "url": "https://www.yna.co.kr/view/PYH20261217086000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "'정부는 토지임대형 주택 공급하라'",
+     "url": "https://www.yna.co.kr/view/PYH20261217086400013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "경실련 \"고양창릉 공공분양 5천억 폭리...원가 공개하라\"",
+     "url": "http://www.mygoyang.com/news/articleView.html?idxno=91714",
+     "press": "mygoyang.com"
+    },
+    {
+     "title": "경실련 “고양창릉 공공분양가 24.4% 거품…분양원가 공개하라”",
+     "url": "https://www.kyeonggi.com/article/20261217580198",
+     "press": "kyeonggi.com"
+    },
+    {
+     "title": "'주택 분양원가 공개하라'",
+     "url": "https://www.yna.co.kr/view/PYH20261217085900013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "'고양창릉 6개블록 택지비 거품'",
+     "url": "https://www.yna.co.kr/view/PYH20261217086500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "경실련 \"고양창릉 분양가 거품 24%…택지비 차익만 약 5천억\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450067",
+     "press": "news.einfomax.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "이주노동자 이적동의서 제도 폐지 촉구",
+   "datetime": "2026.12.17(목) 오전 11시",
+   "place": "서울출입국외국인청 앞 (송파구)",
+   "hosts": "민주노총 민주일반연맹, 이주노동자평등연대, 사회진보연대, 인권운동네트워크 바람, 보건의료단체연합",
+   "summary": "이주노동자의 노동권 침해하는 이적동의서 제도 폐지 촉구",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "인권"
+   ],
+   "published": "2026-12-17T12:04+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261217096300004?input=1195m",
+   "sources": [
+    {
+     "title": "시민단체들, 이주노동자 '이적동의제' 폐지 촉구…\"노동권 침해\"",
+     "url": "https://www.yna.co.kr/view/AKR20261217096300004?input=1195m",
+     "press": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "조희대 대법원장 수사 및 구속 촉구",
+   "datetime": "2026.12.17(목) 오후",
+   "place": "서울 종로구 정부서울청사 정문 앞",
+   "hosts": "촛불행동",
+   "summary": "조희대 대법원장 수사 및 구속 촉구",
+   "org": "촛불행동",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-17T13:51+09:00",
+   "url": "https://www.newsis.com/view/NISI20261217_0021571778",
+   "sources": [
+    {
+     "title": "'조희대를 수사하고 구속하라' 긴급 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571778",
+     "press": "newsis.com"
+    },
+    {
+     "title": "촛불행동 '조희대를 수사하고 구속하라' 긴급 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571799",
+     "press": "newsis.com"
+    },
+    {
+     "title": "한준호 행정안전부 장관에게 보내는 조희대 수사 및 구속 촉구 서한",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571801",
+     "press": "newsis.com"
+    },
+    {
+     "title": "조희대 대법원장 탄핵 여파 강원으로…도의회 국힘 '탄핵 규탄'· 촛불 행...",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2092118",
+     "press": "kado.net"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "12·3 내란 관련 사법부 책임 및 사법정의 실현 촉구",
+   "datetime": "2026.12.17(목) 오후",
+   "place": "서울 종로구 세종문화회관 계단",
+   "hosts": "전국민중행동",
+   "summary": "12·3 내란 당시 사법부의 역할 비판 및 내란청산과 사법정의 실현 촉구",
+   "org": "민중행동",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-17T13:53+09:00",
+   "url": "https://www.newsis.com/view/NISI20261217_0021571782",
+   "sources": [
+    {
+     "title": "12·3 그날 사법부는 무엇을 하였습니까",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571782",
+     "press": "newsis.com"
+    },
+    {
+     "title": "12·3 그날 사법부는 무엇을 하였습니까",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571785",
+     "press": "newsis.com"
+    },
+    {
+     "title": "12·3 그날 사법부는 무엇을 하였습니까",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571786",
+     "press": "newsis.com"
+    },
+    {
+     "title": "12·3 그날 사법부는 무엇을 하였습니까",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571783",
+     "press": "newsis.com"
+    },
+    {
+     "title": "12·3 그날 사법부는 무엇을 하였습니까",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571790",
+     "press": "newsis.com"
+    },
+    {
+     "title": "12·3 그날 사법부는 무엇을 했습니까",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571796",
+     "press": "newsis.com"
+    },
+    {
+     "title": "12·3 그날 사법부는 무엇을 했습니까",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571788",
+     "press": "newsis.com"
+    },
+    {
+     "title": "'내란청산' 구호 외치는 전국 민중행동",
+     "url": "https://www.news1.kr/photos/8268627",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'내란청산' 구호 외치는 전국 민중행동",
+     "url": "https://www.news1.kr/photos/8268625",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'법관 카르텔 규탄' 구호 외치는 전국 민중행동",
+     "url": "https://www.news1.kr/photos/8268650",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'내란세력 청산' 외치는 전국 민중행동",
+     "url": "https://www.news1.kr/photos/8268653",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'내란세력 청산' 구호 외치는 전국 민중행동",
+     "url": "https://www.news1.kr/photos/8268656",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'사법개혁 사법정의 실현하자'",
+     "url": "https://www.news1.kr/photos/8268647",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'사법개혁 사법정의 실현하자'",
+     "url": "https://www.news1.kr/photos/8268669",
+     "press": "news1.kr"
+    },
+    {
+     "title": "내란세력 완전청산, 사법개혁 사법정의 실현하자",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571791",
+     "press": "newsis.com"
+    },
+    {
+     "title": "사법개혁 사법정의 실현하자",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571789",
+     "press": "newsis.com"
+    },
+    {
+     "title": "사법개혁 사법정의 실현하자",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571793",
+     "press": "newsis.com"
+    },
+    {
+     "title": "내란청산 방해, 기득권 지키기 급급, 법관 카르텔 규탄한다",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571784",
+     "press": "newsis.com"
+    },
+    {
+     "title": "내란청산 방해 기득권지키기 급급, 법관 카르텔 규탄한다",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571794",
+     "press": "newsis.com"
+    },
+    {
+     "title": "내란 청산 방해 법관 카르텔 규탄한다",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571792",
+     "press": "newsis.com"
+    },
+    {
+     "title": "내란청산 방해, 법관 카르텔 규탄!",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571798",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전국 민중행동 , 비상 시국선언 기자회견",
+     "url": "https://www.news1.kr/photos/8268628",
+     "press": "news1.kr"
+    },
+    {
+     "title": "전국 민중행동 , 비상 시국선언 기자회견",
+     "url": "https://www.news1.kr/photos/8268629",
+     "press": "news1.kr"
+    },
+    {
+     "title": "전국 민중행동 사법정의 실현 위한 비상 시국선언",
+     "url": "https://www.news1.kr/photos/8268649",
+     "press": "news1.kr"
+    },
+    {
+     "title": "내란청산과 사법정의 실현을 위한 비상시국선언 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571797",
+     "press": "newsis.com"
+    },
+    {
+     "title": "내란청산과 사법정의 실현을 위한 비상시국선언 기자회견",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571787",
+     "press": "newsis.com"
+    },
+    {
+     "title": "내란세력 완전청산",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571795",
+     "press": "newsis.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "홈플러스 MBK 김병주 회장 기소 촉구",
+   "datetime": "2026.12.17(목)",
+   "place": "서울광역공소청 앞",
+   "hosts": "홈플러스 물품구매전단채 피해자 비상대책위원회, 시민사회단체, 노동단체",
+   "summary": "홈플러스 MBK 김병주 회장의 기소 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-17T12:31+09:00",
+   "url": "https://www.newsis.com/view/NISI20261217_0021571679",
+   "sources": [
+    {
+     "title": "MBK 김병주 회장 기소 촉구하는 홈플러스 피해자 단체",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571679",
+     "press": "newsis.com"
+    },
+    {
+     "title": "MBK 김병주 회장 구속 촉구하는 홈플러스 피해자 단체",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571682",
+     "press": "newsis.com"
+    },
+    {
+     "title": "MBK 김병주 회장 기소 촉구하는 홈플러스 피해자 단체",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571681",
+     "press": "newsis.com"
+    },
+    {
+     "title": "MBK 김병주 회장 구속 촉구하는 홈플러스 피해자 단체",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571683",
+     "press": "newsis.com"
+    },
+    {
+     "title": "홈플러스 피해자 단체 , 김병주 회장 기소 촉구",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571685",
+     "press": "newsis.com"
+    },
+    {
+     "title": "홈플러스 피해자 단체 , 김병주 회장 기소 촉구",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571684",
+     "press": "newsis.com"
+    },
+    {
+     "title": "MBK 김병주 회장 기소 촉구하는 홈플러스 피해자 단체",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571680",
+     "press": "newsis.com"
+    },
+    {
+     "title": "홈플러스 피해자 단체 , 김병주 회장 기소 촉구",
+     "url": "https://www.newsis.com/view/NISI20261217_0021571686",
+     "press": "newsis.com"
+    },
+    {
+     "title": "홈플러스 피해자들 \"김병주 회장 기소해야\"...공소청 첫 사건심의위 앞...",
+     "url": "https://www.fnnews.com/news/202612171312074282",
+     "press": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "쿠팡 산재은폐 의혹 1년, 산재사망 노동자 추모 및 책임자 처벌 촉구",
+   "datetime": "2026.12.17(목) 오전",
+   "place": "서울 광진구 쿠팡 본사 앞",
+   "hosts": "쿠팡 산재피해 가족모임, 쿠팡노동자의 건강한 노동과 인권을 위한 대책위원회, 공공운수노조 전국물류센터지부 쿠팡물류센터지회",
+   "summary": "쿠팡 산재은폐 의혹에 대한 사측의 책임 인정과 김범석 등 관계자 처벌 촉구, 고용노동부의 무죄 결론 규탄",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-17T13:06+09:00",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913136",
+   "sources": [
+    {
+     "title": "쿠팡 산재은폐 의혹 폭로 1년…노동 시민 계 \"원인 규명 위해 계속 싸울 ...",
+     "url": "https://www.newsis.com/view/NISX20261217_0003913136",
+     "press": "newsis.com"
+    }
+   ]
+  },
+  {
+   "type": "토론회",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "정년연장과 청년 고용정책 심포지엄",
+   "datetime": "2026.12.17(목)",
+   "place": "서울 여의도 국회의원회관",
+   "hosts": "국회노동포럼",
+   "summary": "고령자 고용안정과 청년 일자리를 함께 고려한 정년연장 해법 마련 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-17T11:26+09:00",
+   "url": "https://biz.heraldcorp.com/article/10972520?ref=naver",
+   "sources": [
+    {
+     "title": "“정년연장, 청년희생 결과 안돼” 손경식 경총 회장 신중론 피력",
+     "url": "https://biz.heraldcorp.com/article/10972520?ref=naver",
+     "press": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "type": "토론회",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "전국장애인부모활동가대회 및 2027년 투쟁 결의",
+   "datetime": "2026.12.17(목) 오후 2시",
+   "place": "서울 여의도 이룸센터 이룸홀",
+   "hosts": "전국장애인부모연대",
+   "summary": "발달장애인 돌봄 국가책임제 실현과 자립지원 예산·인력 보장 요구, 2027년 장애인 기본일자리 조례 제정 추진 결의",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회"
+   ],
+   "published": "2026-12-17T08:36+09:00",
+   "url": "https://www.welfarenews.net/news/articleView.html?idxno=213602",
+   "sources": [
+    {
+     "title": "\"함께한 투쟁, 함께 만든 변화, 다시 이어갈 연대!\" 전국장애인부모연대...",
+     "url": "https://www.welfarenews.net/news/articleView.html?idxno=213602",
+     "press": "welfarenews.net"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "원전 공론화 권고안의 전력수급기본계획 반영 반대",
+   "datetime": "2026.12.17(목)",
+   "place": "",
+   "hosts": "환경운동연합",
+   "summary": "잘못 설계된 원전 공론화 결과의 제12차 전력수급기본계획 반영 반대 및 공론화 절차 문제 지적",
+   "org": "환경운동연합",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-17T13:57+09:00",
+   "url": "https://kfem.or.kr/energy/?idx=177065705&bmode=view",
+   "sources": [
+    {
+     "title": "[성명] 전력수요를 설문으로 정한 엉터리 원전 공론화, 전기본 반영 안된다 0 0 1시간전 조회 90",
+     "url": "https://kfem.or.kr/energy/?idx=177065705&bmode=view",
+     "press": "환경운동연합 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "농성장 천막·비닐 설치 제한 및 보증 요구 철회 촉구",
+   "datetime": "2026.12.17(목)",
+   "place": "",
+   "hosts": "전국환경비상시국회의",
+   "summary": "경찰의 농성장 천막·비닐 설치 제한과 보증·각서 요구 철회 및 집회의 자유 보장 촉구",
+   "org": "환경운동연합",
+   "source": "homepage",
+   "keywords": [
+    "논평",
+    "집회"
+   ],
+   "published": "2026-12-17T13:57+09:00",
+   "url": "https://kfem.or.kr/environment/?idx=177062849&bmode=view",
+   "sources": [
+    {
+     "title": "[논평] 집회의 자유를 구걸하지 않는다 0 0 4시간전 조회 40",
+     "url": "https://kfem.or.kr/environment/?idx=177062849&bmode=view",
+     "press": "환경운동연합 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "학교비정규직 임금교섭 연내 타결 및 교섭대표교육감의 직접 해결 촉구",
+   "datetime": "2026.12.17(목)",
+   "place": "",
+   "hosts": "전국학교비정규직연대회의",
+   "summary": "학교비정규직 임금격차 해소와 연내 집단임금교섭 타결을 위해 윤건영 교섭대표교육감의 직접 나섬 촉구",
+   "org": "연대회의",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-17T10:02+09:00",
+   "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=365431",
+   "sources": [
+    {
+     "title": "학교를 지탱하는 노동, 존중은 어디에 있는가",
+     "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=365431",
+     "press": "ccreview.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵 관련 언론 보도 태도 비판",
+   "datetime": "2026.12.17(목)",
+   "place": "",
+   "hosts": "80년해직언론인협의회",
+   "summary": "조희대 대법원장 탄핵 관련 언론의 축소·과장 보도가 사회 분열을 부추긴다고 지적하며, 다양한 의견을 균형 있게 보도할 것 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-17T10:06+09:00",
+   "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319646",
+   "sources": [
+    {
+     "title": "원로언론인들 \"'조희대 탄핵 찬성' 축소 보도, 갈등 부추겨\"",
+     "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319646",
+     "press": "mediaus.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "한국은행 본점 세종 이전 중단 촉구",
+   "datetime": "2026.12.17(목)",
+   "place": "",
+   "hosts": "한국은행 본부 부서장 및 지역본부장 일동",
+   "summary": "한국은행법 제7조 취지에 따른 금융경제 중심지 본점 유지 및 갑작스러운 지방 이전 논의의 즉각 중단 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회"
+   ],
+   "published": "2026-12-17T11:40+09:00",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750155.html",
+   "sources": [
+    {
+     "title": "한은 로비엔 근조화환, 간부진은 집단성명 … 세종 이전 갈등 일파만파",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750155.html",
+     "press": "biz.newdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-17",
+   "scope": "전국",
+   "title": "정부 탈석탄 로드맵과 온실가스 감축 목표 간 불일치 비판",
+   "datetime": "2026.12.17(목)",
+   "place": "",
+   "hosts": "국내 기후 단체",
+   "summary": "정부의 석탄발전 폐지 로드맵이 온실가스 감축 목표와 엇박자이며 LNG 의존 탈피가 여전히 미흡하다고 비판 및 정책 재검토 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-17T13:54+09:00",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454712",
+   "sources": [
+    {
+     "title": "정부 '탈석탄 계획'과 온실가스 감축 목표 엇박자, LNG 의존 탈출이 여전...",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454712",
+     "press": "businesspost.co.kr"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-17.hwpx"
+ }
+}
