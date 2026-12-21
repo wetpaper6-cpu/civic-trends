@@ -1,0 +1,687 @@
+{
+ "kind": "daily",
+ "date": "2026-12-21",
+ "period_start": "2026-12-21",
+ "period_end": "2026-12-21",
+ "period_label": "2026.12.21(월)",
+ "generated_at": "2026-12-21T16:24+09:00",
+ "count": 17,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "정년 65세 연내 입법 이행 촉구",
+   "datetime": "2026.12.21(월) 오후 (기사 송고 14시47분 기준 당일 집회)",
+   "place": "서울 여의도 더불어민주당 중앙당사 앞",
+   "hosts": "한국노총",
+   "summary": "정책협약 불이행을 규탄하며 정년 65세 연내 입법 즉각 이행 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "집회"
+   ],
+   "published": "2026-12-21T14:47+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261221149200013?input=1196m",
+   "sources": [
+    {
+     "title": "\"정년 65세 연내 입법 즉각 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221149200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"정년 65세 연내 입법 즉각 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221149000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"정년 65세 연내 입법 즉각 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221149300013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"정년 65세 연내 입법 즉각 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221149600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"정년 65세 연내 입법 즉각 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221149700013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"정년 65세 연내 입법 즉각 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221149800013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"정년 65세 연내 입법 즉각 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221150000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"더이상 속이지 말고 정책협약 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221149500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"더이상 속이지 말고 정책협약 이행하라!\"",
+     "url": "https://www.yna.co.kr/view/PYH20261221149100013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "한국노총 “정년연장, 청년 일자리와 연계 안 돼”…與에 당론 채택 촉...",
+     "url": "https://www.newsis.com/view/NISX20261221_0003917482",
+     "press": "newsis.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "초광역특구법 철회",
+   "datetime": "2026.12.21(월)",
+   "place": "국회 소통관",
+   "hosts": "민주사회를 위한 변호사모임, 정혜경 의원",
+   "summary": "노동권·경제민주화를 훼손하는 초광역특구법안 철회 촉구",
+   "org": "민변",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-21T14:34+09:00",
+   "url": "https://vop.co.kr/A00001698198.html",
+   "sources": [
+    {
+     "title": "정혜경 의원· 민변 , 초광역특구법 철회 촉구",
+     "url": "https://vop.co.kr/A00001698198.html",
+     "press": "vop.co.kr"
+    },
+    {
+     "title": "초광역특구법 철회 촉구하는 정혜경 의원· 민변",
+     "url": "https://vop.co.kr/A00001698196.html",
+     "press": "vop.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "홈리스 사망자 실태 파악 및 공영 장례 내실화 촉구",
+   "datetime": "2026.12.21(월) 오전",
+   "place": "서울역 광장",
+   "hosts": "홈리스추모제 공동기획단",
+   "summary": "홈리스 사망자 실태 파악과 공영 장례 내실화, 주거 취약계층 지원 강화 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-21T09:04+09:00",
+   "url": "https://www.ilyosisa.co.kr/news/article.html?no=259687",
+   "sources": [
+    {
+     "title": "서울역 광장에 놓인 527장 부고장",
+     "url": "https://www.ilyosisa.co.kr/news/article.html?no=259687",
+     "press": "ilyosisa.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 규탄 및 국회 해산 요구",
+   "datetime": "2026.12.21(월) 오전",
+   "place": "국회 소통관",
+   "hosts": "시민사회연석회의",
+   "summary": "조희대 대법원장 탄핵소추를 사법부 독립 훼손으로 규정하고 국회 입법권 남용 규탄, 헌재의 신속한 탄핵심판 및 국회 해산 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "성명"
+   ],
+   "published": "2026-12-21T10:42+09:00",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907473",
+   "sources": [
+    {
+     "title": "시민 사회연석회의 \"대법원장 탄핵은 사법파괴…국회 해산하라\"",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907473",
+     "press": "newsworks.co.kr"
+    },
+    {
+     "title": "[포토] \"대법원장 탄핵은 사법파괴\"… 기자회견 여는 시민 사회연석회의",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150227.html",
+     "press": "newdaily.co.kr"
+    },
+    {
+     "title": "보수 시민단체 연합 \"曺탄핵 신속 심판해야…국회 해산하라\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221069700001?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "[일요서울TV] 시민 사회연석회의, 대법원장 탄핵 규탄 \"국민 뜻 거스르는...",
+     "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526794",
+     "press": "ilyoseoul.co.kr"
+    },
+    {
+     "title": "보수 시민 사회 단체 \"국회 해산해야\"…조희대 탄핵 심판 신속 종결 촉구",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=246676",
+     "press": "ngonews.kr"
+    },
+    {
+     "title": "\"대법원장 탄핵은 사법파괴\"… 500여 시민단체 , 국회 입법독주 규탄 및...",
+     "url": "https://www.tournews21.com/news/articleView.html?idxno=150884",
+     "press": "tournews21.com"
+    },
+    {
+     "title": "[포토] 사법독립 수호 집회 참석한 김웅 전 의원",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150264.html",
+     "press": "newdaily.co.kr"
+    },
+    {
+     "title": "80대 前대법관도, 조희대 동기도 거리로…\"사법부 독립 지켜야\"",
+     "url": "https://www.news1.kr/society/court-prosecution/6393787",
+     "press": "news1.kr"
+    },
+    {
+     "title": "[르포] 법조계로 확산하는 '조희대 탄핵 반대'…\"사법부 독립 지켜야\" [...",
+     "url": "https://www.fnnews.com/news/202612211447011017",
+     "press": "fnnews.com"
+    },
+    {
+     "title": "[르포] 80대 전직 대법원장까지, 변호사들 집단 성토 … \"법원 무너지면...",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150302.html",
+     "press": "newdaily.co.kr"
+    },
+    {
+     "title": "사법부 독립 촉구한 한국여성유권자연맹 \"정치권, 권력분립 원칙 존중하...",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=332468",
+     "press": "thepublic.kr"
+    },
+    {
+     "title": "여성유권자연맹 \"헌법재판소, 정치적 외압에 흔들리지 말라\"",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907555",
+     "press": "newsworks.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "무안공항 제주항공 여객기참사 2주기 추모 집중행동",
+   "datetime": "2026.12.21(월) 오전 11시 31분",
+   "place": "서울 종로구 광화문광장",
+   "hosts": "12·29 무안공항 제주항공 여객기참사 유가족협의회",
+   "summary": "여객기참사 2주기를 맞아 진상규명과 책임자 처벌을 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-21T11:31+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261221086300013?input=1196m",
+   "sources": [
+    {
+     "title": "12·29 무안공항 제주항공 여객기참사 2주기 추모 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261221086300013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "12·29 무안공항 제주항공 여객기참사 2주기 추모 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261221086400013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "12·29 무안공항 제주항공 여객기참사 2주기 추모 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261221086500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "무안공항 제주항공 여객기참사 2주기 추모의 묵념",
+     "url": "https://www.yna.co.kr/view/PYH20261221086800013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "12·29 무안공항 제주항공 여객기참사 2주기 추모 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261221086600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "12·29 무안공항 제주항공 여객기참사 2주기 추모 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261221086700013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "제주항공 참사 2주기..유가족 전국 돌며 연대 호소",
+     "url": "https://kjmbc.co.kr/NewsArticle/1551217",
+     "press": "kjmbc.co.kr"
+    },
+    {
+     "title": "12·29 여객기 참사 유가족 \"2주기 당일 추모주간까지 집중행동\"",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6393768",
+     "press": "news1.kr"
+    },
+    {
+     "title": "여객기참사 유가족, 정부 주관 추모식 거부...\"진실 규명·책임자 처벌부...",
+     "url": "https://news.jtbc.co.kr/article/NB12334034?influxDiv=NAVER",
+     "press": "news.jtbc.co.kr"
+    },
+    {
+     "title": "여객기 참사 2주기 유가족 집중행동…\"진상 규명·책임자 처벌\"",
+     "url": "https://www.newsis.com/view/NISX20261221_0003917780",
+     "press": "newsis.com"
+    },
+    {
+     "title": "[포토] 거리 나선 ‘제주항공 참사’ 유족 “정부 주관 2주기 추모식 거...",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1292953.html",
+     "press": "hani.co.kr"
+    },
+    {
+     "title": "무안공항 참사 2주기 앞두고 유가족 반발…\"진상 규명 없는 추모는 없다...",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=246677",
+     "press": "ngonews.kr"
+    },
+    {
+     "title": "여객기참사 2주기 유족들, 진상규명 촉구…정부추모식은 거부",
+     "url": "https://www.yna.co.kr/view/AKR20261221072300004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "여객기 참사 유족들, 정부 주관 2주기 추모식 거부…\"진상 규명부터\"",
+     "url": "https://www.newsis.com/view/NISX20261221_0003917456",
+     "press": "newsis.com"
+    },
+    {
+     "title": "12·29 여객기참사 유족, 정부 추모식 거부...진상규명 촉구",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612211327138408",
+     "press": "ytn.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "장애인 탈시설과 거주시설 종사자 고용보장을 위한 복지부 국정감사 약속이행 촉구",
+   "datetime": "2026.12.21(월) 오전 10시",
+   "place": "정은경 보건복지부 장관 자택 앞",
+   "hosts": "전국장애인차별철폐연대",
+   "summary": "장애인 탈시설과 거주시설 종사자 고용 보장이 대립하지 않도록 인건비 지원체계 개선과 고용 전환 제도 마련 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-21T11:42+09:00",
+   "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235416",
+   "sources": [
+    {
+     "title": "\"장애인에게는 탈시설을, 노동자에게는 고용보장을\" 복지부 약속이행 촉...",
+     "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235416",
+     "press": "ablenews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "CJ그룹 글로벌 케이지프리 전환 촉구",
+   "datetime": "2026.12.21(월) 오후",
+   "place": "서울 중구 CJ 더 센터",
+   "hosts": "오픈윙얼라이언스(Open Wing Alliance), 동물자유연대",
+   "summary": "CJ그룹의 전 세계 사업장 100% 케이지프리 정책 공개 및 산란계 케이지 없는 환경 약속 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-21T13:30+09:00",
+   "url": "https://news.tf.co.kr/read/photomovie/2403666.htm",
+   "sources": [
+    {
+     "title": "산타복장으로 '케이지 사육 철폐' 촉구하는 동물자유연대 [TF사진관]",
+     "url": "https://news.tf.co.kr/read/photomovie/2403666.htm",
+     "press": "news.tf.co.kr"
+    },
+    {
+     "title": "'케이지프리' 피케팅하는 시민단체 [포토]",
+     "url": "https://news.tf.co.kr/read/photomovie/2403671.htm",
+     "press": "news.tf.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "이태원참사 특조위 비상임위원 조상명 임명 반대",
+   "datetime": "2026.12.21(월) 오후",
+   "place": "청와대 앞",
+   "hosts": "10·29 이태원참사 유가족협의회, 시민대책회의",
+   "summary": "참사 당시 재난 예방 책임자인 조상명 전 행정안전부 안전정책실장의 특별조사위원회 비상임위원 임명 철회 및 재추천 촉구",
+   "org": "기타 단체",
+   "source": "homepage",
+   "keywords": [
+    "청와대",
+    "기자회견"
+   ],
+   "published": "2026-12-21T14:44+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261221105100004?input=1195m",
+   "sources": [
+    {
+     "title": "이태원참사 유족 \"조상명 참사 당시 책임자, 특조위 임명 반대\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221105100004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "[포착] 이태원 참사 유가족 \"조상명 임명 반대\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087878",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "[기자회견] 부적절한 10.29 이태원 참사 특조위 비상임위원 임명 반대",
+     "url": "https://peoplepower21.org/solidarity/2058301",
+     "press": "참여연대 홈페이지"
+    },
+    {
+     "title": "이태원참사 당시 행안부 고위직 특조위원으로 추천한 국민의힘…유가족...",
+     "url": "https://www.khan.co.kr/article/202612211510001",
+     "press": "khan.co.kr"
+    },
+    {
+     "title": "이태원 참사 유족 \"참사 당시 행안부 안전정책실장이 특조위원? 부적절...",
+     "url": "https://www.newsis.com/view/NISX20261221_0003917773",
+     "press": "newsis.com"
+    },
+    {
+     "title": "이태원 유족 \"참사 책임자 특조위원 추천 철회해야\"",
+     "url": "https://news.tf.co.kr/read/life/2403736.htm",
+     "press": "news.tf.co.kr"
+    },
+    {
+     "title": "이태원 참사 유가족, 조상명 특조위원 임명 반대…\"조사 대상이 조사위...",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02689606645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "press": "edaily.co.kr"
+    },
+    {
+     "title": "이태원 참사 유족, 특조위원 조상명 추천 철회 촉구…“명백한 이해충돌...",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744224&ref=A",
+     "press": "news.kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "4대강 재자연화 지연 규탄 및 보 처리방안 확정 요구",
+   "datetime": "2026.12.21(월) 오전",
+   "place": "서울 경복궁역 4번 출구 서십자각 터 전국환경비상시국회의 농성장",
+   "hosts": "보철거를위한금강낙동강영산강시민행동",
+   "summary": "4대강 재자연화 정책 표류 규탄, 16개 보 처리방안 확정·세종보 조속 철거·김성환 장관 파면 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-21T15:38+09:00",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087872",
+   "sources": [
+    {
+     "title": "시민 행동 \"4대강 재자연화 표류… 이재명 대통령이 답하라\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087872",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "주택연금·전월세 안심신탁 연계 방침 철회 촉구",
+   "datetime": "2026.12.21(월)",
+   "place": "",
+   "hosts": "경실련",
+   "summary": "정부의 주택연금·전월세 안심신탁 연계 방침이 부동산 보유를 장려해 시장 정상화를 저해한다고 지적하며, 정책 철회와 주거 중심 구조 개선 대안 마련 촉구",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-21T15:32+09:00",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=246631",
+   "sources": [
+    {
+     "title": "경실련 \"집값 안정 외치더니 주택 보유 지원\"…주택연금 정책 논란",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=246631",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "초광역특구법 폐기 촉구",
+   "datetime": "2026.12.21(월)",
+   "place": "",
+   "hosts": "민주노총",
+   "summary": "노동특례·교육·의료 공공성 후퇴 조항을 담은 초광역특구법의 폐기와 전면 재논의 촉구",
+   "org": "민주노총",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-21T16:24+09:00",
+   "url": "https://nodong.org/statement/7955906#0",
+   "sources": [
+    {
+     "title": "[성명] 노동자에겐 희생을, 재벌에겐 특혜 주는 초광역특구법 폐기하라",
+     "url": "https://nodong.org/statement/7955906#0",
+     "press": "민주노총 홈페이지"
+    },
+    {
+     "title": "민주노총 “노동자 희생·재벌 특혜 초광역특구법 폐기하라”",
+     "url": "https://vop.co.kr/A00001698188.html",
+     "press": "vop.co.kr"
+    },
+    {
+     "title": "양대 노총 국회 '초광역특구 특위' 가동에 반발…\"입법 중단하라\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221129100530?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "[논평] 재벌특혜 전제로 한 초광역특구법안 입법 중단해야",
+     "url": "https://peoplepower21.org/economy/2058291",
+     "press": "참여연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "안희정 성폭력 2차가해 입막음 소송 항소심 기각 관련 사과 및 판결 수용 촉구",
+   "datetime": "2026.12.21(월)",
+   "place": "",
+   "hosts": "한국여성정치네트워크",
+   "summary": "성치훈 전 부대변인의 항소 기각에 따른 판결 수용과 피해자 및 연대자에 대한 사과 촉구, 민주당의 2차 가해 논란 인사 공천 문제 점검과 공식 사과 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-21T14:06+09:00",
+   "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319703",
+   "sources": [
+    {
+     "title": "\"사법부, 안희정 성폭력 2차가해 입막음 소송 제동\"",
+     "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319703",
+     "press": "mediaus.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "통신사 해킹 은폐 의혹 진상규명 및 소비자 피해구제 촉구",
+   "datetime": "2026.12.21(월)",
+   "place": "",
+   "hosts": "소비자주권시민회",
+   "summary": "KT·LG유플러스 해킹 은폐 의혹에 대한 경찰의 수사 결과 조속 공개와 정부의 실질적 소비자 피해구제 및 재발 방지 대책 마련 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-21T14:14+09:00",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437472",
+   "sources": [
+    {
+     "title": "\"이통사 해킹 의혹…경찰은 진상규명 정부는 피해구제 해야\"",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437472",
+     "press": "daily.hankooki.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "대법원장 탄핵소추 및 직무정지에 대한 우려와 유감 표명",
+   "datetime": "2026.12.21(월)",
+   "place": "",
+   "hosts": "전국법관대표회의",
+   "summary": "대법원장 탄핵소추와 직무정지에 대해 깊은 우려와 유감 표명, 사법권과 재판의 독립 수호 의지 천명",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회"
+   ],
+   "published": "2026-12-21T15:40+09:00",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318224",
+   "sources": [
+    {
+     "title": "법관대표회의, 대법원장 탄핵에 거듭 \"유감\"…헌재는 심리 착수",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318224",
+     "press": "straightnews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "국회 해산 수준의 정치개혁 및 사법부 독립 보장 촉구",
+   "datetime": "2026.12.21(월)",
+   "place": "",
+   "hosts": "한국NGO연합, 자유대한민국수호국제연대",
+   "summary": "국민 신뢰를 잃은 국회의 해산 수준 정치개혁과 사법부 독립 보장, 민생 중심 국정운영 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-21T16:16+09:00",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409795",
+   "sources": [
+    {
+     "title": "한국NGO연합, \"국민 신뢰 잃은 국회, 해산 수준의 정치개혁 단행하라\"",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409795",
+     "press": "fntoday.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "12월 마지막 날까지 민생 입법을 멈춰서는 안 된다",
+   "datetime": "2026.12.21(월)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "조희대 대법원장 탄핵소추 정국에서 여야가 민생 입법에 집중해야 한다고 촉구하며, 플랫폼법·집단소송법·주택임대차보호법 등 계류 법안의 연내 처리 요구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-21T16:24+09:00",
+   "url": "https://peoplepower21.org/economy/%ec%9e%ac%eb%b2%8c%ea%b0%9c%ed%98%81%ef%bc%86%ea%b2%bd%ec%a0%9c%eb%af%bc%ec%a3%bc%ed%99%94/2058289",
+   "sources": [
+    {
+     "title": "[논평] 12월 마지막 날까지 민생 입법을 멈춰서는 안된다",
+     "url": "https://peoplepower21.org/economy/%ec%9e%ac%eb%b2%8c%ea%b0%9c%ed%98%81%ef%bc%86%ea%b2%bd%ec%a0%9c%eb%af%bc%ec%a3%bc%ed%99%94/2058289",
+     "press": "참여연대 홈페이지"
+    },
+    {
+     "title": "참여연대 \"12월 마지막 날까지 민생 입법 멈추지 말라\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087861",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-21",
+   "scope": "전국",
+   "title": "임대보증금 관리계좌 도입 및 임대차 피해 구제 촉구",
+   "datetime": "2026.12.21(월)",
+   "place": "",
+   "hosts": "약탈경제반대행동",
+   "summary": "임대보증금 보증 공백 사건을 계기로 민간임대주택법 개정을 통한 보증금 관리계좌 도입, 보증 사기 처벌 규정 신설, 전세사기피해자법 계약 기준일 폐지 및 병합 수사 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-21T16:12+09:00",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788669",
+   "sources": [
+    {
+     "title": "[단독] 시민단체 약탈경제반대행동, 임대보증금 관리계좌 도입 촉구",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788669",
+     "press": "gukjenews.com"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-21.hwpx"
+ }
+}
