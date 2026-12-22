@@ -1,0 +1,479 @@
+{
+ "kind": "daily",
+ "date": "2026-12-22",
+ "period_start": "2026-12-22",
+ "period_end": "2026-12-22",
+ "period_label": "2026.12.22(화)",
+ "generated_at": "2026-12-22T14:20+09:00",
+ "count": 9,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추안 가결 규탄",
+   "datetime": "2026.12.22(화) 오후 3시 (경희대·서울시립대·한국외대 연합 시국대회)",
+   "place": "서울 청운관 앞",
+   "hosts": "경희대 총학생회, 서울시립대 총학생회, 한국외대 총학생회",
+   "summary": "조희대 대법원장 탄핵소추안 가결에 대한 규탄 여부 논의 및 연합 시국대회 개최, 탄핵소추 규탄 및 민주헌정질서 수호 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회"
+   ],
+   "published": "2026-12-22T10:08+09:00",
+   "url": "https://www.newsis.com/view/NISX20261222_0003918914",
+   "sources": [
+    {
+     "title": "경희대 오늘 '대법원장 탄핵소추 규탄' 긴급 학생총회…숭실대도 소집 ...",
+     "url": "https://www.newsis.com/view/NISX20261222_0003918914",
+     "press": "newsis.com"
+    },
+    {
+     "title": "경희대 오늘 '조희대 탄핵 규탄' 긴급 학생총회…숭실대는 개최 여부 논...",
+     "url": "https://www.news1.kr/society/incident-accident/6394909",
+     "press": "news1.kr"
+    },
+    {
+     "title": "경희대·시립대·한국외대, 오늘 연합 시국대회…\"학생 95% 탄핵 반대\"",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290134.html",
+     "press": "news.tvchosun.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+   "datetime": "2026.12.22(화) 오전",
+   "place": "인천 남동구 인천시청 앞",
+   "hosts": "인천지역 대학생 연대",
+   "summary": "조희대 대법원장 파면 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-22T12:17+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261222119800065?input=1196m",
+   "sources": [
+    {
+     "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261222119800065?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261222119900065?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261222120100065?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261222120000065?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261222120500065?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261222120400065?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261222120200065?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 인천지역 대학생 연대 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261222120300065?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 대법원장 탄핵 놓고 갈라진 인천 대학가…찬반 목소리 잇따라",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363745929",
+     "press": "joongboo.com"
+    },
+    {
+     "title": "인하대·인천대·경인여대 학생들 \"헌재, 조희대 즉각 파면하라\"",
+     "url": "https://www.news1.kr/local/incheon/6395167",
+     "press": "news1.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "정부 대국민 AI '모두의 AI' 역사·문화 정보 오류 검증 결과",
+   "datetime": "2026.12.22(화) 오전 11시",
+   "place": "국회 소통관",
+   "hosts": "반크, 김승수 국민의힘 의원",
+   "summary": "정부 대국민 AI 서비스 '모두의 AI'의 역사·영토·문화유산 정보 오류 문제 지적 및 공공기관 공식 정보 정비와 정확도 정기 점검·공개, 범정부 차원의 AI 학습 데이터 검증 체계 마련 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-22T13:18+09:00",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318304",
+   "sources": [
+    {
+     "title": "경복궁에 중국 자금성 장식?...'모두의 AI' 응답 29.4% 오류",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318304",
+     "press": "straightnews.co.kr"
+    },
+    {
+     "title": "1조원 들어가는 '모두의 AI'…심각한 오류에 거짓말까지",
+     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322542",
+     "press": "wolyo.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "평등법 관련 언론보도 분석 결과 및 법안 세부 내용 공개 토론 촉구",
+   "datetime": "2026.12.22(화) 국회 소통관 기자회견",
+   "place": "서울 여의도 국회 소통관",
+   "hosts": "복음언론인회, 한국교회언론회, 성경적 정의 바로세우기 어웨이크(A.W.A.K.E.)",
+   "summary": "평등법 관련 언론보도가 법안의 제재 수단과 반대 논거를 충분히 다루지 않았다고 지적하며, 법안 세부 조항에 대한 공개 토론 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-22T13:24+09:00",
+   "url": "https://www.goodnews1.com/news/articleView.html?idxno=467832",
+   "sources": [
+    {
+     "title": "'평등법' 보도 1,588건 살펴보니…정작 법안 설명은 부족",
+     "url": "https://www.goodnews1.com/news/articleView.html?idxno=467832",
+     "press": "goodnews1.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "국민의힘 원로·전직 의원 당내 통합 촉구 성명",
+   "datetime": "2026.12.22(화)",
+   "place": "국회 소통관",
+   "hosts": "마포포럼, 함께 내일로",
+   "summary": "국민의힘 분열 해소와 당내 통합 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-22T14:07+09:00",
+   "url": "https://www.joongang.co.kr/article/25489816",
+   "sources": [
+    {
+     "title": "김무성·이재오 등 전직 의원 110명 보수 대통합 촉구…장동혁 '흙탕물...",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751397",
+     "press": "polinews.co.kr"
+    },
+    {
+     "title": "김무성·이재오 등 국힘 전직 의원 110명 \"대통합해야\"…장동혁 \"지금은...",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919238",
+     "press": "newsis.com"
+    },
+    {
+     "title": "김무성·이재오 등 국힘 원로들, 장동혁 대표 만나 당내 통합 촉구",
+     "url": "https://www.joongang.co.kr/article/25489816",
+     "press": "joongang.co.kr"
+    },
+    {
+     "title": "김무성 등 국힘 원로 110명 “뭉쳐야 산다”…張에 보수 대통합 촉구",
+     "url": "https://www.ekn.kr/web/view.php?key=20261222025416672",
+     "press": "ekn.kr"
+    },
+    {
+     "title": "국민의힘 전직 국회 의원 110명, 조희대 탄핵 철회·당 통합 요구",
+     "url": "http://www.breaknews.com/1262737",
+     "press": "breaknews.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "온라인 연계정보(CI) 유출 위험 관련 헌법재판소 위헌 판단 촉구",
+   "datetime": "2026.12.22(화)",
+   "place": "",
+   "hosts": "디지털정의네트워크, 민주사회를 위한 변호사모임 디지털정보위원회, 정보인권연구소, 참여연대",
+   "summary": "CI 대규모 유출 위험을 지적하며 헌법재판소의 정보통신망법 제23조의5 제1항 위헌 여부(2024헌마933) 조속 판단 촉구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "인권"
+   ],
+   "published": "2026-12-22T13:26+09:00",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=246763",
+   "sources": [
+    {
+     "title": "온라인 주민번호 CI 유출 눈덩이…시민단체 \"헌재, 위헌성 판단 미루지...",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=246763",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 규탄",
+   "datetime": "2026.12.22(화)",
+   "place": "",
+   "hosts": "대한법학교수회",
+   "summary": "국회의 대법원장 탄핵소추권 남용과 사법권 침해를 헌법 위반으로 규탄하며, 헌법재판소의 신속하고 공정한 결정 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-22T10:33+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261222070200004?input=1195m",
+   "sources": [
+    {
+     "title": "법학 교수 회도 '曺 탄핵 소추' 규탄…\"대학생 용기, 기성세대 일깨워\"",
+     "url": "https://www.yna.co.kr/view/AKR20261222070200004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "법학 교수 들도 ‘曺 탄핵 ’ 규탄…“대학생 용기, 기성세대 부끄럽게 해”",
+     "url": "https://www.joongang.co.kr/article/25489784",
+     "press": "joongang.co.kr"
+    },
+    {
+     "title": "법학 교수 회, '曺 탄핵 소추' 규탄…\"대학생 용기, 기성세대 일깨워\"",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=791643",
+     "press": "slist.kr"
+    },
+    {
+     "title": "\"제자들과 함께 침묵 않겠다\"…대한법학 교수 회도 ' 조희대 탄핵 ' 비판 성...",
+     "url": "https://www.news1.kr/society/court-prosecution/6394887",
+     "press": "news1.kr"
+    },
+    {
+     "title": "대한법학 교수 회 “제자들과 함께 더 이상 침묵하지 않아”… 조희대 탄...",
+     "url": "https://www.segye.com/newsView/20261222506905?OutUrl=naver",
+     "press": "segye.com"
+    },
+    {
+     "title": "법학 교수 들도 ‘ 조희대 탄핵 ’ 비판 성명...“제자들과 함께 침묵 않겠...",
+     "url": "https://www.sedaily.com/article/20129668?ref=naver",
+     "press": "sedaily.com"
+    },
+    {
+     "title": "법학 교수 회도 탄핵 반대 성명 \"젊은 세대 용기가 우리를 부끄럽게 해\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334211?influxDiv=NAVER",
+     "press": "news.jtbc.co.kr"
+    },
+    {
+     "title": "대한법학 교수 회도 ' 조희대 탄핵 ' 비판…\"젊은 세대 용기가 우리를 일깨...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290125.html",
+     "press": "news.tvchosun.com"
+    },
+    {
+     "title": "대학생 이어 법학 교수 회도 조희대 탄핵 규탄… “젊은 세대 용기에 기성...",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/22/MFCLEHGVFNENLKJRI772VOQRF4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "press": "biz.chosun.com"
+    },
+    {
+     "title": "법학 교수 들도 ' 조희대 탄핵 ' 규탄…\"젊은 세대 용기, 기성세대 일깨워\"",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098054",
+     "press": "shinailbo.co.kr"
+    },
+    {
+     "title": "법학 교수 들 \"曺 탄핵 , 삼권분립 대원칙 파괴…젊은 세대와 함께할 것\"",
+     "url": "https://www.newsis.com/view/NISX20261222_0003918940",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대한법학 교수 회 \"대법원장 탄핵 , 삼권분립 대원칙 파괴\" 성명",
+     "url": "https://www.newspim.com/news/view/20261222000589",
+     "press": "newspim.com"
+    },
+    {
+     "title": "법학 교수 회 \" 조희대 탄핵 , 직무정지 노린 권한 남용…삼권분립 파괴\"",
+     "url": "https://news.tf.co.kr/read/life/2404121.htm",
+     "press": "news.tf.co.kr"
+    },
+    {
+     "title": "139개 대학 법학 교수 회 “대학생 용기, 우릴 부끄럽게 해…‘조 탄핵 소...",
+     "url": "https://www.dt.co.kr/article/12101876?ref=naver",
+     "press": "dt.co.kr"
+    },
+    {
+     "title": "법학 교수 회 \"사법권 중대한 침해...대학생, 기성세대 일깨워\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612221111198544",
+     "press": "ytn.co.kr"
+    },
+    {
+     "title": "대학생들 목소리에 법학 교수 회도 '曺 탄핵 ' 규탄 … \"다수당의 사법권 ...",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250145.html",
+     "press": "newdaily.co.kr"
+    },
+    {
+     "title": "법학 교수 들도 '曺 탄핵 소추' 규탄…\"다수당의 입법권 남용\"",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398368",
+     "press": "sisajournal.com"
+    },
+    {
+     "title": "법학 교수 회도 '曺 탄핵 ' 한 목소리…\"젊은 세대 용기, 우리 일깨워\"",
+     "url": "https://www.dailian.co.kr/news/view/1730396/?sc=Naver",
+     "press": "dailian.co.kr"
+    },
+    {
+     "title": "대한법학 교수 회, 조희대 탄핵 소추 비판…\"직무 정지 수단 삼으면 권한 ...",
+     "url": "https://www.ikbc.co.kr/article/view/kbc202612220039",
+     "press": "ikbc.co.kr"
+    },
+    {
+     "title": "‘이 대통령 모교’ 중앙대도 탄핵 규탄…대학가 확산",
+     "url": "https://www.metroseoul.co.kr/article/20261222500216",
+     "press": "metroseoul.co.kr"
+    },
+    {
+     "title": "탄핵소추 규탄, 학생총회로 전국 확산",
+     "url": "https://www.naeil.com/news/read/613299?ref=naver",
+     "press": "naeil.com"
+    },
+    {
+     "title": "대통령 모교도 ‘조희대 탄핵 반대’ 외쳤다…고대에 자극 받은 연대는...",
+     "url": "https://biz.heraldcorp.com/article/10976918?ref=naver",
+     "press": "biz.heraldcorp.com"
+    },
+    {
+     "title": "경희대·한국외대 잇따라 '曺탄핵 규탄' 총회…숭실대도 논의(종합2보)",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919324",
+     "press": "newsis.com"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "정부 3대 민생 프로젝트에 대한 평가: 구조 개혁 필요",
+   "datetime": "2026.12.22(화)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "정부의 3대 민생 프로젝트가 마중물 수준에 그쳐 양극화·불평등의 구조를 바꾸지 못한다고 지적하며, 법인세 최고구간 신설, 노동시장 이중구조 해소, 자영업자 구조대책 마련 등 과감한 구조 개혁 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-22T14:20+09:00",
+   "url": "https://peoplepower21.org/stablelife/2058358",
+   "sources": [
+    {
+     "title": "[논평] 할 수 있는 것만 하지말고 보다 과감한 구조 개혁 필요하다",
+     "url": "https://peoplepower21.org/stablelife/2058358",
+     "press": "참여연대 홈페이지"
+    },
+    {
+     "title": "[2027 경제정책방향] 양극화 완화책 공개…아동기본수당 월 20만원·청년...",
+     "url": "http://www.inews24.com/view/9990826",
+     "press": "inews24.com"
+    }
+   ]
+  },
+  {
+   "type": "집회",
+   "date": "2026-12-22",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 규탄 부산대 학생총회 결의",
+   "datetime": "2026.12.22(화) 오전 1시 10분쯤",
+   "place": "부산 금정구 부산대 시월광장 넉넉한터",
+   "hosts": "부산대 총학생회",
+   "summary": "국회의 조희대 대법원장 탄핵소추에 반대하며 탄핵소추 규탄 결의안 가결 및 후속 대응 중앙운영위원회 위임 결의",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "집회"
+   ],
+   "published": "2026-12-22T06:36+09:00",
+   "url": "https://www.munhwa.com/article/11640347?ref=naver",
+   "sources": [
+    {
+     "title": "부산대 학생총회, 대법원장 탄핵소추 규탄안 가결",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3459438",
+     "press": "newscj.com"
+    },
+    {
+     "title": "대법원장 탄핵 소추안 가결에 강원대 학생총회 소집 요건 충족",
+     "url": "https://www.yna.co.kr/view/AKR20261222091800062?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "대법원장 탄핵소추 규탄…학생총회 잇따라",
+     "url": "http://news.ebs.co.kr/ebsnews/allView/60802938/N",
+     "press": "news.ebs.co.kr"
+    },
+    {
+     "title": "부산대생 3500여 명 ‘조희대 탄핵소추 규탄’ 결의…부경대도 학생총회...",
+     "url": "https://www.munhwa.com/article/11640347?ref=naver",
+     "press": "munhwa.com"
+    },
+    {
+     "title": "“국회 직접 찾아가겠다”…부산대 학생총회서 曺 탄핵 규탄 결의안 가...",
+     "url": "https://www.segye.com/newsView/20261222510420?OutUrl=naver",
+     "press": "segye.com"
+    },
+    {
+     "title": "서강대 학생들 광장으로...' 탄핵 규탄' 총회 확산",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612221331572472",
+     "press": "ytn.co.kr"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-22.hwpx"
+ }
+}
