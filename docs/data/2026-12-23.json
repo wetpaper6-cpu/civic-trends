@@ -1,0 +1,577 @@
+{
+ "kind": "daily",
+ "date": "2026-12-23",
+ "period_start": "2026-12-23",
+ "period_end": "2026-12-23",
+ "period_label": "2026.12.23(수)",
+ "generated_at": "2026-12-23T15:28+09:00",
+ "count": 8,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-23",
+   "scope": "전국",
+   "title": "쿠팡 로비 관련 미국 내정간섭 규탄",
+   "datetime": "2026.12.23(수) 오후 1시 54분",
+   "place": "서울 종로구 주한미국대사관 건너편",
+   "hosts": "민주노총",
+   "summary": "쿠팡 로비를 통한 미국의 한국 내정간섭 규탄",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-23T13:54+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261223130600013?input=1196m",
+   "sources": [
+    {
+     "title": "쿠팡 로비로 내정간섭 일삼는 미국 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261223130600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "쿠팡 로비로 내정간섭 일삼는 미국 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261223130700013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "민주노총 쿠팡 로비로 내정간섭 일삼는 미국 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261223130300013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "민주노총 쿠팡 로비로 내정간섭 일삼는 미국 규탄 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261223130400013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "'트럼프와 미국은 공정위 흔들기 즉각 중단하라'",
+     "url": "https://www.yna.co.kr/view/PYH20261223130500013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "'트럼프와 미국은 공정위 흔들기 즉각 중단하라'",
+     "url": "https://www.yna.co.kr/view/PYH20261223130800013?input=1196m",
+     "press": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-23",
+   "scope": "전국",
+   "title": "조희대 대법원장 정년 전 파면 촉구",
+   "datetime": "2026.12.23(수) 오전",
+   "place": "헌법재판소 앞 (서울 종로구)",
+   "hosts": "교수·연구자 연서명 발의자",
+   "summary": "조희대 대법원장의 정년 전 파면 촉구 및 헌법재판소의 정년 전 탄핵 심판 본안 판단 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-23T12:27+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261223091300004?input=1195m",
+   "sources": [
+    {
+     "title": "교수 ·연구자 500여명 \"曺대법원장, 정년 전 파면해야\" 성명",
+     "url": "https://www.yna.co.kr/view/AKR20261223091300004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "전국 교수 ·연구자 5백여 명 \" 조희대 대법원장 정년 전 파면해야\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002635_36918.html",
+     "press": "imnews.imbc.com"
+    },
+    {
+     "title": "“ 조희대 정년 전 파면해야…극우 세력 커져가” 교수 ·연구자 500여 명...",
+     "url": "https://www.mk.co.kr/article/12241162",
+     "press": "mk.co.kr"
+    },
+    {
+     "title": "전국 교수 ·연구자 500여 명 성명…\" 조희대 , 정년 전 파면해야\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237874",
+     "press": "mbn.mk.co.kr"
+    },
+    {
+     "title": "전국 교수 ·연구자 500여명 ' 조희대 정년 전 파면 촉구' 공동성명",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2093427",
+     "press": "kado.net"
+    },
+    {
+     "title": "교수·연구자 500여 명, 헌재 앞서 조희대 정년 전 파면 촉구",
+     "url": "http://www.joseilbo.com/news/news_read.php?uid=582487&class=32&grp=",
+     "press": "joseilbo.com"
+    },
+    {
+     "title": "[속보] 교수·연구자 500여명 \" 조희대 , 정년 전 파면해야…극우가 탄핵 ...",
+     "url": "https://www.imaeil.com/page/view/2026122312311242359",
+     "press": "imaeil.com"
+    },
+    {
+     "title": "교수 ·연구자 453명, 조희대 파면 촉구 서명…\"정년 퇴임 전 파면해야\"",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390085.html",
+     "press": "news.tvchosun.com"
+    },
+    {
+     "title": "법학 교수·연구자·변호사 115명 \"조희대 정년퇴임 전 파면해야\"",
+     "url": "https://www.newsis.com/view/NISX20261223_0003920974",
+     "press": "newsis.com"
+    },
+    {
+     "title": "법학 교수 ·변호사 등 115명 \"헌재, 조희대 퇴임 전 파면해야\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612231240397457",
+     "press": "ytn.co.kr"
+    },
+    {
+     "title": "법학교수들, 曺탄핵소추 찬반 엇갈려…규탄 vs 파면 촉구",
+     "url": "https://www.yna.co.kr/view/AKR20261223088500004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "'曺 탄핵소추' 두고 갈라진 법학계…\"신속 파면\" vs \"권한 남용\"",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398564",
+     "press": "sisajournal.com"
+    },
+    {
+     "title": "조희대 대법원장 탄핵 공방…학계서도 파면 촉구·반대 맞서",
+     "url": "https://www.kyosu.net/news/articleView.html?idxno=214135",
+     "press": "kyosu.net"
+    },
+    {
+     "title": "“내란 땐 공개입장 없었다”…교수·연구자 500여명 ‘曺 정년 전 파면...",
+     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.99099007836",
+     "press": "kookje.co.kr"
+    },
+    {
+     "title": "민주 대학 생위원장 \"기각·각하되면 지도부 책임져야“",
+     "url": "https://www.viewsnnews.com/article?q=240556",
+     "press": "viewsnnews.com"
+    },
+    {
+     "title": "\"내란 앞 머뭇거린 사법부 탄핵 마땅\"..법학교수들, 조희대 파면 요구",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04018006645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "press": "edaily.co.kr"
+    },
+    {
+     "title": "조희대 탄핵소추 놓고 학계서도 찬반 대립… 사법권 침해 규탄·정년 전...",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612231241434773b3279dfb36_12",
+     "press": "lawissue.co.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 교수·연구자 500여명…정년 퇴임하면 탄핵심판은 어...",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307721",
+     "press": "topstarnews.net"
+    },
+    {
+     "title": "\"헌정질서 수호\"…고대가 쏘아 올린 ' 조희대 탄핵 소추 규탄' 들불처럼 ...",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230020&t=NN",
+     "press": "wowtv.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-23",
+   "scope": "전국",
+   "title": "구글 인앱결제 피해 배상 촉구",
+   "datetime": "2026.12.23(수) 오전",
+   "place": "서울 여의도 국회 소통관",
+   "hosts": "게임 정상화 캠페인 위원회, 국내 인앱결제 피해기업, 이주희 국회의원",
+   "summary": "구글의 인앱결제 강제 행위로 인한 국내 게임·앱 개발사 피해에 대한 배상 및 구글 본사의 집단 피해구제 참여 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-23T13:46+09:00",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308400",
+   "sources": [
+    {
+     "title": "[현장] 게임업계 \"구글, 인앱결제 강제로 입힌 피해도 배상해야\"",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308400",
+     "press": "financialpost.co.kr"
+    },
+    {
+     "title": "[MTN NOW] 국회 찾은 게임단체 \"구글 본사, 인앱결제 피해 배상하라\"",
+     "url": "https://news.mtn.co.kr/article/2026122315001481190",
+     "press": "news.mtn.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-23",
+   "scope": "전국",
+   "title": "가습기살균제 사회적 참사 규정 1주년",
+   "datetime": "2026.12.23(수) 14시",
+   "place": "서울 광화문광장",
+   "hosts": "가습기살균제 피해자연대",
+   "summary": "가습기살균제 사회적 참사 규정 1주년을 맞아 피해 구제와 책임 이행 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-23T14:33+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261223144600013?input=1196m",
+   "sources": [
+    {
+     "title": "'가습기살균제 사회적 참사 규정 1주년'",
+     "url": "https://www.yna.co.kr/view/PYH20261223144600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "가습기살균제 피해자 연대, 사회적 참사 규정 1주년 기자회견 개최",
+     "url": "https://www.yna.co.kr/view/PYH20261223145000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "가습기살균제 피해자 연대, 사회적 참사 규정 1주년 기자회견 개최",
+     "url": "https://www.yna.co.kr/view/PYH20261223144800013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "가습기살균제 피해자 연대, 사회적 참사 규정 1주년 기자회견 개최",
+     "url": "https://www.yna.co.kr/view/PYH20261223144900013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "'가습기살균제 사회적 참사 규정 1주년'",
+     "url": "https://www.yna.co.kr/view/PYH20261223144700013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "가습기살균제 피해자 연대, 사회적 참사 규정 1주년 기자회견 개최",
+     "url": "https://www.yna.co.kr/view/PYH20261223145400013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "가습기살균제 피해자 연대, 사회적 참사 규정 1주년 기자회견 개최",
+     "url": "https://www.yna.co.kr/view/PYH20261223145100013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "가습기살균제 피해자, 사회적 참사 규정 1주년 기자회견",
+     "url": "https://www.news1.kr/photos/8278474",
+     "press": "news1.kr"
+    },
+    {
+     "title": "가습기살균제 피해자, 사회적 참사 규정 1주년 기자회견",
+     "url": "https://www.news1.kr/photos/8278479",
+     "press": "news1.kr"
+    },
+    {
+     "title": "가습기살균제 피해자, 사회적 참사 규정 1주년 기자회견",
+     "url": "https://www.news1.kr/photos/8278490",
+     "press": "news1.kr"
+    },
+    {
+     "title": "가습기살균제 피해자, 사회적 참사 규정 1주년 기자회견",
+     "url": "https://www.news1.kr/photos/8278496",
+     "press": "news1.kr"
+    },
+    {
+     "title": "가습기살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
+     "url": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
+     "press": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-23",
+   "scope": "전국",
+   "title": "정당법상 중앙당 수도 소재 의무 폐지 및 정당 정책연구소 지방 이전 촉구",
+   "datetime": "2026.12.23(수)",
+   "place": "",
+   "hosts": "경실련",
+   "summary": "정당법 제3조의 중앙당 수도 소재 의무 폐지와 정당 정책연구소의 지방 이전 촉구",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-23T10:20+09:00",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=246861",
+   "sources": [
+    {
+     "title": "경실련 \"공공기관은 지방으로, 정당 중앙당은 서울\"…정당법 개정 촉구",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=246861",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-23",
+   "scope": "전국",
+   "title": "정부 제2차 공공기관 지방이전 계획 관련 검증 부족 및 속도전 우려",
+   "datetime": "2026.12.23(수)",
+   "place": "",
+   "hosts": "한국노동조합총연맹",
+   "summary": "정부의 제2차 공공기관 지방이전 계획이 충분한 검증 없이 속도전으로 강행된다고 지적하며, 이전 효과 검증과 정착 대책 마련 및 전 과정 노정협의 보장 요구",
+   "org": "한국노총",
+   "source": "homepage",
+   "keywords": [
+    "성명",
+    "청와대",
+    "집회"
+   ],
+   "published": "2026-12-23T11:39+09:00",
+   "url": "https://www.news1.kr/economy/employment-labor/6396407",
+   "sources": [
+    {
+     "title": "\"어디로 갈지만 정했다\"… 한국노총 , 공공기관 2차 이전 속도전에 우려",
+     "url": "https://www.news1.kr/economy/employment-labor/6396407",
+     "press": "news1.kr"
+    },
+    {
+     "title": "한국노총 , 공공기관 2차 이전 우려…\"속도전 멈춰고 협의해\"",
+     "url": "https://www.newspim.com/news/view/20261223000734",
+     "press": "newspim.com"
+    },
+    {
+     "title": "[종합] 양대 노총 , 공공기관 2차 이전 우려…\"속도전 멈춰고 협의해야\"",
+     "url": "https://www.newspim.com/news/view/20261223000879",
+     "press": "newspim.com"
+    },
+    {
+     "title": "양대 노총 \"공공기관 이전 속도전 멈춰라\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088219",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "[성명] 공공기관 노동자를 들러리 세우지 말고 실질적인 노정협의 보장하라 - 공...",
+     "url": "https://nodong.org/statement/7956185#0",
+     "press": "민주노총 홈페이지"
+    },
+    {
+     "title": "양대 노총 , ‘공공기관 2차 이전’ 발표에 “대상·지역 일방적” 반발",
+     "url": "https://www.hani.co.kr/arti/society/labor/1293305.html",
+     "press": "hani.co.kr"
+    },
+    {
+     "title": "“공공기관 174곳 이전, 속도전 멈춰라”… 한국노총 , 정부에 재검토 촉...",
+     "url": "https://www.ddaily.co.kr/page/view/2026122311413966328",
+     "press": "ddaily.co.kr"
+    },
+    {
+     "title": "양대 노총 공대위 \"일방적 공공기관 이전 강행 중단하라\"[2차 공공기관 이...",
+     "url": "https://www.fnnews.com/news/202612231334419741",
+     "press": "fnnews.com"
+    },
+    {
+     "title": "\"공공기관도 아닌데 왜 지방 이전?\"…한은·농협·새마을금고 노조 줄줄...",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=735113",
+     "press": "hidomin.com"
+    },
+    {
+     "title": "양대 노총 , 2차 공공기관 지방이전 '속도전' 반발…\"실질적 노정협의 보...",
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=306804",
+     "press": "widedaily.com"
+    },
+    {
+     "title": "\"지방 이전, 노동자와 가족 삶 뒤흔드는 문제\"",
+     "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=42055",
+     "press": "laborplus.co.kr"
+    },
+    {
+     "title": "“노동계 들러리 세운 일방적 발표”… 민주노총 , 공공기관 174곳 지방이...",
+     "url": "https://www.ddaily.co.kr/page/view/2026122314195042016",
+     "press": "ddaily.co.kr"
+    },
+    {
+     "title": "제주 시민단체 , 정부 공공기관 이전계획 강력 규탄...\"이건 조롱\"",
+     "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604323",
+     "press": "headlinejeju.co.kr"
+    },
+    {
+     "title": "광주전남 41개 시민단체 \"행정통합 우대 약속 어겼다\"",
+     "url": "https://kjmbc.co.kr/NewsArticle/1551634",
+     "press": "kjmbc.co.kr"
+    },
+    {
+     "title": "전남광주 시민사회 \"행정통합 인센티브 없다\" 규탄[공공기관 이전]",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921401",
+     "press": "newsis.com"
+    },
+    {
+     "title": "전남광주 시민단체 \"2차 공공기관 이전, 행정통합 우대 아닌 차별\"",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6396690",
+     "press": "news1.kr"
+    },
+    {
+     "title": "정부 협의했다지만…'삭발·소송·파업' 불사, 반발 확산[공공기관 이전...",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921271",
+     "press": "newsis.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-23",
+   "scope": "전국",
+   "title": "대법원장 탄핵 규탄 고려대 졸업생 공동 선언문",
+   "datetime": "2026.12.23(수)",
+   "place": "",
+   "hosts": "고려대 졸업생 1,591명(74학번 이후 졸업생 공동 연서명)",
+   "summary": "대법원장 탄핵 추진 규탄 및 탄핵 철회 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-23T14:54+09:00",
+   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237879",
+   "sources": [
+    {
+     "title": "74학번부터 뭉친 고대 졸업생들…1,591명 '대법원장 탄핵 규탄'",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237879",
+     "press": "mbn.mk.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "집회",
+   "date": "2026-12-23",
+   "scope": "전국",
+   "title": "대법원장 탄핵소추 규탄 대학생 총궐기",
+   "datetime": "2026.12.23(수) 오후 5시~11시",
+   "place": "서울 서대문구 신촌 → 서강대교 → 여의도 국회 앞",
+   "hosts": "민주헌정질서 수호를 위한 전국 대학 총학생회 공동행동",
+   "summary": "국회의 조희대 대법원장 탄핵소추 강행 철회 및 사법 독립 침해 중단 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "집회"
+   ],
+   "published": "2026-12-23T10:40+09:00",
+   "url": "http://www.breaknews.com/1263084",
+   "sources": [
+    {
+     "title": "대학생들 '대법원장 탄핵 규탄' 총궐기…신촌서 국회 까지 행진",
+     "url": "http://www.breaknews.com/1263084",
+     "press": "breaknews.com"
+    },
+    {
+     "title": "대학생 들, 밤샘총회 넘어 국회로…‘대법원장 탄핵 규탄’ 총궐기 열린...",
+     "url": "https://www.kukinews.com/article/view/kuk202612230069?mtm_campaign=naver",
+     "press": "kukinews.com"
+    },
+    {
+     "title": "대학가에 손 내민 김민석, 조희대 탄핵엔 \"사법정의 회복 위한 것\"",
+     "url": "https://www.hankookilbo.com/news/article/A2026122309480001473?did=NA",
+     "press": "hankookilbo.com"
+    },
+    {
+     "title": "' 조희대 탄핵 반대' 대학가 총궐기 거리로…시민사회 확장 시험대",
+     "url": "https://www.news1.kr/society/incident-accident/6396297",
+     "press": "news1.kr"
+    },
+    {
+     "title": "\"탄핵소추 규탄\" 국회앞 에 모이는 대학생들··· 정국 분수령 될까",
+     "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308447",
+     "press": "greenpostkorea.co.kr"
+    },
+    {
+     "title": "오늘 오후 5시 ' 대학생 총궐기'...일반 시민도 참여 가능",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612231128361466",
+     "press": "ytn.co.kr"
+    },
+    {
+     "title": "'曺탄핵소추 규탄' 대학생 집회·행진에 일반시민 참여 가능",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390130.html",
+     "press": "news.tvchosun.com"
+    },
+    {
+     "title": "신촌서 여의도까지 '曺 탄핵소추 규탄' 함성…24개 대학 총궐기",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398524",
+     "press": "sisajournal.com"
+    },
+    {
+     "title": "12·23 대학생 총궐기… ‘민주헌정’ 외치다",
+     "url": "https://www.munhwa.com/article/11640776?ref=naver",
+     "press": "munhwa.com"
+    },
+    {
+     "title": "‘조 탄핵 반대’ 대학생 5천 명 여의도 집결 경찰 기동대 9개 부대 배치",
+     "url": "https://vop.co.kr/A00001698247.html",
+     "press": "vop.co.kr"
+    },
+    {
+     "title": "오늘(23일) '전국 대학 총학생회 행진'에 일반시민 참여 허용…이동 경...",
+     "url": "https://www.wikitree.co.kr/articles/1185700",
+     "press": "wikitree.co.kr"
+    },
+    {
+     "title": "과잠 대학생·넥타이 시민… “삼권분립 수호” 국회까지 행진",
+     "url": "https://www.munhwa.com/article/11640821?ref=naver",
+     "press": "munhwa.com"
+    },
+    {
+     "title": "대학생 5000명, 조희대 탄핵 소추 규탄 행진…경찰 안전대책 마련",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790823",
+     "press": "gukjenews.com"
+    },
+    {
+     "title": "‘임을 위한 행진곡’ 부른 서울대생…밤새 이어진 대학가 규탄 물결 오...",
+     "url": "https://biz.heraldcorp.com/article/10978185?ref=naver",
+     "press": "biz.heraldcorp.com"
+    },
+    {
+     "title": "전국 대학생 5000명, 신촌서 총궐기 대회…경찰 \"기동대 9개 부대 현장 ...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390143.html",
+     "press": "news.tvchosun.com"
+    },
+    {
+     "title": "'총궐기' 위해 하나둘 신촌으로...시민도 동참 가능",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612231332411836",
+     "press": "ytn.co.kr"
+    },
+    {
+     "title": "조희대 탄핵 소추에 대학생들 총궐기…5000명 거리로 나선다",
+     "url": "https://www.ajunews.com/view/20261223135818382",
+     "press": "ajunews.com"
+    },
+    {
+     "title": "동대문구 3개 대학 '연합행진' 계획 변경…'학생총회 지연' 여파",
+     "url": "http://www.inews24.com/view/9991391",
+     "press": "inews24.com"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-23.hwpx"
+ }
+}
