@@ -1,0 +1,559 @@
+{
+ "kind": "daily",
+ "date": "2026-12-24",
+ "period_start": "2026-12-24",
+ "period_end": "2026-12-24",
+ "period_label": "2026.12.24(목)",
+ "generated_at": "2026-12-24T16:48+09:00",
+ "count": 11,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "조희대 대법원장 수사 촉구",
+   "datetime": "2026.12.24(목) 오후",
+   "place": "서울 용산구 대법원장 공관 앞",
+   "hosts": "촛불행동",
+   "summary": "조희대 대법원장에 대한 수사 및 '조희대 체포단' 발족을 촉구",
+   "org": "촛불행동",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "집회"
+   ],
+   "published": "2026-12-24T14:22+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261224077900013?input=1196m",
+   "sources": [
+    {
+     "title": "조희대 대법원장 수사 촉구",
+     "url": "https://www.yna.co.kr/view/PYH20261224077900013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 대법원장 수사 촉구",
+     "url": "https://www.yna.co.kr/view/PYH20261224078000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 대법원장 수사 촉구",
+     "url": "https://www.yna.co.kr/view/PYH20261224078300013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 대법원장 수사 촉구",
+     "url": "https://www.yna.co.kr/view/PYH20261224078100013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "조희대 대법원장 수사 촉구",
+     "url": "https://www.yna.co.kr/view/PYH20261224078200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "진보단체 \"曺 대법원장 탄핵으로 사법부 내란방조 책임 물어야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224085600004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "진보단체들 \"조희대 탄핵으로 사법부 내란방조 책임 물어야\"",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=792279",
+     "press": "slist.kr"
+    },
+    {
+     "title": "헌재 앞 사법개혁·대법원장 탄핵 촉구 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261224072100013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "헌재 앞 사법개혁·대법원장 탄핵 촉구 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261224072000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "헌재 앞 사법개혁·대법원장 탄핵 촉구 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261224073000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "헌재 앞 사법개혁·대법원장 탄핵 촉구 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261224073400013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "민주화운동 희생자 유가족, 조희대 탄핵 촉구 \"헌법적 책임 물어야\"",
+     "url": "https://www.news1.kr/society/incident-accident/6397857",
+     "press": "news1.kr"
+    },
+    {
+     "title": "민주화운동 희생자 유족, 헌재에 '曺 탄핵' 촉구…\"헌법적 무게 직시하...",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398757",
+     "press": "sisajournal.com"
+    },
+    {
+     "title": "대구서 대법원장 탄핵 촉구 집회",
+     "url": "https://www.yna.co.kr/view/PYH20261224154500053?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "대구서 대법원장 탄핵 촉구 집회",
+     "url": "https://www.yna.co.kr/view/PYH20261224154700053?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "대구서 대법원장 탄핵 촉구 집회",
+     "url": "https://www.yna.co.kr/view/PYH20261224154600053?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "대구서 대법원장 탄핵 촉구 집회",
+     "url": "https://www.yna.co.kr/view/PYH20261224154800053?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "기자회견 하는 대한예수교연합총회",
+     "url": "https://www.news1.kr/photos/8280095",
+     "press": "news1.kr"
+    },
+    {
+     "title": "시국 기자회견 하는 대한예수교연합총회",
+     "url": "https://www.news1.kr/photos/8280094",
+     "press": "news1.kr"
+    },
+    {
+     "title": "시국 기자회견 연 대한예수교연합총회",
+     "url": "https://www.news1.kr/photos/8280097",
+     "press": "news1.kr"
+    },
+    {
+     "title": "대한예수교연합총회, 사법부 독립과 헌정질서 수호를 위한 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261224121900013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "대한예수교연합총회, 사법부 독립과 헌정질서 수호를 위한 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261224122000013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "대한예수교연합총회, 사법부 독립과 헌정질서 수호를 위한 시국선언",
+     "url": "https://www.yna.co.kr/view/PYH20261224122200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "대한예수교연합총회 “대법원장 탄핵 소추 철회해야”…사법부 독립 수...",
+     "url": "https://www.christiantoday.co.kr/news/379551",
+     "press": "christiantoday.co.kr"
+    },
+    {
+     "title": "대학생 8500명 행진·법관 사표 잇따르는데… 촛불행동 , ‘조희대 체포단...",
+     "url": "https://www.donga.com/news/Society/article/all/20261224/135261596/1",
+     "press": "donga.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "대법원장 탄핵소추 관련 대학생 집단행동 및 정치권 대응 비판",
+   "datetime": "2026.12.24(목)",
+   "place": "확인 필요",
+   "hosts": "전국 대학 총학생회 공동행동",
+   "summary": "대학생들의 집단행동이 보수화가 아닌 절차와 원칙을 지키려는 행동임을 강조하며, 정치권의 대응과 발언에 대한 반감 표출",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-24T05:02+09:00",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/24/20261224002002?wlog_tag3=naver",
+   "sources": [
+    {
+     "title": "“진영 아닌 원칙의 문제” “단일대오는 민주주의 아니다”",
+     "url": "https://www.seoul.co.kr/news/society/2026/12/24/20261224002002?wlog_tag3=naver",
+     "press": "seoul.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "협동조합 중앙회 본사 지방 이전 철회 촉구",
+   "datetime": "2026.12.24(목) 오전",
+   "place": "서울 종로구 청와대 사랑채 분수대 앞",
+   "hosts": "전국금융산업노동조합",
+   "summary": "정부의 농협·수협·산림조합·새마을금고 등 4개 협동조합 중앙회 본사 지방 이전 강행에 대해 민간 조직 자율성 침해를 이유로 즉각적인 철회 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "청와대",
+    "기자회견",
+    "집회"
+   ],
+   "published": "2026-12-24T12:38+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261224081100002?input=1195m",
+   "sources": [
+    {
+     "title": "지방이전 상호금융, 반대 투쟁 \"민간조합 자율성 침해\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224081100002?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "지방이전 상호금융, 반대 투쟁 \"민간조합 자율성 침해\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908446&plink=ORI&cooper=NAVER",
+     "press": "news.sbs.co.kr"
+    },
+    {
+     "title": "지방이전 상호금융, 반대 투쟁 \"민간조합 자율성 침해\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261224081151002?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "[현장] \"정치적 셈법에 의한 지역 나눠먹기\"…금융노조, 지방 이전 강행...",
+     "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369476",
+     "press": "sisafocus.co.kr"
+    },
+    {
+     "title": "\"정치적 셈법, 지역 나눠먹기\"…4개 중앙회 노조, 지방이전 반발",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490173.html",
+     "press": "news.tvchosun.com"
+    },
+    {
+     "title": "\"130명 옮기는데 수백억원\"…금융노조, 지방 이전 실익에 의문 제기",
+     "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945858",
+     "press": "sports.hankooki.com"
+    },
+    {
+     "title": "금융노조 \"4개 중앙회 공공기관 아니다\"…지방 이전 백지화 촉구",
+     "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270058",
+     "press": "whitepaper.co.kr"
+    },
+    {
+     "title": "금융노조 \"금융권 지방이전 철회해야...백지화까지 총력투쟁\"",
+     "url": "https://www.ytn.co.kr/_ln/0102_202612241350277585",
+     "press": "ytn.co.kr"
+    },
+    {
+     "title": "금융노조, '상호금융 이전 백지화' 촉구…\"나눠먹기식 졸속 행정\"",
+     "url": "https://www.asiatime.co.kr/article/20261224500165",
+     "press": "asiatime.co.kr"
+    },
+    {
+     "title": "상호금융 중앙회 지방 이전 놓고 노조 반발…\"일방적 추진 중단해야\"",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=221287",
+     "press": "srtimes.kr"
+    },
+    {
+     "title": "금융노조, 협동조합 지방이전 계획안 반발…\"10만 조합원 총력투쟁\" [현...",
+     "url": "https://www.ngetnews.com/news/articleView.html?idxno=557417",
+     "press": "ngetnews.com"
+    },
+    {
+     "title": "[현장] \"약속을 헌신짝처럼 저버렸다\" 금융노조, 협동조합 지방 이전에...",
+     "url": "https://www.huffingtonpost.kr/article/263242",
+     "press": "huffingtonpost.kr"
+    },
+    {
+     "title": "금융노조 \"상호금융 주인은 조합원⋯정치 셈법 따른 지역 나눠 먹기\"",
+     "url": "http://www.inews24.com/view/9991915",
+     "press": "inews24.com"
+    },
+    {
+     "title": "\"농협의 주인은 농업인\"·\"수협의 자율성을 침해하지 마라\"…지방이전 ...",
+     "url": "http://www.dailypop.kr/news/articleView.html?idxno=106276",
+     "press": "dailypop.kr"
+    }
+   ]
+  },
+  {
+   "type": "토론회",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 찬반 대학생 토론회",
+   "datetime": "2026.12.24(목)",
+   "place": "서울 여의도 국회 의원회관",
+   "hosts": "내란청산과 사법개혁을 요구하는 전국 대학생 모임",
+   "summary": "조희대 대법원장 탄핵소추에 찬성하는 대학생들이 국회에서 토론회를 열어 대학가의 숙의 부족 주장 반박 및 조 대법원장 파면 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "토론회"
+   ],
+   "published": "2026-12-24T13:07+09:00",
+   "url": "https://www.khan.co.kr/article/202612241307001",
+   "sources": [
+    {
+     "title": "“국회 숙의 부족하다는 대학가, 학내 숙의는 충분했나”···조희대 탄...",
+     "url": "https://www.khan.co.kr/article/202612241307001",
+     "press": "khan.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "전광훈 알뜰폰 퍼스트모바일 제재 관련 방미통위 처분 비판",
+   "datetime": "2026.12.24(목)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "방미통위의 퍼스트모바일 과징금·시정명령 처분이 면죄부라며 사업자 등록취소와 형사고발 처분 및 부당이득 환수 제도 개선 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "집회",
+    "논평",
+    "기자회견",
+    "성명"
+   ],
+   "published": "2026-12-24T13:56+09:00",
+   "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319787",
+   "sources": [
+    {
+     "title": "[논평] 알뜰폰 정책 취지 악용한 ‘전광훈 알뜰폰’ 시정명령 조치, 이통사 책임 강화와 부당이득 환수 위한 제도개선 나서야",
+     "url": "https://peoplepower21.org/stablelife/%ED%86%B5%EC%8B%A0/2058393",
+     "press": "참여연대 홈페이지"
+    },
+    {
+     "title": "[논평]'전광훈 알뜰폰' 폭리 사실로 드러나…처벌 미흡, 제도개선을",
+     "url": "http://www.nongaek.com/news/articleView.html?idxno=98010",
+     "press": "nongaek.com"
+    },
+    {
+     "title": "참여연대 \"방미통위, '전광훈 알뜰폰'에 면죄부\"…무슨 얘기?",
+     "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319787",
+     "press": "mediaus.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "공공기관 지방 이전 강원 원주 집중 재검토",
+   "datetime": "2026.12.24(목)",
+   "place": "",
+   "hosts": "경실련 춘천",
+   "summary": "제2차 공공기관 지방 이전에서 강원 배정 18개 기관 전부를 원주에 배치한 데 대해 춘천·영동·접경지역 배제와 지역 간 양극화 심화를 비판하며 재검토 및 비혁신도시 별도 지원책·강원도 균형성장 로드맵 촉구",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-24T14:45+09:00",
+   "url": "https://www.nocutnews.co.kr/news/6626880?utm_source=naver&utm_medium=article&utm_campaign=20261224144415",
+   "sources": [
+    {
+     "title": "춘천 경실련 \"공공기관 18곳 원주 집중은 지역 홀대…재검토해야\"",
+     "url": "https://www.nocutnews.co.kr/news/6626880?utm_source=naver&utm_medium=article&utm_campaign=20261224144415",
+     "press": "nocutnews.co.kr"
+    },
+    {
+     "title": "경실련 \"공공기관 이전, 부지 민간매각 말고 공공주택 등에 활용해야\"",
+     "url": "http://www.breaknews.com/1263844",
+     "press": "breaknews.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "대법원장 탄핵 규탄 대학 총학생회 공동 시국선언",
+   "datetime": "2026.12.24(목)",
+   "place": "",
+   "hosts": "전국 32개 대학 총학생회",
+   "summary": "대법원장 탄핵 추진에 대한 규탄 및 사법부 독립 수호 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-24T11:00+09:00",
+   "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238062",
+   "sources": [
+    {
+     "title": "\"민주주의는 그런 것이 아닙니다\"…전국 32개 大 총학 '대법원장 탄핵 ...",
+     "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238062",
+     "press": "mbn.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "임성근 전 해병대 1사단장 국회 위증 혐의 파기환송심 엄정 처벌",
+   "datetime": "2026.12.24(목)",
+   "place": "",
+   "hosts": "해병대를 사랑하는 사람들",
+   "summary": "대법원의 무죄 취지 파기환송에 반발하여 파기환송심 재판부의 엄중한 처벌 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-24T14:12+09:00",
+   "url": "https://imnews.imbc.com/news/2026/society/article/10002951_36918.html",
+   "sources": [
+    {
+     "title": "해병대 예비역들, 임성근 전 사단장 국회 위증 혐의 엄정 처벌 촉구",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002951_36918.html",
+     "press": "imnews.imbc.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 재론 촉구",
+   "datetime": "2026.12.24(목)",
+   "place": "",
+   "hosts": "한국 정치학자 112명 (최장집 등)",
+   "summary": "조희대 대법원장 탄핵소추 사태로 인한 민주주의·권력 분립 훼손 우려 및 국회의 탄핵소추 재론 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "집회"
+   ],
+   "published": "2026-12-24T14:13+09:00",
+   "url": "https://www.chosun.com/national/national_general/2026/12/24/XNFVNDKD5BDWRNJG2L4YR2PXJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "sources": [
+    {
+     "title": "최장집 등 정치학자 112명 공동선언... “국회, 曺 탄핵 소추 재론하라”",
+     "url": "https://www.chosun.com/national/national_general/2026/12/24/XNFVNDKD5BDWRNJG2L4YR2PXJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "press": "chosun.com"
+    },
+    {
+     "title": "정치학자 112명 공동선언…\" 탄핵 은 최후 수단, 국회 재론해야\"",
+     "url": "https://www.kyosu.net/news/articleView.html?idxno=214171",
+     "press": "kyosu.net"
+    },
+    {
+     "title": "최장집 교수 등 정치학자 112명 “曺 탄핵, 재론하라”",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04093446645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "press": "edaily.co.kr"
+    },
+    {
+     "title": "'진보 원로' 최장집 등 정치학자 112명 \"국회, 조희대 탄핵 재론하라\"",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61047",
+     "press": "weekly.chosun.com"
+    },
+    {
+     "title": "\"법의 지배가 다수의 지배로\"…최장집 등 정치학자 112명 '대법원장 탄핵 ...",
+     "url": "https://news.jtbc.co.kr/article/NB12334694?influxDiv=NAVER",
+     "press": "news.jtbc.co.kr"
+    },
+    {
+     "title": "최장집 등 정치학자 112인 \"대법원장 탄핵 깊이 우려\"",
+     "url": "https://www.viewsnnews.com/article?q=240599",
+     "press": "viewsnnews.com"
+    },
+    {
+     "title": "“다수 의석이 헌법 대신하지 않아야” 정치학자 112명 ‘ 탄핵 우려’ ...",
+     "url": "https://www.kmib.co.kr/article/20261224501134",
+     "press": "kmib.co.kr"
+    },
+    {
+     "title": "정치학자 112명, 조희대 대법원장 탄핵 우려 공동선언…최장집 교수도 ...",
+     "url": "https://www.imaeil.com/page/view/2026122416072470896",
+     "press": "imaeil.com"
+    },
+    {
+     "title": "인천대·인하대, 대법원장 탄핵 반대 움직임",
+     "url": "https://news.skbroadband.com/news/articleView.html?idxno=246895",
+     "press": "news.skbroadband.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "대법원장 탄핵 사태 관련 정치권 책임 있는 응답 촉구",
+   "datetime": "2026.12.24(목)",
+   "place": "",
+   "hosts": "한국대학총학생회공동포럼",
+   "summary": "대법원장 탄핵 사태와 관련해 정치권의 책임 있는 응답 촉구 및 정치권과의 접촉 의사 표명",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "집회"
+   ],
+   "published": "2026-12-24T15:57+09:00",
+   "url": "https://www.chosun.com/national/national_general/2026/12/24/RIUSYSHGHRCPXJK3JVFYU3OP5E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "sources": [
+    {
+     "title": "‘曺 탄핵 규탄’ 대학 생 연합 단체 “정치권 만날 것… 책임 있게 응답...",
+     "url": "https://www.chosun.com/national/national_general/2026/12/24/RIUSYSHGHRCPXJK3JVFYU3OP5E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "press": "chosun.com"
+    },
+    {
+     "title": "'曺탄핵규탄' 총학생회 공동행동 \"정치권 책임있는 응답 들을때\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224134400004?input=1195m",
+     "press": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-24",
+   "scope": "전국",
+   "title": "교권침해 피해 교사 보호절차 미이용과 보복 신고 우려 실태",
+   "datetime": "2026.12.24(목)",
+   "place": "",
+   "hosts": "교사노동조합연맹",
+   "summary": "교권침해 피해 교사 81.2%가 보호 절차를 이용하지 않은 실태를 지적하며, 무고성 아동학대 관련 법 개정 등 실질적 법·제도 개선 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-24T16:44+09:00",
+   "url": "https://www.newspim.com/news/view/20261224000827",
+   "sources": [
+    {
+     "title": "교권침해 피해 교사 81% 보호절차 안 밟아…'보복 신고' 우려",
+     "url": "https://www.newspim.com/news/view/20261224000827",
+     "press": "newspim.com"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-24.hwpx"
+ }
+}
