@@ -1,0 +1,463 @@
+{
+ "kind": "daily",
+ "date": "2026-12-28",
+ "period_start": "2026-12-28",
+ "period_end": "2026-12-28",
+ "period_label": "2026.12.28(월)",
+ "generated_at": "2026-12-28T16:00+09:00",
+ "count": 13,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "금융공공기관 자회사 통합 철회 촉구",
+   "datetime": "2026.12.28(월) 오전",
+   "place": "정부서울청사 앞",
+   "hosts": "민주노총 금융공공기관 자회사 통합 저지 공동대책위원회",
+   "summary": "금융공공기관 자회사 통합 방침에 대한 금융위원회 규탄 및 통합 철회 촉구",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-28T12:37+09:00",
+   "url": "https://www.yna.co.kr/view/PYH20261228084200013?input=1196m",
+   "sources": [
+    {
+     "title": "금융위 규탄 및 통합 철회 촉구 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261228084200013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "금융위 규탄 및 통합 철회 촉구 기자회견",
+     "url": "https://www.yna.co.kr/view/PYH20261228084300013?input=1196m",
+     "press": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 규탄",
+   "datetime": "2026.12.28(월)",
+   "place": "서울 여의도 국회 소통관",
+   "hosts": "공교육을 사랑하는 학부모연대",
+   "summary": "조희대 대법원장 탄핵소추 규탄",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-28T10:40+09:00",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3461116",
+   "sources": [
+    {
+     "title": "[포토] 조희대 대법원장 탄핵소추 규탄 기자회견 하는 학부모연대",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3461116",
+     "press": "newscj.com"
+    },
+    {
+     "title": "[포토] 학부모연대, 조희대 대법원장 탄핵소추 규탄 기자회견",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3461120",
+     "press": "newscj.com"
+    },
+    {
+     "title": "[포토] 학부모연대 \"조희대 대법원장 탄핵은 사법부 장악 시도\"",
+     "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369550",
+     "press": "sisafocus.co.kr"
+    },
+    {
+     "title": "거리나선 학생들, 학부모들도 국회로⋯\"李 '침묵' 안돼\"",
+     "url": "http://www.inews24.com/view/9992482",
+     "press": "inews24.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "K-국민배당 지역화폐 조기지급 제안",
+   "datetime": "2026.12.28(월) 오전",
+   "place": "서울 여의도 국회 소통관",
+   "hosts": "소상공인 단체",
+   "summary": "반도체 호황의 성과를 국민에게 배당하는 K-국민배당의 지역화폐 조기지급 제안",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-28T12:02+09:00",
+   "url": "https://vop.co.kr/A00001698337.html",
+   "sources": [
+    {
+     "title": "K-국민배당 지역화폐 조기지급 제안 회견 하는 송재봉·소상공인",
+     "url": "https://vop.co.kr/A00001698337.html",
+     "press": "vop.co.kr"
+    },
+    {
+     "title": "與·소상공인단체 \"반도체 초과세수로 K-국민배당 지역화폐 조기 지급\"",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010984",
+     "press": "asiatoday.co.kr"
+    },
+    {
+     "title": "반도체 호황 국민과 공유 지역화폐 조기지급 촉구",
+     "url": "https://vop.co.kr/A00001698338.html",
+     "press": "vop.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-28",
+   "scope": "서울 노원구 지역의 아파트 미화노동자 휴게실 문제를 다루므로 지역",
+   "title": "아파트 미화노동자 지하휴게실 문제 해결 촉구",
+   "datetime": "2026.12.28(월)",
+   "place": "서울 여의도 국회 소통관",
+   "hosts": "노원구위원회",
+   "summary": "예산 없이 지하휴게실 지상화를 생색내는 서울시·노원구와 이를 방치한 거대양당 규탄, 안전한 휴게실 마련 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-28T14:14+09:00",
+   "url": "https://vop.co.kr/A00001698346.html",
+   "sources": [
+    {
+     "title": "김종훈 대표, “예산도 없이 지하휴게실 지상화 생색” 서울시·노원구...",
+     "url": "https://vop.co.kr/A00001698346.html",
+     "press": "vop.co.kr"
+    },
+    {
+     "title": "진보당 “휴게실 지상화 예산 삭감·발언 봉쇄” 노원구의회·서울시 비...",
+     "url": "https://vop.co.kr/A00001698344.html",
+     "press": "vop.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "농협 예치금 추가이자 과세 추진 철회",
+   "datetime": "2026.12.28(월) 오후 1시 20분",
+   "place": "국회 소통관",
+   "hosts": "정명회(正名會), 신장식 조국혁신당 의원",
+   "summary": "국세청의 농협중앙회 예치금 추가이자 과세 추진 철회 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-28T14:26+09:00",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318643",
+   "sources": [
+    {
+     "title": "순이익 38% 줄어든 농·축협…추가이자 과세까지 덮치나",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318643",
+     "press": "straightnews.co.kr"
+    },
+    {
+     "title": "신장식·농협조합장들 \"50년 '이자'를 이제 와서 '배당'이라니…과세 철...",
+     "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326798",
+     "press": "jeonmae.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "토론회",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵 추진 관련 대학생 긴급 토론회",
+   "datetime": "2026.12.28(월)",
+   "place": "국회 의원회관",
+   "hosts": "남인순 국회부의장, 정치싱크탱크 밸리드",
+   "summary": "조희대 대법원장 탄핵 추진을 두고 여당의 '선 탄핵, 후 설득' 태도를 비판하며 대학가 청년 인식 교정 전에 집권 여당의 자기 교정 필요성 지적",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "집회"
+   ],
+   "published": "2026-12-28T14:13+09:00",
+   "url": "https://www.newsis.com/view/NISX20261228_0003925936",
+   "sources": [
+    {
+     "title": "대학생들 ' 조희대 탄핵 추진' 與에 쓴소리…\"청년 인식 교정 전에 자기...",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925936",
+     "press": "newsis.com"
+    },
+    {
+     "title": "대학생들 ‘ 조희대 탄핵 추진’ 與에 “청년 교정 전 자기 교정부터”",
+     "url": "https://www.joongang.co.kr/article/25491320",
+     "press": "joongang.co.kr"
+    },
+    {
+     "title": "국회 로 들어온 대학생들, 민주당에 탄핵소추의 정당성과 정치적 책임 물...",
+     "url": "https://www.ppss.kr/news/articleView.html?idxno=328866",
+     "press": "ppss.kr"
+    },
+    {
+     "title": "대학 생들, 여당에 ' 조희대 탄핵 숙의 부족' 직언…'권한이 정당성 아니...",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890756",
+     "press": "gokorea.kr"
+    },
+    {
+     "title": "국회 찾은 대학생들 \"선 탄핵 후설득 안 돼…민주당 판단 돌아봐야\"",
+     "url": "https://www.news1.kr/politics/assembly/6400324",
+     "press": "news1.kr"
+    },
+    {
+     "title": "국회 찾은 대학 생들 \"曺 탄핵 숙의 부족…선 탄핵 ·후설득 안돼\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261228081651001?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "인천대 28일 학생총회서 '대법원장 탄핵 소추·유담 임용 논란' 다룬다",
+     "url": "https://www.hankookilbo.com/news/article/A2026122810300003064?did=NA",
+     "press": "hankookilbo.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "인천 공공기관 6곳 이전·통폐합 철회 및 인천 존치 촉구",
+   "datetime": "2026.12.28(월)",
+   "place": "",
+   "hosts": "인천경제정의실천시민연합, 송도·검단·청라·영종 주민단체",
+   "summary": "인천 공공기관 이전·통폐합 결정의 절차적 정당성 검증과 재외동포청·항공안전기술원 등 인천 존치 촉구, 박찬대 인천시장과 지역 정치권의 사과 및 대응 요구",
+   "org": "경실련",
+   "source": "naver",
+   "keywords": [
+    "성명",
+    "논평"
+   ],
+   "published": "2026-12-28T09:58+09:00",
+   "url": "https://www.siminsori.com/news/articleView.html?idxno=402982",
+   "sources": [
+    {
+     "title": "인천 공공기관 6곳 이전·통폐합에 시민 사회 반발…범 시민 운동본부 출범...",
+     "url": "https://www.siminsori.com/news/articleView.html?idxno=402982",
+     "press": "siminsori.com"
+    },
+    {
+     "title": "\"인천 공공기관 9곳 중 5곳 이전·통폐합인데 박 시장이 선방했다고?\"",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=247238",
+     "press": "ngonews.kr"
+    },
+    {
+     "title": "경실련 \"2차 공공기관 이전 설계·절차 보완해야\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088815",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "2015 한일합의 완전 폐기 및 일본 정부 책임이행 요구",
+   "datetime": "2026.12.28(월)",
+   "place": "",
+   "hosts": "정의기억연대",
+   "summary": "이재명 정부의 2015 한일합의 완전 폐기 및 일본 정부에 공식 사죄와 법적 배상 요구",
+   "org": "정의기억연대",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-28T16:00+09:00",
+   "url": "https://womenandwar.net/article/?idx=177427356&bmode=view",
+   "sources": [
+    {
+     "title": "[성명] 이재명 정부는 굴욕적 ‘2015한일합의’ 완전 폐기하고 일본 정부에 책임이행을 요구하라! [성명] 이재명 정부는 굴욕적 ‘2015한일합의’ 완전 폐기하고 일본 정부에 책임이행을 요구하라!",
+     "url": "https://womenandwar.net/article/?idx=177427356&bmode=view",
+     "press": "정의기억연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "청소년 집회 참여에 대한 학교 징계 금지 요구",
+   "datetime": "2026.12.28(월)",
+   "place": "",
+   "hosts": "전국학부모단체연합",
+   "summary": "청소년의 집회 참여를 이유로 한 학교 징계·불이익 금지 지도 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회"
+   ],
+   "published": "2026-12-28T11:12+09:00",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247246",
+   "sources": [
+    {
+     "title": "보수 학부모단체 \"청소년 집회 참여, 징계 대상 아니다\"…교육당국에 불...",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=247246",
+     "press": "ngonews.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "정부·여당의 헌정질서 유린과 의료파괴 행위 규탄",
+   "datetime": "2026.12.28(월)",
+   "place": "",
+   "hosts": "대한병원의사협의회",
+   "summary": "대법원장 탄핵소추 철회와 사과 요구, 삼권분립 훼손 및 의료계 권리 침해 규탄, 대한의사협회 궐기대회 의제 헌정질서 수호로 변경 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-28T12:28+09:00",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045878",
+   "sources": [
+    {
+     "title": "의료 악법 저지에서 헌정질서 수호로…병의협 \"투쟁 의제 확대해야\"",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045878",
+     "press": "docdocdoc.co.kr"
+    },
+    {
+     "title": "의료계도 시국선언 …병의협 “총궐기대회서 헌정질서 유린 규탄해야”",
+     "url": "https://www.medigatenews.com/news/1407900202",
+     "press": "medigatenews.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 철회 요구 관련 김민석 민주당 대표 징계 언급 비판",
+   "datetime": "2026.12.28(월)",
+   "place": "",
+   "hosts": "한국NGO연합, 자유와연대, 언론테러공동대책위원회, 자유시민사회단체연석회의",
+   "summary": "이언주·곽상언 의원의 조희대 대법원장 탄핵소추 철회 요구에 대한 김민석 대표의 징계 가능성 언급 비판 및 철회 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명",
+    "기자회견"
+   ],
+   "published": "2026-12-28T14:20+09:00",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=333394",
+   "sources": [
+    {
+     "title": "한국NGO연합 \"김민석, 국회의원 소신 징계 운운…학생들에게 부끄럽지 ...",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=333394",
+     "press": "thepublic.kr"
+    },
+    {
+     "title": "한국NGO연합 \"곽상언·이언주 징계 언급한 김민석, 중·고등학생들에게...",
+     "url": "https://www.pennmike.com/news/articleView.html?idxno=135432",
+     "press": "pennmike.com"
+    },
+    {
+     "title": "문경서 조희대 대법원장 탄핵 반대 목소리 잇따라",
+     "url": "https://www.kbmaeil.com/article/20261228500405",
+     "press": "kbmaeil.com"
+    },
+    {
+     "title": "정교모, ‘ 조희대 대법원장 파면 촉구’ 성명 반박 보고서 …“정치적 ...",
+     "url": "https://www.munhwa.com/article/11641717?ref=naver",
+     "press": "munhwa.com"
+    },
+    {
+     "title": "부산 대학 가도 ' 조희대 탄핵 규탄' 본격화…부산대·동아대 가세",
+     "url": "https://www.nocutnews.co.kr/news/6627993?utm_source=naver&utm_medium=article&utm_campaign=20261228154304",
+     "press": "nocutnews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "2·28 민주정신 계승, 대학생 헌법 수호 시국선언",
+   "datetime": "2026.12.28(월)",
+   "place": "",
+   "hosts": "대구·경북 대학생",
+   "summary": "조희대 대법원장 탄핵소추 논란 속 사법부 독립과 헌법 수호 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "집회",
+    "기자회견"
+   ],
+   "published": "2026-12-28T15:58+09:00",
+   "url": "https://www.ksmnews.co.kr/news/view.php?idx=635095",
+   "sources": [
+    {
+     "title": "2·28 민주정신, 66년 만에 TK 대학가서 전국으로 '헌법 수호' 물결",
+     "url": "https://www.ksmnews.co.kr/news/view.php?idx=635095",
+     "press": "ksmnews.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "집회",
+   "date": "2026-12-28",
+   "scope": "전국",
+   "title": "국회의 조희대 대법원장 탄핵 규탄 학생 총회",
+   "datetime": "2026.12.28(월) 오전 11시 이후 (시작 시각 본문 미확인)",
+   "place": "세종대학교 운동장",
+   "hosts": "세종대학교 학생",
+   "summary": "국회의 조희대 대법원장 탄핵 추진 규탄",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-28T11:26+09:00",
+   "url": "https://www.ytn.co.kr/_ln/0103_202612281126591738",
+   "sources": [
+    {
+     "title": "세종대 오늘 ' 탄핵 규탄' 총회...연말까지 80여 곳 예고",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612281126591738",
+     "press": "ytn.co.kr"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-28.hwpx"
+ }
+}
