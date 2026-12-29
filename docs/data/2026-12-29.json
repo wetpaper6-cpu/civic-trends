@@ -1,0 +1,578 @@
+{
+ "kind": "daily",
+ "date": "2026-12-29",
+ "period_start": "2026-12-29",
+ "period_end": "2026-12-29",
+ "period_label": "2026.12.29(화)",
+ "generated_at": "2026-12-29T14:54+09:00",
+ "count": 12,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵심판 관련 촛불행동 기자회견 (대법원장 파면 촉구)",
+   "datetime": "2026.12.29(화) 오후",
+   "place": "서울 종로구 헌법재판소 앞",
+   "hosts": "촛불행동",
+   "summary": "조희대 대법원장의 조속한 파면 촉구",
+   "org": "촛불행동",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-29T13:15+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261229096700004?input=1195m",
+   "sources": [
+    {
+     "title": "대법원장 탄핵심판 첫 변론준비기일…찬반 맞불 기자회견",
+     "url": "https://www.yna.co.kr/view/AKR20261229096700004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "대법원장 탄핵심판 첫 변론준비기일…파면 촉구 기자회견 열려",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914586&plink=ORI&cooper=NAVER",
+     "press": "news.sbs.co.kr"
+    },
+    {
+     "title": "조희대 탄핵심판 첫 변론준비기일…헌재·국회 앞 찬반 기자회견",
+     "url": "https://www.news1.kr/society/incident-accident/6401632",
+     "press": "news1.kr"
+    },
+    {
+     "title": "조희대 파면 촉구 팻말 든 시민단체 회원들",
+     "url": "https://www.news1.kr/photos/8285765",
+     "press": "news1.kr"
+    },
+    {
+     "title": "헌재 앞 조희대 파면 촉구하는 시민단체",
+     "url": "https://www.news1.kr/photos/8285766",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'조희대 파면 촉구' 구호 외치는 시민단체 회원들",
+     "url": "https://www.news1.kr/photos/8285791",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'조희대 대법원장 파면 촉구'",
+     "url": "https://www.news1.kr/photos/8285760",
+     "press": "news1.kr"
+    },
+    {
+     "title": "헌재 앞 '조희대 대법원장 파면 촉구' 목소리",
+     "url": "https://www.news1.kr/photos/8285761",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'조희대 대법원장 파면 촉구'",
+     "url": "https://www.news1.kr/photos/8285792",
+     "press": "news1.kr"
+    },
+    {
+     "title": "탄핵 촉구 구호 외치는 촛불행동",
+     "url": "https://www.newspim.com/news/view/20261229000713",
+     "press": "newspim.com"
+    },
+    {
+     "title": "조희대 탄핵 촉구 구호 외치는 촛불행동",
+     "url": "https://www.newspim.com/news/view/20261229000717",
+     "press": "newspim.com"
+    },
+    {
+     "title": "즉각 파면 구호 외치는 촛불행동",
+     "url": "https://www.newspim.com/news/view/20261229000723",
+     "press": "newspim.com"
+    },
+    {
+     "title": "조희대 즉각 파면 기자회견 나선 촛불행동",
+     "url": "https://www.newspim.com/news/view/20261229000721",
+     "press": "newspim.com"
+    },
+    {
+     "title": "헌재 앞 조희대 즉각 파면 기자회견 하는 촛불행동",
+     "url": "https://www.newspim.com/news/view/20261229000722",
+     "press": "newspim.com"
+    },
+    {
+     "title": "조희대 즉각 파면 피켓 든 촛불행동",
+     "url": "https://www.newspim.com/news/view/20261229000720",
+     "press": "newspim.com"
+    },
+    {
+     "title": "헌재 앞 조희대 파면 촉구 구호",
+     "url": "https://www.yna.co.kr/view/PYH20261229098700013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "헌재 앞 조희대 파면 촉구 구호",
+     "url": "https://www.yna.co.kr/view/PYH20261229098600013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "헌재 앞 조희대 파면 촉구 구호",
+     "url": "https://www.yna.co.kr/view/PYH20261229098800013?input=1196m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "'조희대 탄핵심판' 변론기일 앞두고 파면 촉구 기자회견",
+     "url": "https://www.news1.kr/photos/8285759",
+     "press": "news1.kr"
+    },
+    {
+     "title": "촛불행동 , '조희대 탄핵 심판' 첫 변론기일 앞두고 파면 촉구 기자회견",
+     "url": "https://www.news1.kr/photos/8285764",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'대법원장 파면 촉구' 시민단체 기자회견",
+     "url": "https://www.news1.kr/photos/8285790",
+     "press": "news1.kr"
+    },
+    {
+     "title": "언론단체들도 '대법원장 탄핵추진' 규탄 \"삼권분립 파괴 사죄하라\"",
+     "url": "https://www.pennmike.com/news/articleView.html?idxno=135541",
+     "press": "pennmike.com"
+    },
+    {
+     "title": "부산 대학교수 등 250여명, 조희대 대법원장 파면 촉구",
+     "url": "https://www.yna.co.kr/view/AKR20261229086200051?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "부산 대학교수 등 250여 명 “조희대 대법원장 파면 촉구”",
+     "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566593",
+     "press": "ichannela.com"
+    },
+    {
+     "title": "부산 대학교수 등 250여명, “조희대 대법원장 파면 촉구”",
+     "url": "https://www.khan.co.kr/article/202612291411011",
+     "press": "khan.co.kr"
+    },
+    {
+     "title": "부산 지식인 250여 명 \" 조희대 대법원장 파면해야…헌재, 조속히 결론\"",
+     "url": "https://www.nocutnews.co.kr/news/6628469?utm_source=naver&utm_medium=article&utm_campaign=20261229141916",
+     "press": "nocutnews.co.kr"
+    },
+    {
+     "title": "부산 지식인 \"조희대 파면\", 국힘 연제구의원 \"탄핵소추 규탄\"",
+     "url": "https://www.newsis.com/view/NISX20261229_0003927391",
+     "press": "newsis.com"
+    },
+    {
+     "title": "부산 전현직 교수· 시민단체 등 242명 \"대법원장 파면 촉구\"",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6401575",
+     "press": "news1.kr"
+    },
+    {
+     "title": "“사법부에 정치보복 말라”… 고교 학생회 연합회 회견",
+     "url": "https://www.munhwa.com/article/11642021?ref=naver",
+     "press": "munhwa.com"
+    },
+    {
+     "title": "대법원장 탄핵 철회 촉구한 언론 시민 5개 단체 \"분열적 집권 연장 기도...",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=333615",
+     "press": "thepublic.kr"
+    },
+    {
+     "title": "\"대법원장 탄핵은 사법부 폭거\"…언론 시민단체 , 민주당에 철회 촉구",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=333638",
+     "press": "thepublic.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "미국의 쿠바 불법침공 규탄",
+   "datetime": "2026.12.29(화) 오후 1시 50분경",
+   "place": "서울 종로구 주한미국대사관 앞",
+   "hosts": "전국민중행동, 자주통일평화연대",
+   "summary": "미국의 쿠바 불법침공 규탄 및 즉각 중단 촉구",
+   "org": "민중행동",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-29T13:50+09:00",
+   "url": "https://www.news1.kr/photos/8285834",
+   "sources": [
+    {
+     "title": "구호 외치는 전국 민중행동 , '미국의 쿠바 불법침공 규탄'",
+     "url": "https://www.news1.kr/photos/8285834",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'미국의 쿠바 불법침공 규탄' 퍼포먼스",
+     "url": "https://www.news1.kr/photos/8285835",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'미국의 쿠바 불법침공 규탄' 퍼포먼스",
+     "url": "https://www.news1.kr/photos/8285829",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'미국의 쿠바 불법침공 규탄'",
+     "url": "https://www.news1.kr/photos/8285827",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'미국의 쿠바 불법침공 규탄' 퍼포먼스",
+     "url": "https://www.news1.kr/photos/8285826",
+     "press": "news1.kr"
+    },
+    {
+     "title": "미국의 쿠바 불법침공 규탄 기자회견",
+     "url": "https://www.news1.kr/photos/8285833",
+     "press": "news1.kr"
+    },
+    {
+     "title": "'미국의 쿠바 불법침공 규탄' 퍼포먼스",
+     "url": "https://www.news1.kr/photos/8285831",
+     "press": "news1.kr"
+    },
+    {
+     "title": "족쇄 채워진 트럼프 '미국의 쿠바 불법침공 규탄'",
+     "url": "https://www.news1.kr/photos/8285830",
+     "press": "news1.kr"
+    },
+    {
+     "title": "족쇄 채워진 트럼프 '미국의 쿠바 불법침공 규탄'",
+     "url": "https://www.news1.kr/photos/8285832",
+     "press": "news1.kr"
+    },
+    {
+     "title": "[美 쿠바 공습]시민단체 잇단 규탄…쿠바 대사 \"주권 지켜낼 것\"",
+     "url": "https://www.newsis.com/view/NISX20261229_0003927700",
+     "press": "newsis.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "경주시 공무원 캄보디아 구금 사태 관련 외국인 계절근로자 제도 전면 개선 및 진상규명 촉구",
+   "datetime": "2026.12.29(화) 오후 1시",
+   "place": "서울 광화문 정부서울청사 정문 앞",
+   "hosts": "계절노동 전면개선 대책위",
+   "summary": "경주시 공무원 구금 사태의 조속한 진상규명과 외국인 계절근로자 제도의 중앙정부 중심 운영체계 전면 개편 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-29T08:22+09:00",
+   "url": "https://www.m-economynews.com/news/article.html?no=74890",
+   "sources": [
+    {
+     "title": "경주시 공무원 캄보디아 구금 사태...계절근로자 제도 개선 요구 확산",
+     "url": "https://www.m-economynews.com/news/article.html?no=74890",
+     "press": "m-economynews.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "지역별 도매가격제(LMP) 철회 및 재검토",
+   "datetime": "2026.12.29(화) 오전 11시",
+   "place": "국회 소통관",
+   "hosts": "LMP저지 공동대책위원회, 조국혁신당 서왕진 의원",
+   "summary": "내년 4월 도입 예정인 지역별 도매가격제(LMP) 철회 및 원점 재검토 요구, 산업용 전기요금 인하 비용의 발전사업자 전가 반대",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-29T11:22+09:00",
+   "url": "https://www.segye.com/newsView/20261229504909?OutUrl=naver",
+   "sources": [
+    {
+     "title": "“전력망 지연 책임, 발전사에 떠넘기지 말라”…9개 단체, 지역별 도매...",
+     "url": "https://www.segye.com/newsView/20261229504909?OutUrl=naver",
+     "press": "segye.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "미국의 쿠바 군사공격 규탄",
+   "datetime": "2026.12.29(화)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "미국 트럼프 행정부의 쿠바 군사공격 규탄 및 쿠바에 대한 군사적 공격·위협 즉각 중단과 주권 존중 요구",
+   "org": "참여연대",
+   "source": "naver",
+   "keywords": [
+    "성명",
+    "논평"
+   ],
+   "published": "2026-12-29T11:22+09:00",
+   "url": "http://www.tongilnews.com/news/articleView.html?idxno=218705",
+   "sources": [
+    {
+     "title": "시민사회, \"트럼프 미 행정부의 쿠바 공격 강력 규탄\"",
+     "url": "http://www.tongilnews.com/news/articleView.html?idxno=218705",
+     "press": "tongilnews.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "AI 비서 민원 대리전화 차단 및 공무원 보호대책 촉구",
+   "datetime": "2026.12.29(화)",
+   "place": "",
+   "hosts": "전국공무원노동조합, 대한민국공무원노동조합총연맹, 공무원노동조합연맹",
+   "summary": "AI 비서의 반복 민원 대리전화로 인한 행정 현장 피해 지적 및 자동 대리전화 차단, 즉시 통화 종료권 보장, 개인정보 보호 및 공무원 보호대책 마련 촉구",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "성명",
+    "토론회"
+   ],
+   "published": "2026-12-29T14:28+09:00",
+   "url": "https://www.newspim.com/news/view/20261229000782",
+   "sources": [
+    {
+     "title": "공무원노조 \"AI 비서 민원전화 즉각 차단해야…행정력 낭비 심각\"",
+     "url": "https://www.newspim.com/news/view/20261229000782",
+     "press": "newspim.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "행정학·정책학 교수 125명 시국선언 — 자유민주적 기본질서와 법치주의 수호",
+   "datetime": "2026.12.29(화)",
+   "place": "",
+   "hosts": "전국 행정학·정책학 교수 공동선언 준비위원회",
+   "summary": "조희대 대법원장 탄핵소추 철회, 사법 방해 입법 및 현직 대통령 공소취소 시도 중단, 표현의 자유 보장, 권력구조 개편 논의 착수 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-29T05:58+09:00",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990006.html",
+   "sources": [
+    {
+     "title": "행정학 교수 125명 시국선언 …\"헌정질서 퇴행 일차적 책임은 대통령\"",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990006.html",
+     "press": "news.tvchosun.com"
+    },
+    {
+     "title": "행정학 교수 125명 공동 시국선언…“일차적 책임 李대통령에 있어”",
+     "url": "https://www.joongang.co.kr/article/25491585",
+     "press": "joongang.co.kr"
+    },
+    {
+     "title": "행정·정책학 교수들도 ‘曺탄핵 규탄’ 공동행동",
+     "url": "https://www.munhwa.com/article/11642017?ref=naver",
+     "press": "munhwa.com"
+    },
+    {
+     "title": "교수 도 학생도“曺 탄핵 은 법치훼손”… 경북·강원 등 규탄 전국으로 번...",
+     "url": "https://www.munhwa.com/article/11642022?ref=naver",
+     "press": "munhwa.com"
+    },
+    {
+     "title": "행정학·정책학 교수 125명 시국선언문…\" 조희대 탄핵 소추 철회하라\"",
+     "url": "https://www.newspim.com/news/view/20261229000698",
+     "press": "newspim.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "인천대 학생총회 조희대 탄핵·유담 교수 임용 규탄 결의안",
+   "datetime": "2026.12.29(화)",
+   "place": "",
+   "hosts": "인천대학교 학생총회",
+   "summary": "조희대 대법원장 탄핵소추 및 유담 교수 임용 규탄 결의안 채택",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-29T07:31+09:00",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750358&ref=A",
+   "sources": [
+    {
+     "title": "인천대 학생총회, ‘ 조희대 탄핵 ·유담 교수 임용’ 규탄 결의안 가결",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750358&ref=A",
+     "press": "news.kbs.co.kr"
+    },
+    {
+     "title": "인천대, 조희대 탄핵 +유담 교수 임용 논란에 '부글부글'…규탄 결의",
+     "url": "https://www.nocutnews.co.kr/news/6628217?utm_source=naver&utm_medium=article&utm_campaign=20261229082312",
+     "press": "nocutnews.co.kr"
+    },
+    {
+     "title": "인천대 ' 조희대 탄핵 ·유담 교수 임용' 규탄 결의안 가결",
+     "url": "https://news.skbroadband.com/news/articleView.html?idxno=247146",
+     "press": "news.skbroadband.com"
+    },
+    {
+     "title": "인천대 학생총회 조희대 탄핵 규탄 결의안 채택, 찬성률 94.5%",
+     "url": "https://www.mk.co.kr/article/12244813",
+     "press": "mk.co.kr"
+    },
+    {
+     "title": "대구·경북 대학가, 잇따른 학생총회로 ‘헌정질서 수호’ 외침",
+     "url": "https://www.kukinews.com/article/view/kuk202612290025?mtm_campaign=naver",
+     "press": "kukinews.com"
+    },
+    {
+     "title": "대구·경북 5개 대학 학생총회…4곳서 조희대 탄핵 규탄 결의안 가결",
+     "url": "https://www.nocutnews.co.kr/news/6628326?utm_source=naver&utm_medium=article&utm_campaign=20261229104414",
+     "press": "nocutnews.co.kr"
+    },
+    {
+     "title": "대구·경북 대학생 1만여명 '대법원장 탄핵소추 규탄' 결의",
+     "url": "https://www.dkilbo.com/news/articleView.html?idxno=566188",
+     "press": "dkilbo.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "미국의 쿠바 공습 규탄 및 한반도 평화 위협 우려",
+   "datetime": "2026.12.29(화)",
+   "place": "",
+   "hosts": "인천평화복지연대",
+   "summary": "미국의 쿠바 공습을 국제법 위반 침략행위로 규탄하며 군사 공격 중단 촉구, 한국 정부의 규탄 및 국제법 준수 요구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-29T10:42+09:00",
+   "url": "https://www.incheontoday.com/news/articleView.html?idxno=328427",
+   "sources": [
+    {
+     "title": "인천평화복지연대 \"미국 쿠바 공습은 침략, 한반도 평화도 위협\"",
+     "url": "https://www.incheontoday.com/news/articleView.html?idxno=328427",
+     "press": "incheontoday.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "사기 사건 피고인 측 수임료 변호사 3명 불기소 처분 비판",
+   "datetime": "2026.12.29(화)",
+   "place": "",
+   "hosts": "약탈경제반대행동, 금융피해자연대",
+   "summary": "다단계·코인 사기 사건 피고인 측 수임료를 받은 변호사 3명에 대한 불기소 처분 비판 및 항고 방침 밝힘",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견",
+    "성명"
+   ],
+   "published": "2026-12-29T14:44+09:00",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3795440",
+   "sources": [
+    {
+     "title": "[단독] 금융피해자연대-약탈경제반대행동, 사기 사건 수임료 변호사 3명...",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3795440",
+     "press": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "type": "논평",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "소득세 물가연동제 도입 철회 및 세입 확충 방안 마련 촉구",
+   "datetime": "2026.12.29(화)",
+   "place": "",
+   "hosts": "참여연대",
+   "summary": "정부의 소득세 물가연동제 도입은 항구적 감세로 세수를 크게 줄이므로 철회하고, 조세부담률 제고 목표와 세입 확충 방안 마련 촉구",
+   "org": "참여연대",
+   "source": "homepage",
+   "keywords": [
+    "논평"
+   ],
+   "published": "2026-12-29T14:54+09:00",
+   "url": "https://peoplepower21.org/tax/2058433",
+   "sources": [
+    {
+     "title": "[논평] 소득세 물가연동제, 한국의 낮은 조세부담 외면한 항구적 감세",
+     "url": "https://peoplepower21.org/tax/2058433",
+     "press": "참여연대 홈페이지"
+    }
+   ]
+  },
+  {
+   "type": "집회",
+   "date": "2026-12-29",
+   "scope": "전국",
+   "title": "대법원장 탄핵소추 규탄 및 학생 시국선언 채택",
+   "datetime": "2026.12.29(화) 오후 9시",
+   "place": "인천 미추홀구 용현동 인하대 교내 통일광장",
+   "hosts": "인하대 총학생회",
+   "summary": "대법원장 탄핵소추 규탄 결의안 및 학생 일동 명의 시국선언 채택 추진",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-29T14:14+09:00",
+   "url": "https://www.hankookilbo.com/news/article/A2026122912500004762?did=NA",
+   "sources": [
+    {
+     "title": "인하대 29일 밤 학생총회 소집, 대법원장 탄핵 소추 규탄안 상정",
+     "url": "https://www.hankookilbo.com/news/article/A2026122912500004762?did=NA",
+     "press": "hankookilbo.com"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-29.hwpx"
+ }
+}
