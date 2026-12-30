@@ -1,0 +1,381 @@
+{
+ "kind": "daily",
+ "date": "2026-12-30",
+ "period_start": "2026-12-30",
+ "period_end": "2026-12-30",
+ "period_label": "2026.12.30(수)",
+ "generated_at": "2026-12-30T14:54+09:00",
+ "count": 11,
+ "keywords": [
+  "청와대",
+  "분수대",
+  "기자회견",
+  "성명",
+  "논평",
+  "토론회",
+  "인권",
+  "집회"
+ ],
+ "orgs": [
+  "참여연대",
+  "경실련",
+  "한국노총",
+  "민주노총",
+  "환경운동연합",
+  "녹색연합",
+  "민변",
+  "정의기억연대",
+  "진보연대",
+  "촛불행동",
+  "천주교인권연대",
+  "민중행동",
+  "전국시국회의",
+  "한국여성단체연합",
+  "연대회의",
+  "기타 단체"
+ ],
+ "events": [
+  {
+   "type": "기자회견",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "65세 정년연장 입법 촉구",
+   "datetime": "2026.12.30(수)",
+   "place": "국회 소통관",
+   "hosts": "한국노총 공무원노동조합연맹",
+   "summary": "65세 정년연장 법안의 조속한 입법과 정치권의 결단 촉구",
+   "org": "한국노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T12:26+09:00",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899793",
+   "sources": [
+    {
+     "title": "김위상·공무원연맹 \"65세 정년연장 조속 입법\"…정치권 결단 촉구",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899793",
+     "press": "hansbiz.co.kr"
+    },
+    {
+     "title": "[포토] 김위상· 한국노총 ·공무원노조연맹의 입법촉구 기자회견",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050209.html",
+     "press": "newdaily.co.kr"
+    },
+    {
+     "title": "\"국민은 정년연장 기다리는데… 공천만 바라보는 정치인\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089224",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "강동대 교수채용비리 제보자 징계 중단 및 감사 촉구",
+   "datetime": "2026.12.30(수)",
+   "place": "교육부 앞",
+   "hosts": "민주노총 전국교수노동조합, 전국 3개 교수노동단체",
+   "summary": "강동대 교수채용비리 내부제보자 징계 착수 중단과 교육부의 강동대 감사 촉구",
+   "org": "민주노총",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T13:02+09:00",
+   "url": "https://www.news1.kr/local/sejong-chungbuk/6403036",
+   "sources": [
+    {
+     "title": "전국 교수노동단체 \"채용비리 제보자 징계 착수한 강동대 감사하라\"",
+     "url": "https://www.news1.kr/local/sejong-chungbuk/6403036",
+     "press": "news1.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "일회용컵 보증금제 전국 확대 지연 및 환경부 장관 고발",
+   "datetime": "2026.12.30(수) 오전 11시",
+   "place": "서울 종로구 종로경찰서 앞",
+   "hosts": "서울환경연합, 세종환경운동연합, 제주환경운동연합, 환경운동연합",
+   "summary": "정부의 오락가락한 일회용컵 보증금제 시행 태도 비판 및 전국 확대 시행 로드맵 즉각 제시 요구, 김성환 장관·김고응 국장 직무유기 혐의 고발",
+   "org": "환경운동연합",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T11:28+09:00",
+   "url": "https://www.yna.co.kr/view/AKR20261230088400004?input=1195m",
+   "sources": [
+    {
+     "title": "환경 단체 \"일회용컵 보증금제 전국확대 지연\"… 환경 부장관 고발",
+     "url": "https://www.yna.co.kr/view/AKR20261230088400004?input=1195m",
+     "press": "yna.co.kr"
+    },
+    {
+     "title": "\"1회용컵 보증금제 전국 확대하라\"… 환경 단체, 기후부 장관 직무유기 고...",
+     "url": "https://news.skbroadband.com/news/articleView.html?idxno=247323",
+     "press": "news.skbroadband.com"
+    },
+    {
+     "title": "환경 단체, 1회용컵 보증금제 전국 확대 외면 환경 부 장관 고발",
+     "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604640",
+     "press": "headlinejeju.co.kr"
+    },
+    {
+     "title": "환경 단체, 기후부 장관 고발…\"1회용컵 보증제 방치는 직무유기\"",
+     "url": "https://www.newsis.com/view/NISX20261230_0003929318",
+     "press": "newsis.com"
+    },
+    {
+     "title": "제주·세종만 4년째 일회용컵 보증금제…결국 장관 고발까지",
+     "url": "https://www.jejusori.net/news/articleView.html?idxno=509768",
+     "press": "jejusori.net"
+    },
+    {
+     "title": "환경운동연합 , 1회용컵 보증금제 전국 확대 시행 의무 미이행 기후부 장...",
+     "url": "https://www.lawissue.co.kr/view.php?ud=2026123014215773399a8c8bf58f_12",
+     "press": "lawissue.co.kr"
+    },
+    {
+     "title": "[포착] 전국 시행 멈춘 사이 늘어난 1회용컵 사용량",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089226",
+     "press": "newsclaim.co.kr"
+    },
+    {
+     "title": "환경운동연합 , 김성환 기후부 장관 직무유기 혐의 고발",
+     "url": "https://www.kmib.co.kr/article/20261230500547",
+     "press": "kmib.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "홈플러스 전단채 피해자 김병주 불기소 처분 항고",
+   "datetime": "2026.12.30(수)",
+   "place": "서울 서초구 서울중앙지방공소청 앞",
+   "hosts": "홈플러스 물품구매전단채 피해자 비상대책위원회",
+   "summary": "김병주 MBK파트너스 회장에 대한 불기소 처분 재검토 및 항고 제출 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T11:09+09:00",
+   "url": "https://www.ddaily.co.kr/page/view/2026123011064206053",
+   "sources": [
+    {
+     "title": "홈플러스 전단채 피해자들, 김병주 불기소에 반발…항고장 제출",
+     "url": "https://www.ddaily.co.kr/page/view/2026123011064206053",
+     "press": "ddaily.co.kr"
+    },
+    {
+     "title": "\"왜 김병주만 책임 벗어나나\"…홈플러스 피해자들, 불기소 처분에 항고",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=399184",
+     "press": "sisajournal.com"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 관련 대학생 시국선언 및 국회 방문 항의",
+   "datetime": "2026.12.30(수) 오전",
+   "place": "서울 여의도 국회의원회관 제3세미나실",
+   "hosts": "대학생 학생총회 측",
+   "summary": "국회의 조희대 대법원장 탄핵소추를 규탄하는 학생총회 폄훼 발언 중단 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T12:11+09:00",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03417766645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "sources": [
+    {
+     "title": "국회 간 대학생 들 \"자칭 민주화 선배들, 프레임 씌우기 급급\" 비판",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03417766645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "press": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "기자회견",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "국민의힘 비대위 전환 요구 반대 및 대여 견제 촉구",
+   "datetime": "2026.12.30(수)",
+   "place": "국회소통관",
+   "hosts": "국민의힘 청년정치행동",
+   "summary": "당내 중진 의원들의 비상대책위원회 전환 요구에 반대하며, 비대위 논의를 멈추고 대여 견제에 힘을 모을 것 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T14:12+09:00",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908603",
+   "sources": [
+    {
+     "title": "국힘 청년정치행동, 비대위 전환 반대…\"대여 견제 힘 모아야\"",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908603",
+     "press": "newsworks.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "토론회",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추 규탄 대학생 토론회",
+   "datetime": "2026.12.30(수)",
+   "place": "국회",
+   "hosts": "대학생·대학원생",
+   "summary": "조희대 대법원장 탄핵소추 규탄 입장 및 학생총회·시국선언 이유 설명",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T14:40+09:00",
+   "url": "https://www.ikbc.co.kr/article/view/kbc202612300047",
+   "sources": [
+    {
+     "title": "국회 찾은 ' 조희대 탄핵 규탄' 대학 생들…\"'극우'든 '좌빨'이든 이름표...",
+     "url": "https://www.ikbc.co.kr/article/view/kbc202612300047",
+     "press": "ikbc.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "청해부대 파병연장 결정 철회",
+   "datetime": "2026.12.30(수)",
+   "place": "",
+   "hosts": "민주노총",
+   "summary": "청해부대 등 파병연장 및 작전구역 확대 결정의 즉각 철회 촉구",
+   "org": "민주노총",
+   "source": "homepage",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-30T14:54+09:00",
+   "url": "https://nodong.org/statement/7956547#0",
+   "sources": [
+    {
+     "title": "[성명] 국민을 기만한 꼼수 파병, 침략전쟁 동참 선언을 즉각 철회하라",
+     "url": "https://nodong.org/statement/7956547#0",
+     "press": "민주노총 홈페이지"
+    },
+    {
+     "title": "민주노총 \"파병연장 결정 즉각 철회\"",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089221",
+     "press": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "대법원장 탄핵 반대 대학 학생총회 및 교수 시국선언",
+   "datetime": "2026.12.30(수)",
+   "place": "",
+   "hosts": "대학 학생총회(다수 대학), 일부 교수",
+   "summary": "대법원장 탄핵에 반대하는 대학 학생총회 가결 및 교수 동참 표명 알림",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T06:14+09:00",
+   "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004069_37012.html",
+   "sources": [
+    {
+     "title": "추위 속 밤샘 학생총회‥' 탄핵 규탄' 잇따라 가결",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004069_37012.html",
+     "press": "imnews.imbc.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "조희대 대법원장 탄핵소추안 가결 규탄 결의",
+   "datetime": "2026.12.30(수) 새벽",
+   "place": "",
+   "hosts": "인하대학교 총학생회",
+   "summary": "조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안 채택 및 학생 일동 명의 규탄 시국선언 채택 알림",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "기자회견"
+   ],
+   "published": "2026-12-30T10:06+09:00",
+   "url": "https://www.hani.co.kr/arti/area/capital/1294275.html",
+   "sources": [
+    {
+     "title": "인하대 학생총회, ‘ 조희대 탄핵 소추 규탄’ 95.7% 찬성",
+     "url": "https://www.hani.co.kr/arti/area/capital/1294275.html",
+     "press": "hani.co.kr"
+    },
+    {
+     "title": "인하대 학생총회 안건 모두 가결...대법원장 탄핵 소추 규탄 95.7% 찬성",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045652",
+     "press": "kihoilbo.co.kr"
+    },
+    {
+     "title": "홍익대·명지대·국민대도 '대법원장 탄핵 규탄' 결의",
+     "url": "https://news.tf.co.kr/read/life/2406929.htm",
+     "press": "news.tf.co.kr"
+    },
+    {
+     "title": "여수시민협 \"대학 총학, '내란의 밤' 사법부의 책임은 왜 묻지 않나\"",
+     "url": "https://www.pressian.com/pages/articles/2026123011092132975?utm_source=naver&utm_medium=search",
+     "press": "pressian.com"
+    },
+    {
+     "title": "[단독] \"민주공화 체제 위협\"…정치학자 79명, 탄핵 소추 반대 성명",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/30/2026123090160.html",
+     "press": "news.tvchosun.com"
+    }
+   ]
+  },
+  {
+   "type": "성명",
+   "date": "2026-12-30",
+   "scope": "전국",
+   "title": "미국의 쿠바 공습 규탄 및 즉각 중단 촉구",
+   "datetime": "2026.12.30(수)",
+   "place": "",
+   "hosts": "인천지역 시민사회·노동·종교·문화예술·정당 단체 80개",
+   "summary": "미국의 쿠바 공습을 불법 침략행위이자 전쟁범죄로 규탄하며, 즉각 중단과 공식 사죄, 국제사회의 제재 및 한국 정부의 입장 표명 촉구",
+   "org": "기타 단체",
+   "source": "naver",
+   "keywords": [
+    "성명"
+   ],
+   "published": "2026-12-30T14:42+09:00",
+   "url": "https://www.incheontoday.com/news/articleView.html?idxno=328525",
+   "sources": [
+    {
+     "title": "인천 시민 사회 단체 80개, 미국 쿠바 공습 공동 규탄 \"전쟁범죄\"",
+     "url": "https://www.incheontoday.com/news/articleView.html?idxno=328525",
+     "press": "incheontoday.com"
+    }
+   ]
+  }
+ ],
+ "files": {
+  "hwpx": "files/daily-2026-12-30.hwpx"
+ }
+}
